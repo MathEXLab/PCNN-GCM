@@ -1,0 +1,11 @@
+&modelio
+ diri = '/home/users/x-w19/TKDE/NeuroClim/NeuroGCM/../example.case/bld/ocn'
+ diro = '/home/users/x-w19/TKDE/NeuroClim/NeuroGCM/../example.case/run'
+ logfile = 'ocn.log.220513-191139'
+/
+&pio_inparm
+ pio_numiotasks = -99
+ pio_root = 0
+ pio_stride = -99
+ pio_typename = 'nothing'
+/

@@ -1,0 +1,7 @@
+/home/users/x-w19/TKDE/NeuroClim/NeuroGCM/scripts/example.case/SourceMods/src.share
+/home/users/x-w19/TKDE/NeuroClim/NeuroGCM/models/drv/shr_mct
+/home/users/x-w19/TKDE/NeuroClim/NeuroGCM/models/drv/shr
+/home/users/x-w19/TKDE/NeuroClim/NeuroGCM/models/dead_share
+/home/users/x-w19/TKDE/NeuroClim/NeuroGCM/models/csm_share/shr
+/home/users/x-w19/TKDE/NeuroClim/NeuroGCM/models/utils/esmf_wrf_timemgr
+/home/users/x-w19/TKDE/NeuroClim/NeuroGCM/../example.case/bld/lib/include

@@ -1,0 +1,503 @@
+FVperf_module.o : FVperf_module.F90 mod_comm.o dynamics_vars.o perf_mod.mod 
+abcoefs.o : abcoefs.F90 grid.o 
+abortutils.o : abortutils.F90 cam_logfile.o shr_sys_mod.mod mpishorthand.o 
+adams.o : adams.F90 vars.o 
+advect2_mom_xy.o : advect2_mom_xy.F90 vars.o 
+advect2_mom_z.o : advect2_mom_z.F90 vars.o 
+advect_mom.o : advect_mom.F90 vars.o 
+advect_scalar.o : advect_scalar.F90 vars.o grid.o 
+advect_scalar2D.o : advect_scalar2D.F90 grid.o 
+advect_scalar3D.o : advect_scalar3D.F90 grid.o 
+advect_tend.o : advect_tend.F90 constituents.o time_manager.o cam_history.o dynamics_vars.o shr_kind_mod.mod 
+aer_rad_props.o : aer_rad_props.F90 physconst.o wv_saturation.o physics_types.o ppgrid.o shr_kind_mod.mod cam_history_support.o abortutils.o physics_buffer.o ref_pres.o cam_history.o radconstants.o modal_aer_opt.o rad_constituents.o phys_control.o 
+aerodep_flx.o : aerodep_flx.F90 physics_types.o spmd_utils.o camsrfexch.o ppgrid.o shr_kind_mod.mod modal_aero_deposition.o tracer_data.o physics_buffer.o abortutils.o cam_history.o cam_logfile.o units.o namelist_utils.o mpishorthand.o 
+aerosol_intr.o : aerosol_intr.F90 time_manager.o physconst.o physics_types.o spmd_utils.o mz_aerosols_intr.o dust_intr.o drydep_mod.o progseasalts_intr.o cam_logfile.o wetdep.o perf_mod.mod rad_constituents.o namelist_utils.o mo_chem_utls.o modal_aero_wateruptake.o ppgrid.o camsrfexch.o phys_grid.o modal_aero_calcsize.o shr_kind_mod.mod carma_flags_mod.o abortutils.o physics_buffer.o constituents.o units.o mpishorthand.o phys_control.o 
+aircraft_emit.o : aircraft_emit.F90 physconst.o physics_types.o spmd_utils.o cam_logfile.o perf_mod.mod string_utils.o namelist_utils.o phys_grid.o ppgrid.o shr_kind_mod.mod tracer_data.o constituents.o physics_buffer.o abortutils.o cam_history.o units.o mpishorthand.o 
+aoa_tracers.o : aoa_tracers.F90 dyn_grid.o time_manager.o physconst.o physics_types.o spmd_utils.o cam_logfile.o namelist_utils.o phys_grid.o ppgrid.o shr_kind_mod.mod abortutils.o constituents.o cam_history.o dycore.o units.o mpishorthand.o 
+apex_subs.o : apex_subs.F90 cam_logfile.o shr_kind_mod.mod abortutils.o 
+atm_comp_mct.o : atm_comp_mct.F90 physconst.o time_manager.o dyn_grid.o spmd_utils.o cam_comp.o shr_file_mod.mod mct_mod.mod dust_intr.o seq_cdata_mod.mod shr_sys_mod.mod mo_chem_utls.o camsrfexch.o phys_grid.o esmf.mod abortutils.o cam_history.o cam_restart.o seq_flds_mod.mod pmgrid.o pio.mod co2_cycle.o cam_control_mod.o scamMod.o phys_control.o mpishorthand.o shr_const_mod.mod seq_infodata_mod.mod radiation.o chemistry.o ioFileMod.o cam_instance.o cam_logfile.o perf_mod.mod runtime_opts.o seq_timemgr_mod.mod filenames.o ppgrid.o shr_kind_mod.mod cam_cpl_indices.o seq_drydep_mod.mod constituents.o cam_pio_utils.o 
+atmosphere.o : atmosphere.F90  
+benergy.o : benergy.F90 dynamics_vars.o cam_logfile.o shr_kind_mod.mod mod_comm.o 
+bnddyi.o : bnddyi.F90 abortutils.o cam_logfile.o shr_kind_mod.mod 
+bound_duvdt.o : bound_duvdt.F90 vars.o 
+bound_exchange.o : bound_exchange.F90 grid.o 
+boundaries.o : boundaries.F90 grid.o 
+boundarydata.o : boundarydata.F90 time_manager.o physconst.o spmd_utils.o infnan.o abortutils.o error_messages.o interpolate_data.o mpishorthand.o physics_types.o ioFileMod.o ref_pres.o cam_logfile.o ppgrid.o shr_kind_mod.mod 
+buffer.o : buffer.F90 abortutils.o cam_logfile.o shr_kind_mod.mod 
+buoyancy.o : buoyancy.F90 params.o vars.o 
+cam3_aero_data.o : cam3_aero_data.F90 physconst.o time_manager.o spmd_utils.o boundarydata.o infnan.o phys_grid.o abortutils.o error_messages.o interpolate_data.o mpishorthand.o scamMod.o physics_types.o ioFileMod.o cam_logfile.o perf_mod.mod namelist_utils.o ppgrid.o shr_kind_mod.mod physics_buffer.o shr_scam_mod.mod units.o 
+cam3_ozone_data.o : cam3_ozone_data.F90 physconst.o spmd_utils.o boundarydata.o abortutils.o cam_history.o mpishorthand.o physics_types.o cam_logfile.o namelist_utils.o ppgrid.o shr_kind_mod.mod physics_buffer.o units.o 
+cam_comp.o : cam_comp.F90 time_manager.o history_scam.o spmd_utils.o shr_sys_mod.mod infnan.o camsrfexch.o abortutils.o cam_history.o cam_restart.o dycore.o pmgrid.o cam_control_mod.o mpishorthand.o scamMod.o physics_types.o cam_initfiles.o inital.o history_defaults.o cam_instance.o stepon.o cam_logfile.o perf_mod.mod dyn_comp.o ppgrid.o shr_kind_mod.mod physics_buffer.o physpkg.o units.o cam_pio_utils.o 
+cam_control_mod.o : cam_control_mod.F90 shr_kind_mod.mod 
+cam_cpl_indices.o : cam_cpl_indices.F90 shr_megan_mod.mod mct_mod.mod seq_flds_mod.mod seq_drydep_mod.mod 
+cam_diagnostics.o : cam_diagnostics.F90 physconst.o time_manager.o spmd_utils.o cam_history_support.o tidal_diag.o crmdims.o infnan.o camsrfexch.o abortutils.o cam_history.o dycore.o check_energy.o co2_cycle.o constituent_burden.o interpolate_data.o cam_control_mod.o mpishorthand.o scamMod.o phys_control.o physics_types.o ecppvars.o chemistry.o namelist_utils.o wv_saturation.o ppgrid.o shr_kind_mod.mod constituents.o physics_buffer.o units.o 
+cam_history.o : cam_history.F90 physconst.o time_manager.o sat_hist.o dyn_grid.o spmd_utils.o cam_history_support.o shr_sys_mod.mod string_utils.o solar_data.o rgrid.o phys_grid.o abortutils.o mo_solar_parms.o dycore.o pio.mod pmgrid.o cam_control_mod.o phys_control.o scamMod.o hycoef.o ioFileMod.o chem_surfvals.o cam_instance.o cam_logfile.o perf_mod.mod cam_history_buffers.o pspect.o filenames.o ppgrid.o cosp_share.o shr_kind_mod.mod interp_mod.o cam_pio_utils.o units.o 
+cam_history_buffers.o : cam_history_buffers.F90 dyn_grid.o physconst.o time_manager.o cam_history_support.o phys_grid.o abortutils.o pio.mod shr_kind_mod.mod cam_pio_utils.o 
+cam_history_support.o : cam_history_support.F90 spmd_utils.o abortutils.o pio.mod cam_logfile.o shr_kind_mod.mod 
+cam_initfiles.o : cam_initfiles.F90 pio.mod ioFileMod.o readinitial.o filenames.o cam_pio_utils.o 
+cam_instance.o : cam_instance.F90 seq_comm_mct.mod 
+cam_logfile.o : cam_logfile.F90  
+cam_pio_utils.o : cam_pio_utils.F90 dyn_grid.o spmd_utils.o cam_history_support.o phys_grid.o pio_support.mod shr_string_mod.mod abortutils.o dycore.o pio.mod cam_control_mod.o cam_instance.o cam_logfile.o perf_mod.mod ppgrid.o shr_kind_mod.mod shr_pio_mod.mod 
+cam_restart.o : cam_restart.F90 time_manager.o spmd_utils.o rgrid.o infnan.o restart_physics.o phys_grid.o camsrfexch.o spmd_dyn.o abortutils.o cam_history.o dycore.o pio.mod pmgrid.o mpishorthand.o restart_dynamics.o radiation.o ioFileMod.o chem_surfvals.o ref_pres.o cam_instance.o cam_logfile.o dyn_comp.o filenames.o ppgrid.o shr_kind_mod.mod physics_buffer.o cam_pio_utils.o units.o 
+camsrfexch.o : camsrfexch.F90 physconst.o infnan.o phys_grid.o abortutils.o cam_history.o co2_cycle.o cam_control_mod.o physics_types.o chem_surfvals.o cam_logfile.o ppgrid.o shr_kind_mod.mod comsrf.o cam_cpl_indices.o physics_buffer.o seq_drydep_mod.mod constituents.o 
+carma_flags_mod.o : carma_flags_mod.F90 spmd_utils.o carma_model_flags_mod.o abortutils.o mpishorthand.o namelist_utils.o shr_kind_mod.mod units.o 
+carma_intr.o : carma_intr.F90 time_manager.o camsrfexch.o pmgrid.o scamMod.o physics_types.o hycoef.o ppgrid.o shr_kind_mod.mod physics_buffer.o constituents.o 
+carma_model_flags_mod.o : carma_model_flags_mod.F90 spmd_utils.o abortutils.o mpishorthand.o namelist_utils.o shr_kind_mod.mod units.o 
+cd_core.o : cd_core.F90 spmd_utils.o sw_core.o fv_control_mod.o dynamics_vars.o metdata.o abortutils.o mpishorthand.o pft_module.o cam_logfile.o shr_kind_mod.mod mod_comm.o FVperf_module.o 
+cfc11star.o : cfc11star.F90 spmd_utils.o infnan.o abortutils.o cam_history.o physics_types.o cam_logfile.o ppgrid.o shr_kind_mod.mod constituents.o physics_buffer.o 
+charge_neutrality.o : charge_neutrality.F90 physconst.o mo_chem_utls.o chem_mods.o cam_logfile.o ppgrid.o shr_kind_mod.mod constituents.o 
+check_energy.o : check_energy.F90 time_manager.o physconst.o spmd_utils.o abortutils.o cam_history.o physics_types.o phys_gmean.o cam_logfile.o ppgrid.o shr_kind_mod.mod physics_buffer.o constituents.o 
+chem_mods.o : chem_mods.F90 shr_kind_mod.mod 
+chem_surfvals.o : chem_surfvals.F90 physconst.o time_manager.o spmd_utils.o infnan.o abortutils.o error_messages.o interpolate_data.o mpishorthand.o physics_types.o ioFileMod.o cam_logfile.o namelist_utils.o mo_flbc.o ppgrid.o m_types.o shr_kind_mod.mod constituents.o units.o 
+chemistry.o : chemistry.F90 spmd_utils.o mo_photo.o mo_strato_sad.o shr_megan_mod.mod mz_aerosols_intr.o mo_sulf.o mo_setsoa.o aerosol_intr.o infnan.o mo_chem_utls.o chem_mods.o phys_grid.o camsrfexch.o cam_history.o mo_solar_parms.o mo_gas_phase_chemdr.o mo_sad.o mpishorthand.o phys_control.o mo_chemini.o chlorine_loading_data.o ioFileMod.o mo_srf_emissions.o chem_surfvals.o mo_jshort.o progseasalts_intr.o mo_jlong.o modal_aero_initialize_data.o mo_flbc.o mo_neu_wetdep.o mo_constants.o m_types.o ppgrid.o mo_tracname.o tracer_data.o mo_drydep.o cfc11star.o units.o physconst.o time_manager.o spedata.o linoz_data.o llnl_O1D_to_2OH_adj.o dust_intr.o tropopause.o modal_aero_data.o abortutils.o gas_wetdep_opts.o pio.mod tracer_srcs.o physics_types.o mo_extfrc.o lin_strat_chem.o short_lived_species.o cam_logfile.o perf_mod.mod mo_sim_dat.o namelist_utils.o upper_bc.o tracer_cnst.o mo_ghg_chem.o shr_kind_mod.mod cam_cpl_indices.o constituents.o physics_buffer.o aerodep_flx.o mo_aurora.o 
+chlorine_loading_data.o : chlorine_loading_data.F90 spmd_utils.o ioFileMod.o cam_pio_utils.o time_manager.o physconst.o linoz_data.o abortutils.o pio.mod cam_logfile.o shr_kind_mod.mod 
+cldwat.o : cldwat.F90 spmd_utils.o phys_grid.o dycore.o pmgrid.o phys_control.o mpishorthand.o ppgrid.o units.o abortutils.o cam_control_mod.o ref_pres.o cam_logfile.o namelist_utils.o wv_saturation.o shr_kind_mod.mod comsrf.o 
+cldwat2m_macro.o : cldwat2m_macro.F90 spmd_utils.o cam_history.o ppgrid.o physconst.o time_manager.o abortutils.o cloud_fraction.o ref_pres.o phys_debug_util.o cam_logfile.o wv_saturation.o shr_kind_mod.mod constituents.o 
+cloud_cover_diags.o : cloud_cover_diags.F90 cam_history.o ppgrid.o shr_kind_mod.mod 
+cloud_diagnostics.o : cloud_diagnostics.F90 pkg_cldoptics.o cam_history.o conv_water.o phys_control.o ppgrid.o physconst.o physics_types.o radiation.o cloud_cover_diags.o shr_kind_mod.mod constituents.o physics_buffer.o 
+cloud_fraction.o : cloud_fraction.F90 spmd_utils.o phys_grid.o dycore.o phys_control.o mpishorthand.o chemistry.o ppgrid.o units.o physconst.o abortutils.o ref_pres.o cam_logfile.o namelist_utils.o wv_saturation.o shr_kind_mod.mod physics_buffer.o 
+cloud_rad_props.o : cloud_rad_props.F90 spmd_utils.o oldcloud.o mpishorthand.o ioFileMod.o radconstants.o ppgrid.o abortutils.o error_messages.o physics_types.o cam_logfile.o rad_constituents.o slingo.o ebert_curry.o shr_kind_mod.mod constituents.o physics_buffer.o 
+clubb_intr.o : clubb_intr.F90 spmd_utils.o phys_grid.o camsrfexch.o cam_history.o mpishorthand.o phys_control.o trb_mtn_stress.o cldwat2m_macro.o ppgrid.o hb_diff.o units.o time_manager.o physconst.o modal_aero_data.o abortutils.o scamMod.o shr_const_mod.mod physics_types.o pbl_utils.o ref_pres.o cam_logfile.o rad_constituents.o namelist_utils.o shr_kind_mod.mod physics_buffer.o constituents.o 
+clubb_sgs.o : clubb_sgs.F90 crmtracers.o domain.o grid.o params.o clubbvars.o microphysics.o vars.o tracers.o 
+clubbvars.o : clubbvars.F90 grid.o 
+clybry_fam.o : clybry_fam.F90 mo_chem_utls.o chem_mods.o ppgrid.o time_manager.o short_lived_species.o shr_kind_mod.mod physics_buffer.o constituents.o 
+cmparray_mod.o : cmparray_mod.F90 shr_kind_mod.mod 
+co2_cycle.o : co2_cycle.F90 spmd_utils.o co2_data_flux.o cam_history.o mpishorthand.o chem_surfvals.o ppgrid.o units.o time_manager.o physconst.o abortutils.o physics_types.o namelist_utils.o shr_kind_mod.mod constituents.o 
+co2_data_flux.o : co2_data_flux.F90 spmd_utils.o phys_grid.o interpolate_data.o mpishorthand.o ioFileMod.o ppgrid.o time_manager.o abortutils.o error_messages.o cam_logfile.o shr_kind_mod.mod 
+commap.o : commap.F90 pmgrid.o shr_kind_mod.mod 
+compress3D.o : compress3D.F90 grid.o 
+comspe.o : comspe.F90 pmgrid.o pspect.o shr_kind_mod.mod 
+comsrf.o : comsrf.F90 infnan.o ppgrid.o abortutils.o cam_control_mod.o shr_kind_mod.mod 
+constituent_burden.o : constituent_burden.F90 cam_history.o ppgrid.o physconst.o physics_types.o shr_kind_mod.mod constituents.o 
+constituents.o : constituents.F90 spmd_utils.o physconst.o abortutils.o cam_logfile.o shr_kind_mod.mod 
+conv_water.o : conv_water.F90 cam_history.o phys_control.o ppgrid.o physconst.o abortutils.o cam_logfile.o perf_mod.mod shr_kind_mod.mod physics_buffer.o constituents.o 
+convect_deep.o : convect_deep.F90 spmd_utils.o cam_history.o pmgrid.o phys_control.o ppgrid.o physconst.o abortutils.o physics_types.o cam_logfile.o gw_drag.o shr_kind_mod.mod constituents.o zm_conv_intr.o physics_buffer.o 
+convect_shallow.o : convect_shallow.F90 spmd_utils.o uwshcu.o cam_history.o pmgrid.o phys_control.o ppgrid.o time_manager.o physconst.o abortutils.o physics_types.o zm_conv.o hk_conv.o cam_logfile.o wv_saturation.o shr_kind_mod.mod constituents.o physics_buffer.o 
+coriolis.o : coriolis.F90 vars.o 
+cosp_share.o : cosp_share.F90 ppgrid.o shr_kind_mod.mod 
+cospsimulator_intr.o : cospsimulator_intr.F90 spmd_utils.o phys_grid.o camsrfexch.o cam_history.o cmparray_mod.o interpolate_data.o mpishorthand.o phys_control.o ppgrid.o units.o cam_pio_utils.o time_manager.o physconst.o cam_history_support.o abortutils.o error_messages.o physics_types.o perf_mod.mod rad_constituents.o namelist_utils.o wv_saturation.o cosp_share.o shr_kind_mod.mod constituents.o physics_buffer.o 
+cpslec.o : cpslec.F90 ppgrid.o shr_kind_mod.mod 
+crm_module.o : crm_module.F90 crmtracers.o crmdims.o phys_grid.o clubb_sgs.o ppgrid.o time_manager.o modal_aero_data.o abortutils.o ecppvars.o params.o clubbvars.o module_ecpp_crm_driver.o microphysics.o vars.o shr_kind_mod.mod 
+crm_physics.o : crm_physics.F90 spmd_utils.o gamma_function.o aerosol_intr.o crmdims.o infnan.o phys_grid.o camsrfexch.o cam_history.o phys_control.o crm_module.o ndrop.o ppgrid.o crmclouds_camaerosols.o time_manager.o physconst.o modal_aero_data.o convect_deep.o abortutils.o check_energy.o physics_types.o module_ecpp_ppdriver2.o module_data_ecpp1.o ecppvars.o microphysics.o cam_logfile.o perf_mod.mod shr_kind_mod.mod physics_buffer.o constituents.o 
+crmclouds_camaerosols.o : crmclouds_camaerosols.F90 cam_history.o ndrop.o ppgrid.o time_manager.o physconst.o modal_aero_data.o abortutils.o error_messages.o physics_types.o zm_conv.o shr_kind_mod.mod constituents.o physics_buffer.o 
+crmdims.o : crmdims.F90  
+crmsurface.o : crmsurface.F90 params.o vars.o 
+crmtracers.o : crmtracers.F90 grid.o 
+ctem.o : ctem.F90 spmd_utils.o parutilitiesmodule.o dynamics_vars.o cam_history.o pmgrid.o interpolate_data.o mpishorthand.o hycoef.o units.o physconst.o abortutils.o cam_logfile.o namelist_utils.o shr_kind_mod.mod 
+d2a3dijk.o : d2a3dijk.F90 parutilitiesmodule.o dynamics_vars.o shr_kind_mod.mod mod_comm.o 
+d2a3dikj.o : d2a3dikj.F90 parutilitiesmodule.o repro_sum_mod.o dynamics_vars.o cam_logfile.o perf_mod.mod shr_kind_mod.mod mod_comm.o 
+dadadj.o : dadadj.F90 phys_grid.o ppgrid.o physconst.o abortutils.o cam_control_mod.o cam_logfile.o shr_kind_mod.mod 
+damping.o : damping.F90 microphysics.o vars.o 
+datetime.o : datetime.F90  
+debugutilitiesmodule.o : debugutilitiesmodule.F90 cam_logfile.o 
+decompmodule.o : decompmodule.F90 cam_logfile.o debugutilitiesmodule.o debug.h
+diag_dynvar_ic.o : diag_dynvar_ic.F90 dynamics_vars.o cam_history.o shr_kind_mod.mod constituents.o 
+diag_module.o : diag_module.F90 dynamics_vars.o shr_kind_mod.mod mod_comm.o 
+diagnose.o : diagnose.F90 params.o vars.o 
+diffuse_mom.o : diffuse_mom.F90 vars.o 
+diffuse_mom2D.o : diffuse_mom2D.F90 vars.o 
+diffuse_mom3D.o : diffuse_mom3D.F90 vars.o 
+diffuse_scalar.o : diffuse_scalar.F90 grid.o vars.o 
+diffuse_scalar2D.o : diffuse_scalar2D.F90 grid.o 
+diffuse_scalar3D.o : diffuse_scalar3D.F90 grid.o 
+diffusion_solver.o : diffusion_solver.F90 phys_control.o time_manager.o phys_debug_util.o cam_logfile.o 
+domain.o : domain.F90 crmdims.o 
+dp_coupling.o : dp_coupling.F90 dynamics_vars.o phys_grid.o spmd_dyn.o pmgrid.o phys_control.o ctem.o ppgrid.o physconst.o rgrid.o metdata.o abortutils.o check_energy.o geopotential.o shr_const_mod.mod physics_types.o cam_logfile.o perf_mod.mod dyn_comp.o shr_kind_mod.mod physics_buffer.o constituents.o 
+drop_activation.o : drop_activation.F90 physconst.o modal_aero_data.o error_function.o wv_saturation.o vars.o shr_kind_mod.mod 
+dryairm.o : dryairm.F90 dynamics_vars.o mean_module.o cam_control_mod.o cam_logfile.o shr_kind_mod.mod constituents.o 
+drydep_mod.o : drydep_mod.F90 ppgrid.o shr_kind_mod.mod 
+dust_intr.o : dust_intr.F90 spmd_utils.o mo_chem_utls.o phys_grid.o camsrfexch.o cam_history.o interpolate_data.o phys_control.o ioFileMod.o drydep_mod.o wetdep.o mo_constants.o ppgrid.o dust_sediment_mod.o cam_pio_utils.o physconst.o modal_aero_data.o abortutils.o pio.mod physics_types.o cam_logfile.o shr_kind_mod.mod constituents.o aerodep_flx.o 
+dust_sediment_mod.o : dust_sediment_mod.F90 ppgrid.o physconst.o abortutils.o cam_logfile.o shr_kind_mod.mod 
+dycore.o : dycore.F90 pmgrid.o 
+dyn_comp.o : dyn_comp.F90 spmd_utils.o parutilitiesmodule.o infnan.o dynamics_vars.o spmd_dyn.o pfixer.o cam_history.o dycore.o pmgrid.o phys_control.o mpishorthand.o hycoef.o ctem.o ppgrid.o physconst.o time_manager.o fv_control_mod.o metdata.o abortutils.o pio.mod cam_logfile.o perf_mod.mod shr_kind_mod.mod mod_comm.o constituents.o diag_module.o 
+dyn_grid.o : dyn_grid.F90 spmd_utils.o spmd_dyn.o pmgrid.o hycoef.o physconst.o commap.o rgrid.o abortutils.o pio.mod shr_const_mod.mod cam_logfile.o shr_kind_mod.mod 
+dyn_internal_state.o : dyn_internal_state.F90 dynamics_vars.o 
+dynamics_vars.o : dynamics_vars.F90 parutilitiesmodule.o mpishorthand.o fv_control_mod.o decompmodule.o pft_module.o cam_logfile.o ghostmodule.o shr_kind_mod.mod mod_comm.o 
+ebert_curry.o : ebert_curry.F90 spmd_utils.o cam_history.o mpishorthand.o ioFileMod.o radconstants.o ppgrid.o physconst.o abortutils.o error_messages.o physics_types.o cam_logfile.o shr_kind_mod.mod constituents.o physics_buffer.o 
+ecpp_modal_aero_activate.o : ecpp_modal_aero_activate.F90 module_ecpp_util.o module_data_radm2.o ndrop.o module_data_mosaic_asect.o modal_aero_data.o abortutils.o module_data_ecpp1.o shr_kind_mod.mod constituents.o 
+ecpp_modal_cloudchem.o : ecpp_modal_cloudchem.F90 module_ecpp_util.o mo_setsox.o module_data_radm2.o chem_mods.o mo_gas_phase_chemdr.o chemistry.o mo_mean_mass.o mo_setinv.o ppgrid.o modal_aero_rename.o module_data_mosaic_asect.o time_manager.o physconst.o abortutils.o mo_mass_xforms.o module_data_ecpp1.o shr_kind_mod.mod physics_buffer.o constituents.o 
+ecpp_modal_wetscav.o : ecpp_modal_wetscav.F90 module_ecpp_util.o mz_aerosols_intr.o modal_aero_wateruptake.o module_data_mosaic_asect.o abortutils.o module_data_ecpp1.o perf_mod.mod shr_kind_mod.mod constituents.o 
+ecppvars.o : ecppvars.F90  
+eddy_diff.o : eddy_diff.F90 spmd_utils.o cam_history.o phys_control.o ppgrid.o physconst.o time_manager.o abortutils.o pbl_utils.o ref_pres.o phys_debug_util.o cam_logfile.o diffusion_solver.o 
+efield.o : efield.F90 spmd_utils.o mo_solar_parms.o ioFileMod.o units.o time_manager.o physconst.o abortutils.o sv_decomp.o cam_control_mod.o cam_logfile.o shr_kind_mod.mod mag_parms.o 
+epvd.o : epvd.F90 parutilitiesmodule.o dynamics_vars.o mapz_module.o shr_kind_mod.mod mod_comm.o 
+error_function.o : error_function.F90  
+error_messages.o : error_messages.F90 abortutils.o cam_logfile.o 
+esinti.o : esinti.F90 wv_saturation.o shr_kind_mod.mod 
+euvac.o : euvac.F90 spmd_utils.o ioFileMod.o cam_pio_utils.o abortutils.o pio.mod error_messages.o cam_logfile.o shr_kind_mod.mod 
+exbdrift.o : exbdrift.F90 phys_grid.o cam_history.o ppgrid.o mo_apex.o time_manager.o physconst.o cam_control_mod.o cam_logfile.o efield.o shr_kind_mod.mod physics_buffer.o 
+fft.o : fft.F  
+fft99.o : fft99.F90 cam_logfile.o shr_kind_mod.mod 
+filenames.o : filenames.F90 time_manager.o abortutils.o cam_logfile.o shr_kind_mod.mod 
+fill_module.o : fill_module.F90 cam_logfile.o shr_kind_mod.mod 
+flux_avg.o : flux_avg.F90 phys_debug.o phys_grid.o camsrfexch.o ppgrid.o physics_types.o shr_kind_mod.mod physics_buffer.o 
+forcing.o : forcing.F90 params.o microphysics.o vars.o 
+fv_control_mod.o : fv_control_mod.F90 spmd_utils.o mpishorthand.o units.o abortutils.o cam_logfile.o namelist_utils.o shr_kind_mod.mod 
+fv_prints.o : fv_prints.F90 parutilitiesmodule.o repro_sum_mod.o dynamics_vars.o camsrfexch.o phys_grid.o mpishorthand.o ppgrid.o physics_types.o phys_gmean.o cam_logfile.o perf_mod.mod shr_kind_mod.mod constituents.o 
+gamma_function.o : gamma_function.F90  
+gammafff.o : gammafff.c  
+gas_wetdep_opts.o : gas_wetdep_opts.F90 spmd_utils.o mpishorthand.o units.o abortutils.o cam_logfile.o namelist_utils.o constituents.o 
+gauaw_mod.o : gauaw_mod.F90 abortutils.o shr_kind_mod.mod 
+geopk.o : geopk.F90 parutilitiesmodule.o dynamics_vars.o spmd_dyn.o decompmodule.o shr_kind_mod.mod mod_comm.o 
+geopotential.o : geopotential.F90 dycore.o ppgrid.o shr_kind_mod.mod 
+gffgch.o : gffgch.F90 physconst.o abortutils.o cam_logfile.o shr_kind_mod.mod 
+ghg_data.o : ghg_data.F90 chem_surfvals.o ppgrid.o physconst.o abortutils.o error_messages.o physics_types.o shr_kind_mod.mod physics_buffer.o 
+ghostmodule.o : ghostmodule.F90 decompmodule.o debugutilitiesmodule.o pilgrim.h debug.h
+grid.o : grid.F90 domain.o perf_mod.mod 
+gw_drag.o : gw_drag.F90 spmd_utils.o phys_grid.o cam_history.o dycore.o phys_control.o mpishorthand.o ppgrid.o units.o abortutils.o scamMod.o physics_types.o cam_logfile.o namelist_utils.o shr_kind_mod.mod physics_buffer.o 
+hb_diff.o : hb_diff.F90 spmd_utils.o phys_debug.o ppgrid.o pbl_utils.o cam_logfile.o shr_kind_mod.mod 
+hirsbt.o : hirsbt.f90 hirsbtpar.o ppgrid.o time_manager.o physconst.o shr_kind_mod.mod 
+hirsbtpar.o : hirsbtpar.f90  
+history_defaults.o : history_defaults.F90 cam_history.o dycore.o pmgrid.o phys_control.o ppgrid.o shr_kind_mod.mod constituents.o 
+history_scam.o : history_scam.F90 cam_history.o pmgrid.o ppgrid.o scamMod.o shr_kind_mod.mod constituents.o 
+hk_conv.o : hk_conv.F90 spmd_utils.o phys_grid.o dycore.o mpishorthand.o ppgrid.o units.o abortutils.o cam_logfile.o namelist_utils.o wv_saturation.o shr_kind_mod.mod constituents.o 
+horizontal_interpolate.o : horizontal_interpolate.F90 abortutils.o scamMod.o shr_const_mod.mod cam_logfile.o shr_kind_mod.mod 
+hycoef.o : hycoef.F90 spmd_utils.o pmgrid.o abortutils.o pio.mod cam_logfile.o shr_kind_mod.mod 
+ice_fall.o : ice_fall.F90 params.o microphysics.o vars.o 
+infnan.o : infnan.F90 shr_kind_mod.mod 
+inidat.o : inidat.F90 dyn_grid.o spmd_utils.o aerosol_intr.o dynamics_vars.o phys_grid.o spmd_dyn.o pmgrid.o phys_control.o mpishorthand.o chemistry.o physconst.o cam_history_support.o commap.o carma_intr.o aoa_tracers.o fv_control_mod.o ncdio_atm.o abortutils.o pio.mod co2_cycle.o cam_control_mod.o microp_driver.o cam_logfile.o dyn_comp.o dyn_internal_state.o tracers.o shr_kind_mod.mod stratiform.o constituents.o mod_comm.o 
+init.o : init.F90 crmtracers.o vars.o 
+inital.o : inital.F90 dynamics_vars.o phys_grid.o cam_initfiles.o chem_surfvals.o startup_initialconds.o ref_pres.o dyn_comp.o dyn_internal_state.o 
+initcom.o : initcom.F90 spmd_utils.o pmgrid.o pspect.o physconst.o commap.o rgrid.o abortutils.o cam_logfile.o shr_kind_mod.mod 
+interp_mod.o : interp_mod.F90 abortutils.o pio.mod shr_kind_mod.mod 
+interpolate_data.o : interpolate_data.F90 abortutils.o scamMod.o cam_logfile.o shr_kind_mod.mod 
+intp_util.o : intp_util.F90 phys_grid.o ppgrid.o abortutils.o cam_logfile.o shr_kind_mod.mod 
+ioFileMod.o : ioFileMod.F90 spmd_utils.o abortutils.o cam_logfile.o shr_kind_mod.mod 
+iondrag.o : iondrag.F90 ppgrid.o abortutils.o physics_types.o shr_kind_mod.mod physics_buffer.o 
+ionosphere.o : ionosphere.F90 abortutils.o physics_types.o shr_kind_mod.mod physics_buffer.o 
+iop_surf.o : iop_surf.F90 camsrfexch.o ppgrid.o physconst.o scamMod.o 
+kurant.o : kurant.F90 vars.o 
+lin_strat_chem.o : lin_strat_chem.F90 spmd_utils.o mo_chem_utls.o cam_history.o chlorine_loading_data.o ppgrid.o physconst.o linoz_data.o abortutils.o physics_types.o cam_logfile.o shr_kind_mod.mod physics_buffer.o 
+linoz_data.o : linoz_data.F90 spmd_utils.o cam_history.o ppgrid.o tracer_data.o physconst.o string_utils.o abortutils.o pio.mod error_messages.o physics_types.o cam_logfile.o shr_kind_mod.mod physics_buffer.o 
+llnl_O1D_to_2OH_adj.o : llnl_O1D_to_2OH_adj.F90 mo_chem_utls.o chem_mods.o mo_setinv.o ppgrid.o shr_kind_mod.mod 
+m_rxt_id.o : m_rxt_id.F90  
+m_sad_data.o : m_sad_data.F90 shr_kind_mod.mod 
+m_spc_id.o : m_spc_id.F90  
+m_types.o : m_types.F90  
+macrop_driver.o : macrop_driver.F90 spmd_utils.o convect_shallow.o cldwat.o cam_history.o mpishorthand.o phys_control.o cldwat2m_macro.o ppgrid.o units.o time_manager.o physconst.o abortutils.o physics_types.o cloud_fraction.o cam_logfile.o perf_mod.mod namelist_utils.o shr_kind_mod.mod physics_buffer.o constituents.o 
+mag_parms.o : mag_parms.F90 mo_solar_parms.o shr_kind_mod.mod 
+majorsp_diffusion.o : majorsp_diffusion.F90 ppgrid.o abortutils.o physics_types.o shr_kind_mod.mod 
+mapz_module.o : mapz_module.F90 FVperf_module.o abortutils.o cam_logfile.o shr_kind_mod.mod 
+marsaglia.o : marsaglia.F90 shr_kind_mod.mod 
+mcica_random_numbers.o : mcica_random_numbers.f90 shr_kind_mod.mod 
+mcica_subcol_gen_lw.o : mcica_subcol_gen_lw.f90 parrrtm.o rrlw_vsn.o rrlw_con.o mcica_random_numbers.o rrlw_wvn.o abortutils.o shr_kind_mod.mod 
+mcica_subcol_gen_sw.o : mcica_subcol_gen_sw.f90 rrsw_con.o rrsw_wvn.o mcica_random_numbers.o abortutils.o rrsw_vsn.o parrrsw.o shr_kind_mod.mod 
+mean_module.o : mean_module.F90 parutilitiesmodule.o repro_sum_mod.o dynamics_vars.o commap.o cam_logfile.o perf_mod.mod shr_kind_mod.mod 
+memstuff.o : memstuff.c  
+metdata.o : metdata.F90 spmd_utils.o shr_file_mod.mod infnan.o dynamics_vars.o phys_grid.o camsrfexch.o cam_history.o pmgrid.o mpishorthand.o hycoef.o ioFileMod.o ppgrid.o units.o cam_pio_utils.o time_manager.o shr_sys_mod.mod string_utils.o ncdio_atm.o abortutils.o pio.mod cam_control_mod.o physics_types.o shr_const_mod.mod cam_logfile.o perf_mod.mod namelist_utils.o shr_cal_mod.mod shr_kind_mod.mod mod_comm.o 
+micro_mg.o : micro_mg.F90  
+micro_mg_cam.o : micro_mg_cam.F90 spmd_utils.o gamma_function.o cam_history.o conv_water.o mpishorthand.o phys_control.o cldwat2m_macro.o ppgrid.o units.o time_manager.o physconst.o micro_mg.o abortutils.o physics_types.o ref_pres.o cam_logfile.o namelist_utils.o wv_saturation.o shr_kind_mod.mod constituents.o physics_buffer.o 
+microp_aero.o : microp_aero.F90 spmd_utils.o cam_history.o mpishorthand.o phys_control.o ndrop_bam.o ndrop.o ppgrid.o units.o physconst.o nucleate_ice.o abortutils.o error_function.o physics_types.o ref_pres.o cam_logfile.o rad_constituents.o namelist_utils.o wv_saturation.o shr_kind_mod.mod physics_buffer.o constituents.o 
+microp_driver.o : microp_driver.F90 micro_mg_cam.o phys_control.o cldwat2m_macro.o ppgrid.o abortutils.o physics_types.o cam_logfile.o perf_mod.mod microp_aero.o shr_kind_mod.mod physics_buffer.o 
+microphysics.o : microphysics.F90 module_mp_graupel.o abortutils.o grid.o ecppvars.o params.o clubbvars.o vars.o drop_activation.o 
+mo_adjrxt.o : mo_adjrxt.F90 chem_mods.o ppgrid.o shr_kind_mod.mod 
+mo_aero_settling.o : mo_aero_settling.F90 chem_mods.o cam_history.o ppgrid.o physconst.o shr_kind_mod.mod 
+mo_aerosols.o : mo_aerosols.F90 spmd_utils.o mo_chem_utls.o chem_mods.o cam_history.o ppgrid.o cam_logfile.o wv_saturation.o shr_kind_mod.mod 
+mo_airglow.o : mo_airglow.F90 mo_chem_utls.o chem_mods.o cam_history.o ppgrid.o physconst.o abortutils.o shr_kind_mod.mod 
+mo_airmas.o : mo_airmas.F90 ppgrid.o mo_params.o shr_kind_mod.mod 
+mo_airplane.o : mo_airplane.F90 spmd_utils.o mo_chem_utls.o chem_mods.o phys_grid.o cam_history.o interpolate_data.o ioFileMod.o mo_constants.o ppgrid.o cam_pio_utils.o abortutils.o pio.mod phys_gmean.o cam_logfile.o shr_kind_mod.mod 
+mo_apex.o : mo_apex.F90 dyn_grid.o phys_grid.o cam_history.o ppgrid.o physconst.o abortutils.o cam_control_mod.o cam_logfile.o shr_kind_mod.mod 
+mo_aurora.o : mo_aurora.F90 dyn_grid.o spmd_utils.o mo_chem_utls.o chem_mods.o phys_grid.o cam_history.o pmgrid.o ppgrid.o mo_apex.o physconst.o ref_pres.o cam_logfile.o shr_kind_mod.mod constituents.o physics_buffer.o mag_parms.o 
+mo_calcoe.o : mo_calcoe.F90 ppgrid.o shr_kind_mod.mod 
+mo_chem_utls.o : mo_chem_utls.F90 chem_mods.o mo_tracname.o gas_wetdep_opts.o 
+mo_chemini.o : mo_chemini.F90 mo_solarproton.o spmd_utils.o mo_photo.o mo_strato_sad.o mo_lightning.o mo_usrrxt.o mo_setsox.o mo_sulf.o mo_setsoa.o mo_airglow.o mo_chem_utls.o mo_fstrat.o mo_solar_parms.o mo_gas_phase_chemdr.o pmgrid.o mo_sad.o mo_waccm_hrates.o mo_aerosols.o mo_airplane.o mo_mean_mass.o mo_cph.o mo_srf_emissions.o mo_setinv.o mo_setext.o mo_neu_wetdep.o m_types.o seq_drydep_mod.mod mo_drydep.o mo_synoz.o mo_imp_sol.o mo_exp_sol.o abortutils.o mo_heatnirco2.o mo_mass_xforms.o tracer_srcs.o mo_strato_rates.o mo_extfrc.o mo_sethet.o cam_logfile.o euvac.o tracer_cnst.o shr_kind_mod.mod clybry_fam.o physics_buffer.o mo_aurora.o 
+mo_chm_diags.o : mo_chm_diags.F90 dyn_grid.o mo_jeuv.o mo_chem_utls.o chem_mods.o phys_grid.o cam_history.o phys_control.o mo_constants.o ppgrid.o mo_tracname.o modal_aero_data.o shr_kind_mod.mod physics_buffer.o constituents.o 
+mo_constants.o : mo_constants.F90 physconst.o shr_kind_mod.mod 
+mo_cph.o : mo_cph.F90 mo_chem_utls.o chem_mods.o cam_history.o ppgrid.o shr_kind_mod.mod 
+mo_drydep.o : mo_drydep.F90 dyn_grid.o spmd_utils.o mo_chem_utls.o chem_mods.o phys_grid.o camsrfexch.o mo_regrider.o dycore.o pmgrid.o phys_control.o mpishorthand.o ioFileMod.o mo_constants.o ppgrid.o mo_tracname.o seq_drydep_mod.mod cam_pio_utils.o time_manager.o physconst.o string_utils.o metdata.o ncdio_atm.o abortutils.o pio.mod scamMod.o physics_types.o cam_logfile.o filenames.o shr_kind_mod.mod constituents.o shr_scam_mod.mod 
+mo_exp_sol.o : mo_exp_sol.F90 mo_prod_loss.o chem_mods.o cam_history.o mo_indprd.o ppgrid.o mo_tracname.o shr_kind_mod.mod 
+mo_extfrc.o : mo_extfrc.F90 spmd_utils.o mo_chem_utls.o chem_mods.o cam_history.o phys_control.o ppgrid.o mo_tracname.o tracer_data.o cam_pio_utils.o abortutils.o pio.mod physics_types.o cam_logfile.o shr_kind_mod.mod physics_buffer.o 
+mo_flbc.o : mo_flbc.F90 spmd_utils.o time_utils.o phys_grid.o interpolate_data.o ioFileMod.o mo_constants.o ppgrid.o m_types.o cam_pio_utils.o time_manager.o string_utils.o abortutils.o pio.mod physics_types.o phys_gmean.o cam_logfile.o shr_kind_mod.mod constituents.o 
+mo_fstrat.o : mo_fstrat.F90 dyn_grid.o spmd_utils.o mo_chem_utls.o chem_mods.o phys_grid.o interpolate_data.o mpishorthand.o ioFileMod.o mo_constants.o ppgrid.o mo_tracname.o cam_pio_utils.o time_manager.o mo_synoz.o abortutils.o pio.mod cam_logfile.o shr_kind_mod.mod constituents.o 
+mo_gas_phase_chemdr.o : mo_gas_phase_chemdr.F90 spmd_utils.o mo_photo.o mo_strato_sad.o mo_lightning.o mz_aerosols_intr.o charge_neutrality.o mo_setsox.o mo_usrrxt.o mo_sulf.o modal_aero_coag.o mo_setsoa.o infnan.o mo_chem_utls.o chem_mods.o phys_grid.o mo_fstrat.o mo_aero_settling.o mo_phtadj.o cam_history.o mo_sad.o mo_aerosols.o phys_control.o shr_orb_mod.mod mo_mean_mass.o modal_aero_newnuc.o mo_srf_emissions.o mo_setinv.o progseasalts_intr.o mo_setext.o mo_flbc.o mo_neu_wetdep.o ppgrid.o mo_tracname.o seq_drydep_mod.mod mo_drydep.o mo_setrxt.o time_manager.o physconst.o llnl_O1D_to_2OH_adj.o dust_intr.o modal_aero_data.o mo_imp_sol.o mo_exp_sol.o abortutils.o cam_control_mod.o mo_mass_xforms.o shr_const_mod.mod mo_strato_rates.o modal_aero_gasaerexch.o rate_diags.o lin_strat_chem.o short_lived_species.o mo_sethet.o perf_mod.mod mo_negtrc.o wv_saturation.o mo_ghg_chem.o shr_kind_mod.mod physics_buffer.o constituents.o mo_adjrxt.o mo_chm_diags.o 
+mo_ghg_chem.o : mo_ghg_chem.F90 mo_chem_utls.o chem_mods.o cam_history.o chem_surfvals.o mo_flbc.o mo_constants.o ppgrid.o boundarydata.o abortutils.o physics_types.o shr_kind_mod.mod 
+mo_heatnirco2.o : mo_heatnirco2.F90 abortutils.o cam_logfile.o shr_kind_mod.mod 
+mo_imp_sol.o : mo_imp_sol.F90 mo_prod_loss.o mo_lu_solve.o mo_chem_utls.o mo_lin_matrix.o chem_mods.o mo_lu_factor.o cam_history.o mo_nln_matrix.o mo_indprd.o ppgrid.o mo_tracname.o time_manager.o abortutils.o cam_logfile.o shr_kind_mod.mod 
+mo_indprd.o : mo_indprd.F90 chem_mods.o ppgrid.o shr_kind_mod.mod 
+mo_inter.o : mo_inter.F90 abortutils.o cam_logfile.o shr_kind_mod.mod 
+mo_jeuv.o : mo_jeuv.F90 mo_chem_utls.o cam_history.o ioFileMod.o mo_jshort.o ppgrid.o units.o physconst.o abortutils.o cam_logfile.o euvac.o shr_kind_mod.mod 
+mo_jlong.o : mo_jlong.F90 spmd_utils.o solar_data.o chem_mods.o mpishorthand.o ioFileMod.o ppgrid.o physconst.o time_manager.o mo_util.o abortutils.o error_messages.o cam_logfile.o wrap_nf.o shr_kind_mod.mod 
+mo_jpl.o : mo_jpl.F90 shr_kind_mod.mod 
+mo_jshort.o : mo_jshort.F90 spmd_utils.o solar_data.o chem_mods.o phys_control.o ioFileMod.o ppgrid.o mo_constants.o units.o cam_pio_utils.o time_manager.o physconst.o mo_util.o abortutils.o pio.mod error_messages.o cam_logfile.o shr_kind_mod.mod 
+mo_lightning.o : mo_lightning.F90 dyn_grid.o spmd_utils.o repro_sum_mod.o mo_chem_utls.o camsrfexch.o phys_grid.o mo_regrider.o cam_history.o ioFileMod.o mo_constants.o ppgrid.o physconst.o abortutils.o physics_types.o cam_logfile.o shr_kind_mod.mod physics_buffer.o 
+mo_lin_matrix.o : mo_lin_matrix.F90 chem_mods.o shr_kind_mod.mod 
+mo_lu_factor.o : mo_lu_factor.F90 shr_kind_mod.mod 
+mo_lu_solve.o : mo_lu_solve.F90 shr_kind_mod.mod 
+mo_lymana.o : mo_lymana.F90 ppgrid.o mo_params.o shr_kind_mod.mod 
+mo_mass_xforms.o : mo_mass_xforms.F90 infnan.o mo_chem_utls.o chem_mods.o ppgrid.o m_spc_id.o modal_aero_data.o shr_kind_mod.mod physics_buffer.o 
+mo_mean_mass.o : mo_mean_mass.F90 mo_chem_utls.o chem_mods.o phys_control.o ppgrid.o physconst.o abortutils.o shr_kind_mod.mod 
+mo_msis_ubc.o : mo_msis_ubc.F90 spmd_utils.o phys_grid.o pmgrid.o ppgrid.o physconst.o time_manager.o abortutils.o ref_pres.o cam_logfile.o shr_kind_mod.mod constituents.o 
+mo_negtrc.o : mo_negtrc.F90 chem_mods.o ppgrid.o shr_kind_mod.mod 
+mo_neu_wetdep.o : mo_neu_wetdep.F90 spmd_utils.o phys_grid.o cam_history.o ppgrid.o seq_drydep_mod.mod abortutils.o gas_wetdep_opts.o shr_const_mod.mod cam_logfile.o shr_kind_mod.mod constituents.o 
+mo_nln_matrix.o : mo_nln_matrix.F90 chem_mods.o shr_kind_mod.mod 
+mo_params.o : mo_params.F90 physconst.o shr_kind_mod.mod 
+mo_pchem.o : mo_pchem.F90 mo_xsections.o ppgrid.o mo_params.o cam_logfile.o shr_kind_mod.mod 
+mo_photo.o : mo_photo.F90 dyn_grid.o spmd_utils.o mo_photoin.o mo_jeuv.o solar_data.o mo_chem_utls.o chem_mods.o phys_grid.o mo_solar_parms.o interpolate_data.o phys_control.o ioFileMod.o mo_jshort.o progseasalts_intr.o mo_jlong.o mo_constants.o ppgrid.o cam_pio_utils.o mo_seto2.o time_manager.o mo_wavelen.o mo_tuv_inti.o dust_intr.o abortutils.o pio.mod mo_params.o ref_pres.o cam_logfile.o euvac.o shr_kind_mod.mod physics_buffer.o 
+mo_photoin.o : mo_photoin.F90 mo_wavelab.o mo_airmas.o mo_setozo.o mo_setz.o chem_mods.o mo_rtlink.o mo_setcld.o ppgrid.o mo_sphers.o mo_seto2.o mo_wavelen.o mo_tuv_inti.o mo_zadj.o mo_setaer.o abortutils.o mo_pchem.o mo_params.o cam_logfile.o shr_kind_mod.mod mo_setair.o 
+mo_phtadj.o : mo_phtadj.F90 chem_mods.o ppgrid.o shr_kind_mod.mod 
+mo_prod_loss.o : mo_prod_loss.F90 ppgrid.o shr_kind_mod.mod 
+mo_ps2str.o : mo_ps2str.F90 mo_trislv.o ppgrid.o mo_constants.o mo_params.o shr_kind_mod.mod 
+mo_regrider.o : mo_regrider.F90 dycore.o ppgrid.o abortutils.o scamMod.o cam_logfile.o shr_kind_mod.mod 
+mo_rtlink.o : mo_rtlink.F90 ppgrid.o mo_ps2str.o mo_params.o shr_kind_mod.mod 
+mo_rxt_rates_conv.o : mo_rxt_rates_conv.F90 shr_kind_mod.mod 
+mo_sad.o : mo_sad.F90 cam_history.o ppgrid.o cam_pio_utils.o time_manager.o physconst.o abortutils.o m_sad_data.o ref_pres.o cam_logfile.o shr_kind_mod.mod physics_buffer.o 
+mo_schu.o : mo_schu.F90 ppgrid.o shr_kind_mod.mod 
+mo_setaer.o : mo_setaer.F90 mo_chem_utls.o chem_mods.o progseasalts_intr.o ppgrid.o mo_constants.o dust_intr.o shr_kind_mod.mod 
+mo_setair.o : mo_setair.F90 ppgrid.o mo_params.o shr_kind_mod.mod 
+mo_setcld.o : mo_setcld.F90 mo_waveo3.o ppgrid.o mo_params.o cam_logfile.o shr_kind_mod.mod 
+mo_setext.o : mo_setext.F90 mo_solarproton.o spmd_utils.o mo_lightning.o mo_chem_utls.o chem_mods.o cam_history.o mo_airplane.o ppgrid.o mo_synoz.o tracer_srcs.o mo_extfrc.o cam_logfile.o shr_kind_mod.mod physics_buffer.o mo_aurora.o 
+mo_sethet.o : mo_sethet.F90 spmd_utils.o mo_chem_utls.o chem_mods.o phys_grid.o ppgrid.o physconst.o abortutils.o gas_wetdep_opts.o cam_logfile.o shr_kind_mod.mod 
+mo_setinv.o : mo_setinv.F90 spmd_utils.o mo_chem_utls.o chem_mods.o cam_history.o mo_constants.o ppgrid.o cam_logfile.o tracer_cnst.o shr_kind_mod.mod physics_buffer.o 
+mo_seto2.o : mo_seto2.F90 spmd_utils.o mo_schu.o ioFileMod.o ppgrid.o cam_pio_utils.o mo_wavelen.o mo_lymana.o mo_inter.o abortutils.o pio.mod mo_params.o cam_logfile.o shr_kind_mod.mod 
+mo_setozo.o : mo_setozo.F90 mo_waveo3.o ppgrid.o mo_params.o shr_kind_mod.mod 
+mo_setrxt.o : mo_setrxt.F90 chem_mods.o mo_jpl.o ppgrid.o shr_kind_mod.mod 
+mo_setsoa.o : mo_setsoa.F90 spmd_utils.o mo_chem_utls.o chem_mods.o cam_history.o ppgrid.o abortutils.o cam_control_mod.o cam_logfile.o shr_kind_mod.mod physics_buffer.o 
+mo_setsox.o : mo_setsox.F90 spmd_utils.o mo_chem_utls.o chem_mods.o cam_history.o phys_control.o mo_constants.o ppgrid.o physconst.o modal_aero_data.o cam_logfile.o shr_kind_mod.mod 
+mo_setz.o : mo_setz.F90 chem_mods.o ppgrid.o mo_tuv_inti.o abortutils.o mo_params.o cam_logfile.o shr_kind_mod.mod mo_calcoe.o 
+mo_sim_dat.o : mo_sim_dat.F90 chem_mods.o mo_tracname.o abortutils.o cam_logfile.o shr_kind_mod.mod 
+mo_snoe.o : mo_snoe.F90 spmd_utils.o phys_grid.o ioFileMod.o mo_constants.o ppgrid.o cam_pio_utils.o time_manager.o physconst.o abortutils.o pio.mod cam_logfile.o shr_kind_mod.mod constituents.o 
+mo_solar_parms.o : mo_solar_parms.F90 spmd_utils.o time_utils.o ioFileMod.o cam_pio_utils.o time_manager.o abortutils.o pio.mod error_messages.o cam_logfile.o shr_kind_mod.mod 
+mo_solarproton.o : mo_solarproton.F90 spehox.o ppgrid.o mo_apex.o physconst.o spedata.o shr_kind_mod.mod 
+mo_sphers.o : mo_sphers.F90 ppgrid.o mo_constants.o mo_params.o shr_kind_mod.mod 
+mo_srf_emissions.o : mo_srf_emissions.F90 spmd_utils.o mo_chem_utls.o chem_mods.o ioFileMod.o chem_surfvals.o mo_constants.o ppgrid.o mo_tracname.o tracer_data.o cam_pio_utils.o time_manager.o string_utils.o abortutils.o pio.mod physics_types.o cam_logfile.o shr_kind_mod.mod physics_buffer.o 
+mo_strato_rates.o : mo_strato_rates.F90 mo_chem_utls.o chem_mods.o mo_aero_settling.o mo_sad.o ppgrid.o cam_logfile.o shr_kind_mod.mod 
+mo_strato_sad.o : mo_strato_sad.F90 spmd_utils.o time_utils.o mo_chem_utls.o phys_grid.o mo_regrider.o interpolate_data.o ioFileMod.o mo_constants.o ppgrid.o m_types.o cam_pio_utils.o time_manager.o string_utils.o abortutils.o pio.mod mo_strato_rates.o cam_logfile.o shr_kind_mod.mod 
+mo_sulf.o : mo_sulf.F90 dyn_grid.o spmd_utils.o mo_chem_utls.o phys_grid.o mo_regrider.o mpishorthand.o ioFileMod.o ppgrid.o physconst.o abortutils.o cam_logfile.o wrap_nf.o shr_kind_mod.mod 
+mo_synoz.o : mo_synoz.F90 dyn_grid.o spmd_utils.o mo_chem_utls.o chem_mods.o phys_grid.o ppgrid.o physconst.o abortutils.o ref_pres.o cam_logfile.o shr_kind_mod.mod 
+mo_tgcm_ubc.o : mo_tgcm_ubc.F90 cam_history.o ppgrid.o tracer_data.o abortutils.o physics_types.o cam_logfile.o shr_kind_mod.mod physics_buffer.o constituents.o 
+mo_tracname.o : mo_tracname.F90 chem_mods.o 
+mo_trislv.o : mo_trislv.F90 shr_kind_mod.mod 
+mo_tuv_inti.o : mo_tuv_inti.F90 spmd_utils.o mo_wavelab.o chem_mods.o mo_schu.o mo_waveall.o ioFileMod.o mo_xsections.o mo_waveo3.o cam_pio_utils.o mo_wavelen.o mo_zadj.o abortutils.o pio.mod mo_params.o cam_logfile.o shr_kind_mod.mod 
+mo_usrrxt.o : mo_usrrxt.F90 spmd_utils.o mo_chem_utls.o chem_mods.o mo_setinv.o mo_constants.o ppgrid.o modal_aero_data.o abortutils.o ref_pres.o cam_logfile.o shr_kind_mod.mod physics_buffer.o 
+mo_util.o : mo_util.F90 shr_kind_mod.mod 
+mo_waccm_hrates.o : mo_waccm_hrates.F90 mo_photo.o mo_jeuv.o mo_usrrxt.o mo_airglow.o mo_chem_utls.o chem_mods.o phys_grid.o set_cp.o cam_history.o mo_gas_phase_chemdr.o phys_control.o shr_orb_mod.mod mo_mean_mass.o mo_cph.o mo_setinv.o mo_jshort.o mo_jlong.o mo_constants.o ppgrid.o mo_setrxt.o time_manager.o physconst.o mo_heatnirco2.o cam_control_mod.o mo_mass_xforms.o physics_types.o short_lived_species.o ref_pres.o cam_logfile.o shr_kind_mod.mod physics_buffer.o constituents.o mo_adjrxt.o mo_aurora.o 
+mo_waveall.o : mo_waveall.F90 mo_params.o shr_kind_mod.mod 
+mo_wavelab.o : mo_wavelab.F90 mo_params.o shr_kind_mod.mod 
+mo_wavelen.o : mo_wavelen.F90 mo_params.o shr_kind_mod.mod 
+mo_waveo3.o : mo_waveo3.F90 mo_params.o shr_kind_mod.mod 
+mo_xsections.o : mo_xsections.F90 mo_waveall.o mo_waveo3.o ppgrid.o abortutils.o mo_params.o cam_logfile.o shr_kind_mod.mod 
+mo_zadj.o : mo_zadj.F90 shr_kind_mod.mod 
+mod_comm.o : mod_comm.F90 cam_logfile.o perf_mod.mod shr_kind_mod.mod 
+modal_aer_opt.o : modal_aer_opt.F90 spmd_utils.o cam_history.o mpishorthand.o phys_control.o ioFileMod.o radconstants.o ppgrid.o units.o cam_pio_utils.o physconst.o cam_history_support.o abortutils.o pio.mod physics_types.o ref_pres.o cam_logfile.o perf_mod.mod rad_constituents.o namelist_utils.o shr_kind_mod.mod physics_buffer.o constituents.o 
+modal_aero_calcsize.o : modal_aero_calcsize.F90 spmd_utils.o cam_history.o phys_control.o ppgrid.o modal_aero_rename.o physconst.o modal_aero_data.o abortutils.o physics_types.o cam_logfile.o rad_constituents.o shr_kind_mod.mod constituents.o physics_buffer.o 
+modal_aero_coag.o : modal_aero_coag.F90 spmd_utils.o chem_mods.o cam_history.o phys_control.o ppgrid.o mo_constants.o physconst.o modal_aero_data.o abortutils.o modal_aero_gasaerexch.o ref_pres.o shr_kind_mod.mod constituents.o 
+modal_aero_data.o : modal_aero_data.F90 radconstants.o time_manager.o abortutils.o shr_kind_mod.mod physics_buffer.o constituents.o 
+modal_aero_deposition.o : modal_aero_deposition.F90 camsrfexch.o ppgrid.o abortutils.o shr_kind_mod.mod constituents.o 
+modal_aero_gasaerexch.o : modal_aero_gasaerexch.F90 spmd_utils.o chem_mods.o cam_history.o phys_control.o ppgrid.o mo_tracname.o modal_aero_rename.o physconst.o modal_aero_data.o abortutils.o shr_kind_mod.mod constituents.o 
+modal_aero_initialize_data.o : modal_aero_initialize_data.F90 spmd_utils.o mz_aerosols_intr.o modal_aero_coag.o cam_history.o pmgrid.o phys_control.o modal_aero_newnuc.o ppgrid.o modal_aero_rename.o physconst.o time_manager.o modal_aero_data.o modal_aero_calcsize.o abortutils.o modal_aero_gasaerexch.o cam_logfile.o rad_constituents.o modal_aero_deposition.o physics_buffer.o constituents.o aerodep_flx.o 
+modal_aero_newnuc.o : modal_aero_newnuc.F90 spmd_utils.o chem_mods.o cam_history.o phys_control.o ppgrid.o mo_constants.o modal_aero_rename.o physconst.o modal_aero_data.o abortutils.o ref_pres.o wv_saturation.o shr_kind_mod.mod constituents.o 
+modal_aero_rename.o : modal_aero_rename.F90 spmd_utils.o chem_mods.o mo_constants.o ppgrid.o units.o physconst.o modal_aero_data.o abortutils.o shr_kind_mod.mod constituents.o 
+modal_aero_wateruptake.o : modal_aero_wateruptake.F90 crmdims.o cam_history.o phys_control.o ppgrid.o physconst.o physics_types.o cam_logfile.o rad_constituents.o wv_saturation.o shr_kind_mod.mod physics_buffer.o 
+module_data_ecpp1.o : module_data_ecpp1.F90 shr_kind_mod.mod 
+module_data_mosaic_asect.o : module_data_mosaic_asect.F90  
+module_data_radm2.o : module_data_radm2.F90  
+module_ecpp_crm_driver.o : module_ecpp_crm_driver.F90 module_ecpp_stats.o module_mp_graupel.o abortutils.o module_ecpp_ppdriver2.o grid.o module_data_ecpp1.o ecppvars.o clubbvars.o microphysics.o vars.o 
+module_ecpp_ppdriver2.o : module_ecpp_ppdriver2.F90 module_ecpp_util.o cam_history.o module_ecpp_td2clm.o ppgrid.o crmclouds_camaerosols.o module_data_mosaic_asect.o time_manager.o physconst.o modal_aero_data.o abortutils.o physics_types.o module_data_ecpp1.o ecppvars.o shr_kind_mod.mod physics_buffer.o constituents.o 
+module_ecpp_stats.o : module_ecpp_stats.F90 abortutils.o module_data_ecpp1.o ecppvars.o 
+module_ecpp_td2clm.o : module_ecpp_td2clm.F90 module_ecpp_util.o ecpp_modal_aero_activate.o module_data_radm2.o ecpp_modal_wetscav.o module_data_mosaic_asect.o ecpp_modal_cloudchem.o abortutils.o module_data_ecpp1.o perf_mod.mod physics_buffer.o 
+module_ecpp_util.o : module_ecpp_util.F90 abortutils.o module_data_ecpp1.o 
+module_mp_graupel.o : module_mp_graupel.F90 abortutils.o params.o drop_activation.o 
+molec_diff.o : molec_diff.F90 infnan.o phys_control.o ppgrid.o physconst.o physics_types.o perf_mod.mod upper_bc.o physics_buffer.o constituents.o 
+mp_assign_to_cpu.o : mp_assign_to_cpu.c  
+mpishorthand.o : mpishorthand.F  
+msise00.o : msise00.F90 cam_logfile.o shr_kind_mod.mod 
+mz_aerosols_intr.o : mz_aerosols_intr.F90 spmd_utils.o sulchem.o mo_chem_utls.o chem_mods.o camsrfexch.o cam_history.o pmgrid.o phys_control.o drydep_mod.o progseasalts_intr.o wetdep.o ppgrid.o dust_sediment_mod.o mo_drydep.o physconst.o dust_intr.o modal_aero_data.o abortutils.o gas_wetdep_opts.o physics_types.o cam_logfile.o tracer_cnst.o shr_kind_mod.mod modal_aero_deposition.o physics_buffer.o constituents.o aerodep_flx.o 
+namelist_utils.o : namelist_utils.F90 string_utils.o 
+ncdio_atm.o : ncdio_atm.F90 dyn_grid.o spmd_utils.o xpavg_mod.o phys_grid.o dycore.o ppgrid.o cam_pio_utils.o shr_sys_mod.mod string_utils.o abortutils.o pio.mod scamMod.o cam_logfile.o shr_kind_mod.mod constituents.o shr_scam_mod.mod 
+ndrop.o : ndrop.F90 spmd_utils.o cam_history.o phys_control.o ppgrid.o physconst.o modal_aero_data.o abortutils.o error_function.o physics_types.o ref_pres.o cam_logfile.o rad_constituents.o wv_saturation.o shr_kind_mod.mod physics_buffer.o constituents.o 
+ndrop_bam.o : ndrop_bam.F90 spmd_utils.o cam_history.o ppgrid.o physconst.o abortutils.o error_function.o ref_pres.o cam_logfile.o rad_constituents.o wv_saturation.o shr_kind_mod.mod 
+nucleate_ice.o : nucleate_ice.F90 cam_logfile.o wv_saturation.o shr_kind_mod.mod 
+oldcloud.o : oldcloud.F90 cam_history.o radconstants.o ppgrid.o physconst.o cam_history_support.o abortutils.o physics_types.o rad_constituents.o ebert_curry.o shr_kind_mod.mod constituents.o physics_buffer.o 
+p_d_adjust.o : p_d_adjust.F90 parutilitiesmodule.o repro_sum_mod.o dynamics_vars.o cam_logfile.o perf_mod.mod shr_kind_mod.mod 
+par_vecsum.o : par_vecsum.F90 parutilitiesmodule.o shr_kind_mod.mod 
+par_xsum.o : par_xsum.F90 parutilitiesmodule.o repro_sum_mod.o dynamics_vars.o FVperf_module.o cam_logfile.o shr_kind_mod.mod 
+params.o : params.F90 shr_const_mod.mod grid.o 
+parrrsw.o : parrrsw.f90 shr_kind_mod.mod 
+parrrtm.o : parrrtm.f90  
+parutilitiesmodule.o : parutilitiesmodule.F90 decompmodule.o cam_logfile.o ghostmodule.o shr_kind_mod.mod mod_comm.o debugutilitiesmodule.o pilgrim.h debug.h
+pbl_utils.o : pbl_utils.F90 shr_kind_mod.mod 
+periodic.o : periodic.F90 crmtracers.o microphysics.o vars.o 
+pfixer.o : pfixer.F90 spmd_utils.o parutilitiesmodule.o dynamics_vars.o spmd_dyn.o mpishorthand.o hycoef.o time_manager.o commap.o metdata.o abortutils.o cam_logfile.o shr_kind_mod.mod mod_comm.o 
+pft_module.o : pft_module.F90 fv_control_mod.o shr_kind_mod.mod 
+phys_control.o : phys_control.F90 spmd_utils.o mpishorthand.o units.o abortutils.o cam_logfile.o namelist_utils.o shr_kind_mod.mod 
+phys_debug.o : phys_debug.F90 camsrfexch.o ppgrid.o physics_types.o cam_logfile.o phys_debug_util.o shr_kind_mod.mod constituents.o 
+phys_debug_util.o : phys_debug_util.F90 spmd_utils.o phys_grid.o mpishorthand.o units.o abortutils.o cam_logfile.o namelist_utils.o shr_kind_mod.mod 
+phys_gmean.o : phys_gmean.F90 dyn_grid.o spmd_utils.o repro_sum_mod.o phys_grid.o dycore.o mpishorthand.o ppgrid.o physconst.o rgrid.o physics_types.o cam_logfile.o perf_mod.mod shr_kind_mod.mod constituents.o 
+phys_grid.o : phys_grid.F90 dyn_grid.o spmd_utils.o spmd_dyn.o dycore.o pmgrid.o mpishorthand.o ppgrid.o physconst.o abortutils.o cam_logfile.o perf_mod.mod m_mergesorts.mod shr_kind_mod.mod mod_comm.o 
+phys_prop.o : phys_prop.F90 spmd_utils.o ioFileMod.o radconstants.o cam_pio_utils.o abortutils.o pio.mod cam_logfile.o shr_kind_mod.mod 
+physconst.o : physconst.F90 spmd_utils.o mpishorthand.o ppgrid.o units.o abortutils.o shr_const_mod.mod cam_logfile.o namelist_utils.o shr_kind_mod.mod 
+physics_buffer.o : physics_buffer.F90 dyn_grid.o spmd_utils.o phys_grid.o ppgrid.o cam_pio_utils.o abortutils.o pio.mod cam_logfile.o buffer.o shr_kind_mod.mod constituents.o dtypes.h
+physics_types.o : physics_types.F90 infnan.o phys_grid.o dycore.o pmgrid.o phys_control.o ppgrid.o physconst.o abortutils.o geopotential.o scamMod.o shr_const_mod.mod cam_logfile.o shr_kind_mod.mod constituents.o 
+physpkg.o : physpkg.F90 dyn_grid.o ghg_data.o spmd_utils.o mo_lightning.o rad_solar_var.o prescribed_ghg.o charge_neutrality.o cam3_ozone_data.o solar_data.o aerosol_intr.o infnan.o convect_shallow.o camsrfexch.o phys_grid.o ionosphere.o cloud_rad_props.o cloud_diagnostics.o cam_diagnostics.o cam_history.o cldwat.o mo_gas_phase_chemdr.o dycore.o cmparray_mod.o conv_water.o mpishorthand.o phys_control.o chemistry.o cam_initfiles.o shr_orb_mod.mod chem_surfvals.o radconstants.o flux_avg.o ppgrid.o prescribed_ozone.o aircraft_emit.o polar_avg.o macrop_driver.o time_manager.o physconst.o exbdrift.o tropopause.o prescribed_aero.o carma_intr.o string_utils.o modal_aero_data.o aer_rad_props.o aoa_tracers.o metdata.o ncdio_atm.o prescribed_volcaero.o abortutils.o convect_deep.o rayleigh_friction.o pio.mod check_energy.o co2_cycle.o cam_control_mod.o scamMod.o microp_driver.o pbl_utils.o physics_types.o radiation.o clubb_intr.o cloud_fraction.o phys_gmean.o ref_pres.o short_lived_species.o phys_debug_util.o cam_logfile.o efield.o vertical_diffusion.o perf_mod.mod rad_constituents.o crm_physics.o gw_drag.o iondrag.o cam3_aero_data.o majorsp_diffusion.o tracers.o shr_kind_mod.mod clybry_fam.o comsrf.o sslt_rebin.o carma_flags_mod.o stratiform.o physics_buffer.o constituents.o aerodep_flx.o radheat.o 
+pkez.o : pkez.F90 shr_kind_mod.mod 
+pkg_cld_sediment.o : pkg_cld_sediment.F90 spmd_utils.o pkg_cldoptics.o cldwat.o mpishorthand.o ppgrid.o units.o physconst.o abortutils.o cam_logfile.o namelist_utils.o shr_kind_mod.mod 
+pkg_cldoptics.o : pkg_cldoptics.F90 phys_control.o ppgrid.o physconst.o shr_kind_mod.mod 
+pmgrid.o : pmgrid.F90 decompmodule.o shr_kind_mod.mod 
+polar_avg.o : polar_avg.F90 dyn_grid.o repro_sum_mod.o phys_grid.o dycore.o mpishorthand.o ppgrid.o shr_kind_mod.mod 
+ppgrid.o : ppgrid.F90  
+precip_fall.o : precip_fall.F90 params.o vars.o 
+prescribed_aero.o : prescribed_aero.F90 spmd_utils.o cam_history.o mpishorthand.o ppgrid.o tracer_data.o units.o string_utils.o abortutils.o pio.mod error_messages.o physics_types.o cam_logfile.o namelist_utils.o shr_kind_mod.mod physics_buffer.o 
+prescribed_ghg.o : prescribed_ghg.F90 spmd_utils.o cam_history.o mpishorthand.o ppgrid.o tracer_data.o units.o physconst.o string_utils.o abortutils.o pio.mod error_messages.o physics_types.o cam_logfile.o namelist_utils.o shr_kind_mod.mod physics_buffer.o 
+prescribed_ozone.o : prescribed_ozone.F90 spmd_utils.o cam_history.o phys_control.o mpishorthand.o ppgrid.o tracer_data.o units.o physconst.o string_utils.o abortutils.o pio.mod error_messages.o cam_control_mod.o physics_types.o cam_logfile.o namelist_utils.o shr_kind_mod.mod physics_buffer.o 
+prescribed_volcaero.o : prescribed_volcaero.F90 spmd_utils.o cam_history.o mpishorthand.o ppgrid.o tracer_data.o units.o physconst.o tropopause.o string_utils.o abortutils.o pio.mod error_messages.o physics_types.o cam_logfile.o namelist_utils.o shr_kind_mod.mod physics_buffer.o 
+press_grad.o : press_grad.F90 vars.o 
+press_rhs.o : press_rhs.F90 vars.o 
+pressure.o : pressure.F90 vars.o 
+progseasalts_intr.o : progseasalts_intr.F90 spmd_utils.o mo_chem_utls.o phys_grid.o camsrfexch.o cam_history.o phys_control.o drydep_mod.o wetdep.o mo_constants.o ppgrid.o dust_sediment_mod.o time_manager.o physconst.o physics_types.o cam_logfile.o wv_saturation.o shr_kind_mod.mod constituents.o 
+pspect.o : pspect.F90  
+puminterfaces.o : puminterfaces.F90 parutilitiesmodule.o decompmodule.o shr_kind_mod.mod pilgrim.h
+qneg3.o : qneg3.F90 cam_logfile.o shr_kind_mod.mod 
+qneg4.o : qneg4.F90 phys_grid.o ppgrid.o physconst.o cam_logfile.o shr_kind_mod.mod constituents.o 
+quicksort.o : quicksort.F90 shr_kind_mod.mod 
+rad_constituents.o : rad_constituents.F90 spmd_utils.o cam_history.o mpishorthand.o radconstants.o ppgrid.o units.o physconst.o phys_prop.o abortutils.o error_messages.o physics_types.o cam_logfile.o namelist_utils.o shr_kind_mod.mod physics_buffer.o constituents.o 
+rad_solar_var.o : rad_solar_var.F90 solar_data.o radconstants.o mo_util.o abortutils.o shr_kind_mod.mod 
+radae.o : radae.F90 spmd_utils.o infnan.o pmgrid.o phys_control.o ioFileMod.o radconstants.o ppgrid.o cam_pio_utils.o abortutils.o pio.mod ref_pres.o cam_logfile.o filenames.o shr_kind_mod.mod 
+radconstants.o : radconstants.F90 abortutils.o shr_kind_mod.mod 
+radheat.o : radheat.F90 pmgrid.o chemistry.o ppgrid.o metdata.o physics_types.o shr_kind_mod.mod physics_buffer.o 
+radiation.o : radiation.F90 parrrtm.o spmd_utils.o rad_solar_var.o hirsbtpar.o crmdims.o hirsbt.o camsrfexch.o phys_grid.o cloud_rad_props.o rrtmg_state.o cam_history.o interpolate_data.o phys_control.o shr_orb_mod.mod radconstants.o pspect.o radlw.o ppgrid.o radsw.o time_manager.o physconst.o cam_history_support.o modal_aero_data.o aer_rad_props.o abortutils.o modal_aer_opt.o error_messages.o cam_control_mod.o scamMod.o physics_types.o cam_logfile.o perf_mod.mod radiation_data.o rad_constituents.o crm_physics.o slingo.o cospsimulator_intr.o ebert_curry.o parrrsw.o cosp_share.o shr_kind_mod.mod constituents.o physics_buffer.o radheat.o 
+radiation_data.o : radiation_data.F90 spmd_utils.o camsrfexch.o cam_history.o phys_control.o mpishorthand.o radconstants.o ppgrid.o units.o cam_history_support.o abortutils.o physics_types.o rad_constituents.o namelist_utils.o shr_kind_mod.mod constituents.o physics_buffer.o 
+radlw.o : radlw.F90 parrrtm.o spmd_utils.o rrtmg_state.o cam_history.o rrtmg_lw_rad.o radconstants.o ppgrid.o rrtmg_lw_init.o physconst.o mcica_subcol_gen_lw.o abortutils.o scamMod.o ref_pres.o cam_logfile.o perf_mod.mod shr_kind_mod.mod 
+radsw.o : radsw.F90 mcica_subcol_gen_sw.o rrtmg_sw_rad.o rrtmg_state.o cam_history.o cmparray_mod.o phys_control.o radconstants.o ppgrid.o physconst.o abortutils.o scamMod.o rrtmg_sw_init.o cam_logfile.o perf_mod.mod parrrsw.o shr_kind_mod.mod 
+random.o : random.F90  
+rate_diags.o : rate_diags.F90 chem_mods.o cam_history.o mo_rxt_rates_conv.o ppgrid.o shr_kind_mod.mod 
+rayleigh_friction.o : rayleigh_friction.F90 spmd_utils.o ppgrid.o physics_types.o cam_logfile.o shr_kind_mod.mod 
+readinitial.o : readinitial.F90 pmgrid.o abortutils.o pio.mod scamMod.o cam_logfile.o shr_kind_mod.mod 
+redistributemodule.o : redistributemodule.F90 parutilitiesmodule.o decompmodule.o shr_kind_mod.mod debugutilitiesmodule.o pilgrim.h debug.h
+ref_pres.o : ref_pres.F90 dyn_grid.o spmd_utils.o mpishorthand.o ppgrid.o units.o abortutils.o namelist_utils.o shr_kind_mod.mod 
+repro_sum_mod.o : repro_sum_mod.F90 shr_sys_mod.mod perf_mod.mod shr_kind_mod.mod 
+repro_sum_x86.o : repro_sum_x86.c  
+restart_dynamics.o : restart_dynamics.F90 dyn_grid.o dynamics_vars.o pmgrid.o hycoef.o cam_pio_utils.o time_manager.o fv_control_mod.o metdata.o abortutils.o pio.mod cam_logfile.o dyn_comp.o dyn_internal_state.o shr_kind_mod.mod constituents.o 
+restart_physics.o : restart_physics.F90 dyn_grid.o spmd_utils.o prescribed_ghg.o radae.o camsrfexch.o phys_grid.o chemistry.o ioFileMod.o ppgrid.o prescribed_ozone.o cam_pio_utils.o units.o prescribed_aero.o prescribed_volcaero.o abortutils.o pio.mod co2_cycle.o cam_control_mod.o radiation.o cam_logfile.o cospsimulator_intr.o shr_kind_mod.mod comsrf.o physics_buffer.o constituents.o 
+rgrid.o : rgrid.F90 infnan.o pmgrid.o pspect.o 
+rrlw_cld.o : rrlw_cld.f90 shr_kind_mod.mod 
+rrlw_con.o : rrlw_con.f90 shr_kind_mod.mod 
+rrlw_kg01.o : rrlw_kg01.f90 shr_kind_mod.mod 
+rrlw_kg02.o : rrlw_kg02.f90 shr_kind_mod.mod 
+rrlw_kg03.o : rrlw_kg03.f90 shr_kind_mod.mod 
+rrlw_kg04.o : rrlw_kg04.f90 shr_kind_mod.mod 
+rrlw_kg05.o : rrlw_kg05.f90 shr_kind_mod.mod 
+rrlw_kg06.o : rrlw_kg06.f90 shr_kind_mod.mod 
+rrlw_kg07.o : rrlw_kg07.f90 shr_kind_mod.mod 
+rrlw_kg08.o : rrlw_kg08.f90 shr_kind_mod.mod 
+rrlw_kg09.o : rrlw_kg09.f90 shr_kind_mod.mod 
+rrlw_kg10.o : rrlw_kg10.f90 shr_kind_mod.mod 
+rrlw_kg11.o : rrlw_kg11.f90 shr_kind_mod.mod 
+rrlw_kg12.o : rrlw_kg12.f90 shr_kind_mod.mod 
+rrlw_kg13.o : rrlw_kg13.f90 shr_kind_mod.mod 
+rrlw_kg14.o : rrlw_kg14.f90 shr_kind_mod.mod 
+rrlw_kg15.o : rrlw_kg15.f90 shr_kind_mod.mod 
+rrlw_kg16.o : rrlw_kg16.f90 shr_kind_mod.mod 
+rrlw_ref.o : rrlw_ref.f90 shr_kind_mod.mod 
+rrlw_tbl.o : rrlw_tbl.f90 shr_kind_mod.mod 
+rrlw_vsn.o : rrlw_vsn.f90  
+rrlw_wvn.o : rrlw_wvn.f90 parrrtm.o shr_kind_mod.mod 
+rrsw_aer.o : rrsw_aer.f90 parrrsw.o shr_kind_mod.mod 
+rrsw_cld.o : rrsw_cld.f90 shr_kind_mod.mod 
+rrsw_con.o : rrsw_con.f90 shr_kind_mod.mod 
+rrsw_kg16.o : rrsw_kg16.f90 parrrsw.o shr_kind_mod.mod 
+rrsw_kg17.o : rrsw_kg17.f90 parrrsw.o shr_kind_mod.mod 
+rrsw_kg18.o : rrsw_kg18.f90 parrrsw.o shr_kind_mod.mod 
+rrsw_kg19.o : rrsw_kg19.f90 parrrsw.o shr_kind_mod.mod 
+rrsw_kg20.o : rrsw_kg20.f90 parrrsw.o shr_kind_mod.mod 
+rrsw_kg21.o : rrsw_kg21.f90 parrrsw.o shr_kind_mod.mod 
+rrsw_kg22.o : rrsw_kg22.f90 parrrsw.o shr_kind_mod.mod 
+rrsw_kg23.o : rrsw_kg23.f90 parrrsw.o shr_kind_mod.mod 
+rrsw_kg24.o : rrsw_kg24.f90 parrrsw.o shr_kind_mod.mod 
+rrsw_kg25.o : rrsw_kg25.f90 parrrsw.o shr_kind_mod.mod 
+rrsw_kg26.o : rrsw_kg26.f90 parrrsw.o shr_kind_mod.mod 
+rrsw_kg27.o : rrsw_kg27.f90 parrrsw.o shr_kind_mod.mod 
+rrsw_kg28.o : rrsw_kg28.f90 parrrsw.o shr_kind_mod.mod 
+rrsw_kg29.o : rrsw_kg29.f90 parrrsw.o shr_kind_mod.mod 
+rrsw_ref.o : rrsw_ref.f90 shr_kind_mod.mod 
+rrsw_tbl.o : rrsw_tbl.f90 shr_kind_mod.mod 
+rrsw_vsn.o : rrsw_vsn.f90  
+rrsw_wvn.o : rrsw_wvn.f90 parrrsw.o shr_kind_mod.mod 
+rrtmg_lw_cldprmc.o : rrtmg_lw_cldprmc.f90 parrrtm.o rrlw_vsn.o rrlw_cld.o rrlw_wvn.o shr_kind_mod.mod 
+rrtmg_lw_cldprop.o : rrtmg_lw_cldprop.f90 parrrtm.o rrlw_vsn.o rrlw_cld.o shr_kind_mod.mod 
+rrtmg_lw_init.o : rrtmg_lw_init.f90 parrrtm.o rrlw_kg11.o rrlw_kg05.o rrlw_kg01.o rrlw_kg15.o rrlw_vsn.o rrlw_kg10.o rrlw_con.o rrlw_kg07.o rrlw_tbl.o rrlw_kg14.o physconst.o rrlw_cld.o rrlw_kg02.o rrlw_kg12.o rrlw_wvn.o rrtmg_lw_setcoef.o rrlw_kg06.o rrlw_kg13.o shr_const_mod.mod rrlw_kg16.o rrlw_kg09.o shr_kind_mod.mod rrlw_kg03.o rrlw_kg08.o rrlw_kg04.o 
+rrtmg_lw_k_g.o : rrtmg_lw_k_g.f90 rrlw_kg11.o rrlw_kg05.o rrlw_kg01.o rrlw_kg15.o rrlw_vsn.o rrlw_kg10.o rrlw_kg07.o rrlw_kg14.o rrlw_kg02.o rrlw_kg12.o rrlw_kg06.o rrlw_kg13.o rrlw_kg16.o rrlw_kg09.o shr_kind_mod.mod rrlw_kg03.o rrlw_kg08.o rrlw_kg04.o 
+rrtmg_lw_rad.o : rrtmg_lw_rad.f90 parrrtm.o rrlw_vsn.o rrlw_con.o ppgrid.o rrtmg_lw_rtrnmc.o mcica_subcol_gen_lw.o rrlw_wvn.o rrtmg_lw_setcoef.o rrtmg_lw_cldprmc.o rrtmg_lw_taumol.o shr_kind_mod.mod 
+rrtmg_lw_rtrn.o : rrtmg_lw_rtrn.f90 parrrtm.o rrlw_vsn.o rrlw_con.o rrlw_tbl.o rrlw_wvn.o shr_kind_mod.mod 
+rrtmg_lw_rtrnmc.o : rrtmg_lw_rtrnmc.f90 parrrtm.o rrlw_vsn.o rrlw_con.o rrlw_tbl.o rrlw_wvn.o shr_kind_mod.mod 
+rrtmg_lw_rtrnmr.o : rrtmg_lw_rtrnmr.f90 parrrtm.o rrlw_vsn.o rrlw_con.o rrlw_tbl.o rrlw_wvn.o shr_kind_mod.mod 
+rrtmg_lw_setcoef.o : rrtmg_lw_setcoef.f90 parrrtm.o rrlw_vsn.o rrlw_ref.o rrlw_wvn.o shr_kind_mod.mod 
+rrtmg_lw_taumol.o : rrtmg_lw_taumol.f90 parrrtm.o rrlw_kg11.o rrlw_kg05.o rrlw_kg01.o rrlw_kg15.o rrlw_vsn.o rrlw_kg10.o rrlw_con.o rrlw_kg07.o rrlw_kg14.o rrlw_ref.o rrlw_kg02.o rrlw_kg12.o rrlw_wvn.o rrlw_kg06.o rrlw_kg13.o rrlw_kg16.o rrlw_kg09.o shr_kind_mod.mod rrlw_kg03.o rrlw_kg08.o rrlw_kg04.o 
+rrtmg_state.o : rrtmg_state.F90 camsrfexch.o ppgrid.o physconst.o physics_types.o ref_pres.o rad_constituents.o shr_kind_mod.mod physics_buffer.o 
+rrtmg_sw_cldprmc.o : rrtmg_sw_cldprmc.f90 rrsw_cld.o rrsw_wvn.o rrsw_vsn.o parrrsw.o shr_kind_mod.mod 
+rrtmg_sw_cldprop.o : rrtmg_sw_cldprop.f90 rrsw_cld.o rrsw_wvn.o rrsw_vsn.o parrrsw.o shr_kind_mod.mod 
+rrtmg_sw_init.o : rrtmg_sw_init.f90 rrsw_cld.o rrsw_kg29.o rrsw_kg20.o rrsw_con.o rrsw_kg17.o rrsw_wvn.o rrsw_kg28.o rrsw_kg23.o physconst.o rrsw_tbl.o rrtmg_sw_setcoef.o rrsw_kg22.o rrsw_aer.o rrsw_kg25.o shr_const_mod.mod rrsw_vsn.o rrsw_kg21.o rrsw_kg26.o rrsw_kg24.o rrsw_kg19.o rrsw_kg18.o parrrsw.o shr_kind_mod.mod rrsw_kg16.o rrsw_kg27.o 
+rrtmg_sw_k_g.o : rrtmg_sw_k_g.f90 rrsw_kg29.o rrsw_kg20.o rrsw_kg17.o rrsw_kg28.o rrsw_kg23.o rrsw_kg22.o rrsw_kg25.o rrsw_vsn.o rrsw_kg21.o rrsw_kg26.o rrsw_kg24.o rrsw_kg19.o rrsw_kg18.o shr_kind_mod.mod rrsw_kg16.o rrsw_kg27.o 
+rrtmg_sw_rad.o : rrtmg_sw_rad.f90 mcica_subcol_gen_sw.o rrsw_con.o rrsw_wvn.o rrtmg_sw_spcvmc.o rrtmg_sw_setcoef.o rrsw_aer.o rrtmg_sw_cldprop.o rrsw_vsn.o rrtmg_sw_cldprmc.o perf_mod.mod parrrsw.o shr_kind_mod.mod 
+rrtmg_sw_reftra.o : rrtmg_sw_reftra.f90 rrsw_tbl.o rrsw_vsn.o shr_kind_mod.mod 
+rrtmg_sw_setcoef.o : rrtmg_sw_setcoef.f90 rrsw_ref.o rrsw_vsn.o parrrsw.o shr_kind_mod.mod 
+rrtmg_sw_spcvmc.o : rrtmg_sw_spcvmc.f90 rrtmg_sw_reftra.o rrsw_wvn.o ppgrid.o rrsw_tbl.o rrtmg_sw_taumol.o rrsw_vsn.o rrtmg_sw_vrtqdr.o parrrsw.o shr_kind_mod.mod 
+rrtmg_sw_spcvrt.o : rrtmg_sw_spcvrt.f90 rrtmg_sw_reftra.o rrsw_wvn.o ppgrid.o rrsw_tbl.o rrtmg_sw_taumol.o rrsw_vsn.o rrtmg_sw_vrtqdr.o parrrsw.o shr_kind_mod.mod 
+rrtmg_sw_taumol.o : rrtmg_sw_taumol.f90 rrsw_kg29.o rrsw_kg20.o rrsw_con.o rrsw_kg17.o rrsw_wvn.o rrsw_kg28.o rrsw_kg23.o rrsw_kg22.o rrsw_kg25.o rrsw_vsn.o rrsw_kg21.o rrsw_kg26.o rrsw_kg24.o rrsw_kg19.o rrsw_kg18.o parrrsw.o shr_kind_mod.mod rrsw_kg16.o rrsw_kg27.o 
+rrtmg_sw_vrtqdr.o : rrtmg_sw_vrtqdr.f90 shr_kind_mod.mod 
+runtime_opts.o : runtime_opts.F90 spmd_utils.o uwshcu.o prescribed_ghg.o repro_sum_mod.o cam3_ozone_data.o solar_data.o phys_grid.o shr_string_mod.mod cldwat.o cam_restart.o cam_diagnostics.o cam_history.o dycore.o pmgrid.o mpishorthand.o phys_control.o chemistry.o chem_surfvals.o pspect.o prescribed_ozone.o aircraft_emit.o units.o macrop_driver.o sat_hist.o physconst.o time_manager.o cam_history_support.o prescribed_aero.o tropopause.o pkg_cld_sediment.o rgrid.o aoa_tracers.o metdata.o prescribed_volcaero.o abortutils.o rayleigh_friction.o check_energy.o modal_aer_opt.o co2_cycle.o cam_control_mod.o scamMod.o microp_driver.o cloud_fraction.o radiation.o zm_conv.o ref_pres.o cam_instance.o phys_debug_util.o hk_conv.o cam_logfile.o vertical_diffusion.o radiation_data.o rad_constituents.o gw_drag.o namelist_utils.o cospsimulator_intr.o iondrag.o filenames.o microp_aero.o cam3_aero_data.o tracers.o shr_kind_mod.mod carma_flags_mod.o constituents.o aerodep_flx.o radheat.o 
+sat.o : sat.F90  
+sat_hist.o : sat_hist.F90 dyn_grid.o spmd_utils.o phys_grid.o mpishorthand.o ioFileMod.o ppgrid.o cam_pio_utils.o units.o physconst.o time_manager.o cam_history_support.o string_utils.o abortutils.o pio.mod cam_instance.o cam_logfile.o perf_mod.mod namelist_utils.o pionfwrite_mod.mod shr_kind_mod.mod 
+scamMod.o : scamMod.F90 pmgrid.o cam_logfile.o wrap_nf.o shr_kind_mod.mod constituents.o shr_scam_mod.mod 
+scyc.o : scyc.F90 cam_logfile.o 
+set_cp.o : set_cp.F90 mo_chem_utls.o chem_mods.o ppgrid.o physconst.o shr_kind_mod.mod 
+setparm.o : setparm.F90 grid.o params.o microphysics.o vars.o 
+setperturb.o : setperturb.F90 vars.o 
+sgexx.o : sgexx.F90 abortutils.o cam_logfile.o shr_kind_mod.mod 
+shear_prod2D.o : shear_prod2D.F90 vars.o 
+shear_prod3D.o : shear_prod3D.F90 vars.o 
+short_lived_species.o : short_lived_species.F90 spmd_utils.o infnan.o chem_mods.o dycore.o ioFileMod.o ppgrid.o mo_tracname.o ncdio_atm.o pio.mod error_messages.o cam_logfile.o shr_kind_mod.mod physics_buffer.o 
+slingo.o : slingo.F90 spmd_utils.o cam_history.o mpishorthand.o ioFileMod.o radconstants.o ppgrid.o physconst.o abortutils.o error_messages.o physics_types.o cam_logfile.o shr_kind_mod.mod constituents.o physics_buffer.o 
+solar_data.o : solar_data.F90 spmd_utils.o infnan.o ioFileMod.o units.o cam_pio_utils.o time_manager.o physconst.o abortutils.o pio.mod cam_logfile.o namelist_utils.o shr_kind_mod.mod 
+spedata.o : spedata.F90 spmd_utils.o interpolate_data.o mpishorthand.o ioFileMod.o ppgrid.o cam_pio_utils.o time_manager.o shr_sys_mod.mod string_utils.o abortutils.o pio.mod cam_control_mod.o cam_logfile.o perf_mod.mod shr_cal_mod.mod shr_kind_mod.mod 
+spehox.o : spehox.F90 ppgrid.o abortutils.o shr_kind_mod.mod 
+spmd_dyn.o : spmd_dyn.F90 spmd_utils.o parutilitiesmodule.o infnan.o pmgrid.o mpishorthand.o units.o fv_control_mod.o abortutils.o decompmodule.o cam_logfile.o namelist_utils.o ghostmodule.o shr_kind_mod.mod 
+spmd_utils.o : spmd_utils.F90 mpishorthand.o units.o abortutils.o cam_logfile.o perf_mod.mod namelist_utils.o shr_kind_mod.mod 
+srchutil.o : srchutil.F90 shr_kind_mod.mod 
+sslt_rebin.o : sslt_rebin.F90 cam_history.o ppgrid.o physics_types.o shr_kind_mod.mod constituents.o physics_buffer.o 
+startup_initialconds.o : startup_initialconds.F90 radae.o cam_initfiles.o cam_pio_utils.o pio.mod history_defaults.o dyn_comp.o inidat.o comsrf.o 
+stat_clubb.o : stat_clubb.F90 grid.o 
+stepon.o : stepon.F90 spmd_utils.o advect_tend.o dynamics_vars.o camsrfexch.o pmgrid.o mpishorthand.o hycoef.o ppgrid.o time_manager.o physconst.o commap.o shr_sys_mod.mod fv_control_mod.o abortutils.o cam_control_mod.o physics_types.o dp_coupling.o cam_logfile.o perf_mod.mod dyn_comp.o dyn_internal_state.o shr_kind_mod.mod physics_buffer.o constituents.o fv_prints.o 
+stepout.o : stepout.F90 crmtracers.o params.o microphysics.o vars.o 
+stratiform.o : stratiform.F90 pkg_cldoptics.o convect_shallow.o cldwat.o cam_history.o phys_control.o ppgrid.o physconst.o pkg_cld_sediment.o abortutils.o physics_types.o cloud_fraction.o cam_logfile.o perf_mod.mod shr_kind_mod.mod physics_buffer.o constituents.o 
+string_utils.o : string_utils.F90  
+sulchem.o : sulchem.F90 cam_history.o ppgrid.o physconst.o abortutils.o cam_logfile.o perf_mod.mod shr_kind_mod.mod 
+sv_decomp.o : sv_decomp.F90 shr_kind_mod.mod 
+sw_core.o : sw_core.F90 tp_core.o dynamics_vars.o pft_module.o shr_kind_mod.mod 
+task_init.o : task_init.F90 grid.o 
+task_util_NOMPI.o : task_util_NOMPI.F90  
+te_map.o : te_map.F90 dynamics_vars.o phys_control.o mapz_module.o cam_logfile.o shr_kind_mod.mod mod_comm.o 
+tidal_diag.o : tidal_diag.F90 cam_history.o ppgrid.o physconst.o time_manager.o physics_types.o shr_kind_mod.mod 
+time_manager.o : time_manager.F90 spmd_utils.o dycore.o mpishorthand.o string_utils.o esmf.mod abortutils.o pio.mod cam_logfile.o shr_cal_mod.mod shr_kind_mod.mod 
+time_utils.o : time_utils.F90 time_manager.o abortutils.o cam_logfile.o shr_kind_mod.mod 
+tke_full.o : tke_full.F90 params.o vars.o 
+tp_core.o : tp_core.F90 shr_kind_mod.mod 
+tphysidl.o : tphysidl.F90 phys_grid.o cam_history.o ppgrid.o time_manager.o physconst.o abortutils.o check_energy.o physics_types.o ref_pres.o cam_logfile.o shr_kind_mod.mod 
+trac2d.o : trac2d.F90 parutilitiesmodule.o tp_core.o dynamics_vars.o FVperf_module.o fill_module.o shr_kind_mod.mod mod_comm.o 
+tracer_cnst.o : tracer_cnst.F90 spmd_utils.o mo_chem_utls.o chem_mods.o cam_history.o ppgrid.o tracer_data.o physconst.o string_utils.o abortutils.o pio.mod error_messages.o physics_types.o cam_logfile.o shr_kind_mod.mod physics_buffer.o 
+tracer_data.o : tracer_data.F90 dyn_grid.o spmd_utils.o horizontal_interpolate.o shr_file_mod.mod phys_grid.o dycore.o interpolate_data.o mpishorthand.o ioFileMod.o mo_constants.o ppgrid.o polar_avg.o cam_pio_utils.o physconst.o time_manager.o shr_sys_mod.mod string_utils.o mo_util.o abortutils.o pio.mod cam_control_mod.o physics_types.o ref_pres.o cam_logfile.o perf_mod.mod shr_kind_mod.mod physics_buffer.o 
+tracer_srcs.o : tracer_srcs.F90 spmd_utils.o mo_chem_utls.o cam_history.o ppgrid.o tracer_data.o abortutils.o pio.mod physics_types.o cam_logfile.o shr_kind_mod.mod physics_buffer.o 
+tracers.o : tracers.F90 cam_history.o ppgrid.o physconst.o tracers_suite.o physics_types.o cam_logfile.o shr_kind_mod.mod constituents.o 
+tracers_suite.o : tracers_suite.F90 ppgrid.o abortutils.o ref_pres.o cam_logfile.o shr_kind_mod.mod 
+trb_mtn_stress.o : trb_mtn_stress.F90  
+tropopause.o : tropopause.F90 dyn_grid.o spmd_utils.o phys_grid.o cam_history.o interpolate_data.o mpishorthand.o ioFileMod.o ppgrid.o cam_pio_utils.o units.o time_manager.o physconst.o cam_history_support.o abortutils.o pio.mod physics_types.o cam_logfile.o namelist_utils.o shr_kind_mod.mod 
+trunc.o : trunc.F90  
+tsinti.o : tsinti.F90 cam_control_mod.o shr_kind_mod.mod 
+units.o : units.F90 shr_file_mod.mod abortutils.o 
+upper_bc.o : upper_bc.F90 mo_msis_ubc.o mo_solar_parms.o phys_control.o ppgrid.o time_manager.o physconst.o mo_tgcm_ubc.o mo_snoe.o abortutils.o physics_types.o cam_logfile.o shr_kind_mod.mod physics_buffer.o constituents.o 
+utils.o : utils.F90 grid.o 
+uv3s_update.o : uv3s_update.F90 parutilitiesmodule.o dynamics_vars.o cam_history.o shr_kind_mod.mod mod_comm.o 
+uvw.o : uvw.F90 params.o vars.o 
+uwshcu.o : uwshcu.F90 spmd_utils.o cam_history.o mpishorthand.o ppgrid.o units.o modal_aero_data.o abortutils.o error_function.o cam_logfile.o namelist_utils.o wv_saturation.o constituents.o 
+vars.o : vars.F90 modal_aero_data.o grid.o 
+vertical_diffusion.o : vertical_diffusion.F90 spmd_utils.o infnan.o cam_history.o mpishorthand.o phys_control.o trb_mtn_stress.o ppgrid.o hb_diff.o units.o time_manager.o physconst.o molec_diff.o abortutils.o geopotential.o pbl_utils.o physics_types.o ref_pres.o cam_logfile.o perf_mod.mod rad_constituents.o namelist_utils.o wv_saturation.o diffusion_solver.o shr_kind_mod.mod eddy_diff.o physics_buffer.o constituents.o 
+vrtmap.o : vrtmap.F90 srchutil.o abortutils.o cam_logfile.o shr_kind_mod.mod 
+wei96.o : wei96.F90 ioFileMod.o units.o abortutils.o cam_logfile.o shr_kind_mod.mod 
+wetdep.o : wetdep.F90 phys_control.o ppgrid.o physconst.o cam_logfile.o shr_kind_mod.mod 
+wrap_mpi.o : wrap_mpi.F90 mpishorthand.o abortutils.o cam_logfile.o perf_mod.mod shr_kind_mod.mod 
+wrap_nf.o : wrap_nf.F90 abortutils.o cam_logfile.o shr_kind_mod.mod 
+wv_saturation.o : wv_saturation.F90 spmd_utils.o phys_control.o abortutils.o cam_logfile.o shr_kind_mod.mod 
+xpavg_mod.o : xpavg_mod.F90 shr_kind_mod.mod 
+zenith.o : zenith.F90 shr_orb_mod.mod cam_control_mod.o shr_kind_mod.mod 
+zero.o : zero.F90 microphysics.o vars.o 
+zm_conv.o : zm_conv.F90 spmd_utils.o phys_grid.o cldwat.o dycore.o phys_control.o mpishorthand.o ppgrid.o units.o physconst.o abortutils.o cam_logfile.o namelist_utils.o wv_saturation.o shr_kind_mod.mod constituents.o 
+zm_conv_intr.o : zm_conv_intr.F90 spmd_utils.o phys_grid.o cam_history.o pmgrid.o phys_control.o ppgrid.o time_manager.o physconst.o check_energy.o error_messages.o physics_types.o zm_conv.o cam_logfile.o perf_mod.mod shr_kind_mod.mod constituents.o physics_buffer.o 

@@ -1,0 +1,13 @@
+RtmDateTime.o : RtmDateTime.F90 RtmSpmd.o 
+RtmFileUtils.o : RtmFileUtils.F90 shr_sys_mod.mod RtmVar.o shr_file_mod.mod RtmSpmd.o 
+RtmHistFile.o : RtmHistFile.F90 RtmTimeManager.o RtmFileUtils.o shr_kind_mod.mod RtmDateTime.o RunoffMod.o RtmIO.o shr_sys_mod.mod RtmVar.o RtmSpmd.o 
+RtmHistFlds.o : RtmHistFlds.F90 rtm_cpl_indices.o shr_kind_mod.mod RunoffMod.o RtmHistFile.o 
+RtmIO.o : RtmIO.F90 RtmFileUtils.o shr_kind_mod.mod shr_file_mod.mod shr_pio_mod.mod mct_mod.mod RunoffMod.o pio.mod perf_mod.mod shr_sys_mod.mod RtmVar.o RtmSpmd.o 
+RtmMod.o : RtmMod.F90 shr_const_mod.mod rtm_cpl_indices.o mct_mod.mod RtmRestFile.o RtmHistFlds.o perf_mod.mod shr_sys_mod.mod RtmTimeManager.o RtmFileUtils.o shr_kind_mod.mod RunoffMod.o RtmHistFile.o RtmIO.o pio.mod RtmVar.o RtmSpmd.o 
+RtmRestFile.o : RtmRestFile.F90 rtm_cpl_indices.o RtmDateTime.o shr_sys_mod.mod RtmTimeManager.o RtmFileUtils.o shr_kind_mod.mod RunoffMod.o RtmHistFile.o RtmIO.o RtmVar.o RtmSpmd.o 
+RtmSpmd.o : RtmSpmd.F90  
+RtmTimeManager.o : RtmTimeManager.F90 shr_sys_mod.mod shr_kind_mod.mod esmf.mod RtmIO.o RtmVar.o RtmSpmd.o 
+RtmVar.o : RtmVar.F90 shr_const_mod.mod shr_sys_mod.mod shr_kind_mod.mod RtmSpmd.o 
+RunoffMod.o : RunoffMod.F90 rtm_cpl_indices.o mct_mod.mod shr_kind_mod.mod RtmVar.o 
+rof_comp_mct.o : rof_comp_mct.F90 shr_const_mod.mod seq_comm_mct.mod seq_infodata_mod.mod rtm_cpl_indices.o shr_file_mod.mod mct_mod.mod seq_cdata_mod.mod perf_mod.mod seq_timemgr_mod.mod RtmTimeManager.o RtmMod.o shr_kind_mod.mod esmf.mod RunoffMod.o seq_flds_mod.mod RtmVar.o RtmSpmd.o 
+rtm_cpl_indices.o : rtm_cpl_indices.F90 mct_mod.mod shr_sys_mod.mod seq_flds_mod.mod 

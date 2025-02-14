@@ -1,0 +1,110 @@
+BalanceCheckMod.o : BalanceCheckMod.F90 clm_varpar.o subgridAveMod.o shr_kind_mod.mod clm_time_manager.o clm_varctl.o clm_atmlnd.o abortutils.o clmtype.o clm_varcon.o 
+BareGroundFluxesMod.o : BareGroundFluxesMod.F90 clm_varpar.o shr_const_mod.mod shr_kind_mod.mod clm_atmlnd.o clm_varcon.o clmtype.o QSatMod.o FrictionVelocityMod.o 
+BiogeophysRestMod.o : BiogeophysRestMod.F90 clm_varpar.o ncdio_pio.o mkarbinitMod.o spmdMod.o shr_kind_mod.mod clm_time_manager.o clm_varctl.o SNICARMod.o abortutils.o initSurfAlbMod.o clm_varcon.o clmtype.o shr_infnan_mod.mod decompMod.o 
+Biogeophysics1Mod.o : Biogeophysics1Mod.F90 clm_varpar.o shr_const_mod.mod shr_kind_mod.mod clm_atmlnd.o clm_varcon.o clmtype.o QSatMod.o 
+Biogeophysics2Mod.o : Biogeophysics2Mod.F90 clm_varpar.o subgridAveMod.o SoilTemperatureMod.o shr_kind_mod.mod clm_time_manager.o clm_atmlnd.o clm_varcon.o clmtype.o 
+BiogeophysicsLakeMod.o : BiogeophysicsLakeMod.F90 clm_varpar.o shr_kind_mod.mod TridiagonalMod.o clm_time_manager.o clm_atmlnd.o clm_varcon.o clmtype.o QSatMod.o FrictionVelocityMod.o 
+C13SummaryMod.o : C13SummaryMod.F90 shr_kind_mod.mod clm_varctl.o clmtype.o pft2colMod.o shr_sys_mod.mod 
+CNAllocationMod.o : CNAllocationMod.F90 clm_varpar.o shr_kind_mod.mod clm_varctl.o clm_time_manager.o abortutils.o pftvarcon.o clmtype.o clm_varcon.o pft2colMod.o shr_sys_mod.mod nanMod.o surfrdMod.o 
+CNAnnualUpdateMod.o : CNAnnualUpdateMod.F90 shr_kind_mod.mod clm_time_manager.o clm_varcon.o clmtype.o pft2colMod.o 
+CNBalanceCheckMod.o : CNBalanceCheckMod.F90 shr_kind_mod.mod clm_time_manager.o clm_varctl.o abortutils.o clmtype.o 
+CNC13FluxMod.o : CNC13FluxMod.F90 clm_varpar.o shr_kind_mod.mod clmtype.o pft2colMod.o 
+CNC13StateUpdate1Mod.o : CNC13StateUpdate1Mod.F90 shr_kind_mod.mod clm_time_manager.o clmtype.o 
+CNC13StateUpdate2Mod.o : CNC13StateUpdate2Mod.F90 shr_kind_mod.mod clm_time_manager.o clmtype.o 
+CNC13StateUpdate3Mod.o : CNC13StateUpdate3Mod.F90 shr_kind_mod.mod clm_time_manager.o clmtype.o 
+CNCStateUpdate1Mod.o : CNCStateUpdate1Mod.F90 shr_kind_mod.mod clm_time_manager.o pftvarcon.o clmtype.o surfrdMod.o 
+CNCStateUpdate2Mod.o : CNCStateUpdate2Mod.F90 shr_kind_mod.mod clm_time_manager.o clmtype.o 
+CNCStateUpdate3Mod.o : CNCStateUpdate3Mod.F90 shr_kind_mod.mod clm_time_manager.o clmtype.o 
+CNDVEcosystemDynIniMod.o : CNDVEcosystemDynIniMod.F90 shr_const_mod.mod shr_kind_mod.mod clmtype.o decompMod.o 
+CNDVEstablishmentMod.o : CNDVEstablishmentMod.F90 clm_varpar.o shr_const_mod.mod shr_kind_mod.mod clm_varctl.o abortutils.o pftvarcon.o clm_varcon.o clmtype.o 
+CNDVLightMod.o : CNDVLightMod.F90 shr_const_mod.mod shr_kind_mod.mod clmtype.o 
+CNDVMod.o : CNDVMod.F90 shr_const_mod.mod CNDVEstablishmentMod.o spmdMod.o clm_varcon.o clmtype.o CNDVLightMod.o shr_sys_mod.mod decompMod.o ncdio_pio.o clm_varpar.o domainMod.o shr_kind_mod.mod clm_varctl.o clm_time_manager.o abortutils.o fileutils.o CNVegStructUpdateMod.o 
+CNDecompMod.o : CNDecompMod.F90 shr_const_mod.mod clm_varcon.o clmtype.o shr_kind_mod.mod clm_time_manager.o CNAllocationMod.o pft2colMod.o 
+CNEcosystemDynMod.o : CNEcosystemDynMod.F90 CNSummaryMod.o CNAnnualUpdateMod.o CNNStateUpdate3Mod.o CNC13StateUpdate3Mod.o pftdynMod.o CNNStateUpdate2Mod.o spmdMod.o CNCStateUpdate1Mod.o CNPrecisionControlMod.o CNDecompMod.o CNWoodProductsMod.o CNCStateUpdate3Mod.o CNNDynamicsMod.o clmtype.o CNPhenologyMod.o CNC13FluxMod.o CNSetValueMod.o CNC13StateUpdate1Mod.o CNBalanceCheckMod.o shr_kind_mod.mod CNNStateUpdate1Mod.o clm_varctl.o C13SummaryMod.o CNAllocationMod.o CNFireMod.o CNVegStructUpdateMod.o CNCStateUpdate2Mod.o CNC13StateUpdate2Mod.o CNGapMortalityMod.o CNGRespMod.o CNMRespMod.o 
+CNFireMod.o : CNFireMod.F90 shr_const_mod.mod clm_varcon.o clmtype.o clm_varpar.o shr_kind_mod.mod clm_time_manager.o clm_varctl.o pft2colMod.o 
+CNGRespMod.o : CNGRespMod.F90 clmtype.o shr_kind_mod.mod pftvarcon.o 
+CNGapMortalityMod.o : CNGapMortalityMod.F90 clm_varcon.o clmtype.o clm_varpar.o shr_kind_mod.mod clm_time_manager.o 
+CNMRespMod.o : CNMRespMod.F90 shr_const_mod.mod clmtype.o clm_varpar.o shr_kind_mod.mod pftvarcon.o 
+CNNDynamicsMod.o : CNNDynamicsMod.F90 clm_varcon.o clmtype.o shr_sys_mod.mod clm_varpar.o shr_kind_mod.mod clm_time_manager.o clm_varctl.o clm_atmlnd.o 
+CNNStateUpdate1Mod.o : CNNStateUpdate1Mod.F90 clmtype.o shr_kind_mod.mod clm_time_manager.o pftvarcon.o surfrdMod.o 
+CNNStateUpdate2Mod.o : CNNStateUpdate2Mod.F90 clmtype.o shr_kind_mod.mod clm_time_manager.o 
+CNNStateUpdate3Mod.o : CNNStateUpdate3Mod.F90 clmtype.o shr_kind_mod.mod clm_time_manager.o 
+CNPhenologyMod.o : CNPhenologyMod.F90 shr_const_mod.mod CropRestMod.o clm_varcon.o clmtype.o shr_sys_mod.mod clm_varpar.o shr_kind_mod.mod clm_time_manager.o clm_varctl.o abortutils.o pftvarcon.o nanMod.o surfrdMod.o 
+CNPrecisionControlMod.o : CNPrecisionControlMod.F90 clmtype.o shr_kind_mod.mod clm_varctl.o abortutils.o pftvarcon.o surfrdMod.o 
+CNSetValueMod.o : CNSetValueMod.F90 clmtype.o clm_varpar.o shr_kind_mod.mod clm_varctl.o surfrdMod.o 
+CNSummaryMod.o : CNSummaryMod.F90 clmtype.o shr_sys_mod.mod shr_kind_mod.mod clm_varctl.o pftvarcon.o pft2colMod.o surfrdMod.o 
+CNVegStructUpdateMod.o : CNVegStructUpdateMod.F90 shr_const_mod.mod clmtype.o shr_sys_mod.mod shr_kind_mod.mod clm_time_manager.o clm_varctl.o clm_atmlnd.o pftvarcon.o 
+CNWoodProductsMod.o : CNWoodProductsMod.F90 spmdMod.o clmtype.o clm_varcon.o decompMod.o shr_kind_mod.mod clm_time_manager.o 
+CNiniSpecial.o : CNiniSpecial.F90 clmtype.o clm_varcon.o CNSetValueMod.o decompMod.o shr_kind_mod.mod clm_varctl.o pftvarcon.o 
+CNiniTimeVar.o : CNiniTimeVar.F90 clm_varcon.o clmtype.o decompMod.o shr_kind_mod.mod clm_atmlnd.o pftvarcon.o surfrdMod.o 
+CNrestMod.o : CNrestMod.F90 spmdMod.o clmtype.o decompMod.o ncdio_pio.o clm_varpar.o shr_kind_mod.mod clm_time_manager.o clm_atmlnd.o abortutils.o 
+CanopyFluxesMod.o : CanopyFluxesMod.F90 shr_const_mod.mod spmdMod.o clm_varcon.o clmtype.o shr_sys_mod.mod clm_varpar.o shr_kind_mod.mod clm_time_manager.o clm_varctl.o clm_atmlnd.o abortutils.o pftvarcon.o QSatMod.o FrictionVelocityMod.o 
+CropRestMod.o : CropRestMod.F90 spmdMod.o clmtype.o decompMod.o ncdio_pio.o clm_varpar.o shr_kind_mod.mod clm_varctl.o clm_time_manager.o clm_atmlnd.o abortutils.o 
+DUSTMod.o : DUSTMod.F90 shr_const_mod.mod subgridAveMod.o clm_varcon.o clmtype.o decompMod.o clm_varpar.o shr_kind_mod.mod clm_varctl.o clm_atmlnd.o abortutils.o 
+DryDepVelocity.o : DryDepVelocity.F90 shr_const_mod.mod spmdMod.o clm_varcon.o clmtype.o shr_kind_mod.mod clm_varctl.o clm_time_manager.o clm_atmlnd.o seq_drydep_mod.mod abortutils.o pftvarcon.o 
+FracWetMod.o : FracWetMod.F90 clmtype.o shr_kind_mod.mod 
+FrictionVelocityMod.o : FrictionVelocityMod.F90 shr_const_mod.mod clm_varcon.o clmtype.o shr_kind_mod.mod clm_varctl.o clm_atmlnd.o 
+Hydrology1Mod.o : Hydrology1Mod.F90 subgridAveMod.o SNICARMod.o clm_varcon.o clmtype.o FracWetMod.o shr_kind_mod.mod clm_time_manager.o clm_atmlnd.o 
+Hydrology2Mod.o : Hydrology2Mod.F90 clm_varcon.o clmtype.o SoilHydrologyMod.o clm_varpar.o shr_kind_mod.mod clm_time_manager.o clm_varctl.o clm_atmlnd.o abortutils.o SnowHydrologyMod.o 
+HydrologyLakeMod.o : HydrologyLakeMod.F90 clm_varcon.o clmtype.o shr_kind_mod.mod clm_time_manager.o clm_atmlnd.o 
+MEGANFactorsMod.o : MEGANFactorsMod.F90 ncdio_pio.o shr_kind_mod.mod clm_varctl.o abortutils.o fileutils.o pio.mod 
+QSatMod.o : QSatMod.F90 shr_const_mod.mod shr_kind_mod.mod 
+SNICARMod.o : SNICARMod.F90 shr_const_mod.mod spmdMod.o clm_varcon.o clmtype.o shr_sys_mod.mod ncdio_pio.o clm_varpar.o shr_kind_mod.mod clm_time_manager.o clm_varctl.o abortutils.o fileutils.o 
+STATICEcosysDynMod.o : STATICEcosysDynMod.F90 spmdMod.o clmtype.o perf_mod.mod decompMod.o clm_varpar.o ncdio_pio.o domainMod.o shr_kind_mod.mod clm_time_manager.o clm_varctl.o abortutils.o pftvarcon.o shr_scam_mod.mod fileutils.o nanMod.o 
+SnowHydrologyMod.o : SnowHydrologyMod.F90 SNICARMod.o clm_varcon.o clmtype.o clm_varpar.o shr_kind_mod.mod clm_time_manager.o clm_atmlnd.o 
+SoilHydrologyMod.o : SoilHydrologyMod.F90 shr_const_mod.mod clm_varcon.o clmtype.o clm_varpar.o shr_kind_mod.mod TridiagonalMod.o clm_varctl.o clm_time_manager.o 
+SoilTemperatureMod.o : SoilTemperatureMod.F90 clm_varcon.o clmtype.o clm_varpar.o shr_kind_mod.mod TridiagonalMod.o clm_varctl.o clm_time_manager.o clm_atmlnd.o 
+SurfaceAlbedoMod.o : SurfaceAlbedoMod.F90 shr_orb_mod.mod SNICARMod.o clmtype.o clm_varcon.o clm_varpar.o shr_kind_mod.mod clm_time_manager.o 
+SurfaceRadiationMod.o : SurfaceRadiationMod.F90 SNICARMod.o clm_varcon.o clmtype.o clm_varpar.o shr_kind_mod.mod clm_time_manager.o clm_varctl.o clm_atmlnd.o abortutils.o 
+TridiagonalMod.o : TridiagonalMod.F90 shr_kind_mod.mod 
+UrbanInitMod.o : UrbanInitMod.F90 UrbanInputMod.o clm_varcon.o clmtype.o UrbanMod.o shr_sys_mod.mod decompMod.o shr_kind_mod.mod clm_varctl.o abortutils.o 
+UrbanInputMod.o : UrbanInputMod.F90 spmdMod.o clmtype.o shr_sys_mod.mod decompMod.o ncdio_pio.o clm_varpar.o domainMod.o shr_kind_mod.mod clm_varctl.o abortutils.o fileutils.o 
+UrbanMod.o : UrbanMod.F90 shr_orb_mod.mod UrbanInputMod.o clmtype.o clm_varcon.o shr_sys_mod.mod decompMod.o filterMod.o clm_varpar.o shr_kind_mod.mod clm_time_manager.o clm_varctl.o clm_atmlnd.o abortutils.o QSatMod.o FrictionVelocityMod.o 
+VOCEmissionMod.o : VOCEmissionMod.F90 shr_megan_mod.mod clm_varcon.o clmtype.o MEGANFactorsMod.o clm_varpar.o domainMod.o shr_kind_mod.mod clm_varctl.o clm_atmlnd.o abortutils.o pftvarcon.o 
+abortutils.o : abortutils.F90 spmdMod.o shr_sys_mod.mod clm_varctl.o 
+accFldsMod.o : accFldsMod.F90 shr_const_mod.mod clm_varcon.o clmtype.o decompMod.o shr_kind_mod.mod clm_time_manager.o clm_varctl.o clm_atmlnd.o abortutils.o pftvarcon.o accumulMod.o nanMod.o surfrdMod.o 
+accumulMod.o : accumulMod.F90 shr_const_mod.mod spmdMod.o clm_varcon.o decompMod.o ncdio_pio.o shr_kind_mod.mod clm_time_manager.o clm_varctl.o abortutils.o nanMod.o 
+clm_atmlnd.o : clm_atmlnd.F90 subgridAveMod.o shr_megan_mod.mod spmdMod.o clmtype.o clm_varcon.o decompMod.o clm_varpar.o shr_kind_mod.mod clm_varctl.o seq_drydep_mod.mod abortutils.o nanMod.o 
+clm_cpl_indices.o : clm_cpl_indices.F90 shr_megan_mod.mod mct_mod.mod shr_sys_mod.mod seq_drydep_mod.mod seq_flds_mod.mod 
+clm_driver.o : clm_driver.F90 CNAnnualUpdateMod.o CNDVMod.o SurfaceAlbedoMod.o pftdynMod.o spmdMod.o SNICARMod.o UrbanMod.o clm_varcon.o clmtype.o Biogeophysics1Mod.o shr_sys_mod.mod CanopyFluxesMod.o VOCEmissionMod.o Hydrology2Mod.o CNSetValueMod.o clm_driverInitMod.o restFileMod.o histFileMod.o CNBalanceCheckMod.o clm_varctl.o abortutils.o DUSTMod.o Hydrology1Mod.o BalanceCheckMod.o DryDepVelocity.o SurfaceRadiationMod.o STATICEcosysDynMod.o dynlandMod.o BiogeophysicsLakeMod.o BareGroundFluxesMod.o perf_mod.mod inicPerpMod.o decompMod.o filterMod.o accFldsMod.o shr_kind_mod.mod ndepStreamMod.o clm_time_manager.o HydrologyLakeMod.o clm_atmlnd.o seq_drydep_mod.mod pft2colMod.o Biogeophysics2Mod.o CNEcosystemDynMod.o 
+clm_driverInitMod.o : clm_driverInitMod.F90 subgridAveMod.o clm_varcon.o clmtype.o clm_varpar.o domainMod.o shr_kind_mod.mod clm_atmlnd.o QSatMod.o 
+clm_glclnd.o : clm_glclnd.F90 spmdMod.o clm_varcon.o clmtype.o clm_varpar.o clm_varctl.o abortutils.o decompMod.o domainMod.o shr_kind_mod.mod clm_atmlnd.o nanMod.o 
+clm_initializeMod.o : clm_initializeMod.F90 clm_varsur.o pftdynMod.o spmdMod.o mct_mod.mod UrbanInputMod.o UrbanMod.o initGridCellsMod.o decompInitMod.o shr_sys_mod.mod VOCEmissionMod.o restFileMod.o clm_varpar.o histFileMod.o controlMod.o clm_varorb.o clm_varctl.o DUSTMod.o abortutils.o UrbanInitMod.o fileutils.o histFldsMod.o STATICEcosysDynMod.o mkarbinitMod.o CNDVEcosystemDynIniMod.o shr_orb_mod.mod perf_mod.mod decompMod.o accFldsMod.o filterMod.o ncdio_pio.o domainMod.o shr_kind_mod.mod clm_time_manager.o ndepStreamMod.o clm_atmlnd.o seq_drydep_mod.mod initSurfAlbMod.o pftvarcon.o clmtypeInitMod.o clm_glclnd.o surfrdMod.o CNEcosystemDynMod.o 
+clm_time_manager.o : clm_time_manager.F90 spmdMod.o clm_varcon.o esmf.mod clm_varctl.o abortutils.o ncdio_pio.o shr_kind_mod.mod 
+clm_varcon.o : clm_varcon.F90 clm_varpar.o shr_const_mod.mod shr_kind_mod.mod 
+clm_varctl.o : clm_varctl.F90 shr_sys_mod.mod clm_varpar.o shr_kind_mod.mod 
+clm_varorb.o : clm_varorb.F90 shr_kind_mod.mod 
+clm_varpar.o : clm_varpar.F90 shr_kind_mod.mod 
+clm_varsur.o : clm_varsur.F90 shr_kind_mod.mod 
+clmtype.o : clmtype.F90 domainMod.o shr_kind_mod.mod 
+clmtypeInitMod.o : clmtypeInitMod.F90 shr_megan_mod.mod clm_varcon.o clmtype.o clm_varpar.o abortutils.o decompMod.o shr_kind_mod.mod seq_drydep_mod.mod surfrdMod.o nanMod.o 
+controlMod.o : controlMod.F90 SurfaceAlbedoMod.o spmdMod.o UrbanMod.o clm_varpar.o histFileMod.o clm_varctl.o CNAllocationMod.o shr_string_mod.mod abortutils.o fileutils.o clm_cpl_indices.o shr_const_mod.mod decompMod.o shr_kind_mod.mod clm_time_manager.o 
+decompInitMod.o : decompInitMod.F90 spmdMod.o mct_mod.mod clmtype.o shr_sys_mod.mod clm_varctl.o abortutils.o subgridMod.o spmdGathScatMod.o decompMod.o shr_kind_mod.mod 
+decompMod.o : decompMod.F90 spmdMod.o mct_mod.mod clmtype.o clm_varctl.o abortutils.o domainMod.o shr_kind_mod.mod 
+domainMod.o : domainMod.F90 spmdMod.o clm_varctl.o abortutils.o shr_kind_mod.mod nanMod.o 
+dynlandMod.o : dynlandMod.F90 spmdMod.o clm_varcon.o clmtype.o clm_varpar.o clm_varctl.o abortutils.o decompMod.o shr_kind_mod.mod 
+fileutils.o : fileutils.F90 spmdMod.o shr_file_mod.mod clm_varctl.o abortutils.o 
+filterMod.o : filterMod.F90 clm_varcon.o clmtype.o clm_varctl.o abortutils.o decompMod.o shr_kind_mod.mod pftvarcon.o 
+getdatetime.o : getdatetime.F90 spmdMod.o 
+histFileMod.o : histFileMod.F90 subgridAveMod.o spmdMod.o clmtype.o clm_varcon.o shr_sys_mod.mod clm_varpar.o clm_varctl.o shr_string_mod.mod abortutils.o fileutils.o decompMod.o ncdio_pio.o domainMod.o shr_kind_mod.mod clm_time_manager.o 
+histFldsMod.o : histFldsMod.F90 shr_megan_mod.mod clm_varcon.o clmtype.o histFileMod.o clm_varctl.o shr_kind_mod.mod clm_atmlnd.o surfrdMod.o 
+iniTimeConst.o : iniTimeConst.F90 spmdMod.o SNICARMod.o clm_varcon.o clmtype.o clm_varpar.o organicFileMod.o clm_varctl.o abortutils.o fileutils.o decompMod.o ncdio_pio.o shr_kind_mod.mod clm_time_manager.o clm_atmlnd.o pftvarcon.o shr_scam_mod.mod nanMod.o 
+inicPerpMod.o : inicPerpMod.F90 spmdMod.o clm_varcon.o clmtype.o shr_sys_mod.mod clm_varpar.o clm_varctl.o abortutils.o fileutils.o decompMod.o ncdio_pio.o shr_kind_mod.mod 
+initGridCellsMod.o : initGridCellsMod.F90 clm_varsur.o spmdMod.o UrbanInputMod.o clm_varcon.o clmtype.o clm_varpar.o clm_varctl.o abortutils.o shr_const_mod.mod subgridMod.o decompMod.o domainMod.o shr_kind_mod.mod surfrdMod.o 
+initSurfAlbMod.o : initSurfAlbMod.F90 SurfaceAlbedoMod.o spmdMod.o UrbanMod.o clm_varcon.o clmtype.o clm_varpar.o clm_varctl.o abortutils.o STATICEcosysDynMod.o shr_const_mod.mod shr_orb_mod.mod FracWetMod.o decompMod.o filterMod.o shr_kind_mod.mod clm_time_manager.o CNVegStructUpdateMod.o CNEcosystemDynMod.o 
+lnd_comp_mct.o : lnd_comp_mct.F90 clm_initializeMod.o shr_megan_mod.mod spmdMod.o shr_file_mod.mod mct_mod.mod seq_cdata_mod.mod clm_varcon.o clmtype.o shr_sys_mod.mod clm_driver.o controlMod.o esmf.mod clm_varorb.o clm_varctl.o abortutils.o seq_flds_mod.mod clm_cpl_indices.o shr_const_mod.mod seq_comm_mct.mod seq_infodata_mod.mod shr_orb_mod.mod perf_mod.mod decompMod.o seq_timemgr_mod.mod domainMod.o shr_kind_mod.mod clm_time_manager.o clm_atmlnd.o seq_drydep_mod.mod clm_glclnd.o 
+mkarbinitMod.o : mkarbinitMod.F90 spmdMod.o SNICARMod.o clm_varcon.o clmtype.o shr_sys_mod.mod clm_varpar.o clm_varctl.o shr_const_mod.mod decompMod.o shr_kind_mod.mod 
+nanMod.o : nanMod.F90 shr_kind_mod.mod 
+ncdio_pio.o : ncdio_pio.F90 spmdMod.o shr_file_mod.mod mct_mod.mod clm_varcon.o clmtype.o shr_sys_mod.mod clm_varpar.o clm_varctl.o abortutils.o shr_string_mod.mod fileutils.o pio.mod perf_mod.mod decompMod.o shr_kind_mod.mod shr_pio_mod.mod shr_scam_mod.mod nanMod.o shr_infnan_mod.mod 
+ndepStreamMod.o : ndepStreamMod.F90 spmdMod.o mct_mod.mod clm_varcon.o shr_sys_mod.mod controlMod.o clm_varctl.o shr_mct_mod.mod abortutils.o shr_string_mod.mod seq_flds_mod.mod fileutils.o shr_strdata_mod.mod decompMod.o ncdio_pio.o shr_stream_mod.mod domainMod.o shr_kind_mod.mod clm_time_manager.o clm_atmlnd.o shr_pio_mod.mod 
+organicFileMod.o : organicFileMod.F90 spmdMod.o clmtype.o clm_varctl.o abortutils.o fileutils.o ncdio_pio.o domainMod.o shr_kind_mod.mod 
+pft2colMod.o : pft2colMod.F90 subgridAveMod.o clmtype.o shr_kind_mod.mod 
+pftdynMod.o : pftdynMod.F90 clm_varsur.o spmdMod.o clm_varcon.o clmtype.o shr_sys_mod.mod clm_varpar.o clm_varctl.o abortutils.o fileutils.o shr_const_mod.mod decompMod.o ncdio_pio.o shr_kind_mod.mod clm_time_manager.o pftvarcon.o 
+pftvarcon.o : pftvarcon.F90 spmdMod.o clm_varcon.o clm_varpar.o clm_varctl.o abortutils.o fileutils.o ncdio_pio.o shr_kind_mod.mod nanMod.o 
+restFileMod.o : restFileMod.F90 spmdMod.o clm_varpar.o histFileMod.o clm_varctl.o abortutils.o fileutils.o subgridRestMod.o CropRestMod.o decompMod.o ncdio_pio.o CNrestMod.o shr_kind_mod.mod clm_time_manager.o accumulMod.o BiogeophysRestMod.o surfrdMod.o 
+spmdGathScatMod.o : spmdGathScatMod.F90 spmdMod.o mct_mod.mod clm_varcon.o clm_varctl.o abortutils.o perf_mod.mod decompMod.o shr_kind_mod.mod 
+spmdMod.o : spmdMod.F90 clm_varctl.o shr_kind_mod.mod 
+subgridAveMod.o : subgridAveMod.F90 clm_varcon.o clmtype.o clm_varpar.o clm_varctl.o abortutils.o shr_kind_mod.mod 
+subgridMod.o : subgridMod.F90 clm_varsur.o spmdMod.o clm_varpar.o clm_varctl.o abortutils.o shr_kind_mod.mod nanMod.o 
+subgridRestMod.o : subgridRestMod.F90 clmtype.o abortutils.o decompMod.o ncdio_pio.o domainMod.o shr_kind_mod.mod clm_time_manager.o 
+surfrdMod.o : surfrdMod.F90 clm_varsur.o spmdMod.o UrbanInputMod.o clm_varcon.o clmtype.o clm_varpar.o clm_varctl.o abortutils.o fileutils.o pio.mod decompMod.o ncdio_pio.o domainMod.o shr_kind_mod.mod pftvarcon.o 

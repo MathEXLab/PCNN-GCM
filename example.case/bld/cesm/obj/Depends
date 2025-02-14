@@ -1,0 +1,13 @@
+ccsm_comp_mod.o : ccsm_comp_mod.F90 mrg_mod.o seq_map_mod.o shr_file_mod.mod mct_mod.mod seq_cdata_mod.mod seq_hist_mod.o shr_reprosum_mod.mod seq_domain_mct.o shr_sys_mod.mod seq_rest_mod.o shr_mem_mod.mod seq_frac_mct.o seq_diag_mct.o esmf.mod shr_map_mod.mod seq_flux_mct.o shr_mpi_mod.mod seq_flds_mod.mod ice_comp_mct.mod rof_comp_mct.mod shr_const_mod.mod lnd_comp_mct.mod seq_comm_mct.mod seq_infodata_mod.mod seq_mctext_mod.o shr_orb_mod.mod seq_avdata_mod.o atm_comp_mct.mod perf_mod.mod seq_io_mod.mod shr_cal_mod.mod seq_timemgr_mod.mod shr_kind_mod.mod shr_pio_mod.mod shr_scam_mod.mod ocn_comp_mct.mod glc_comp_mct.mod 
+ccsm_driver.o : ccsm_driver.F90 shr_sys_mod.mod esmf.mod ccsm_comp_mod.o perf_mod.mod 
+mrg_mod.o : mrg_mod.F90 mct_mod.mod seq_cdata_mod.mod seq_infodata_mod.mod seq_comm_mct.mod shr_kind_mod.mod 
+seq_avdata_mod.o : seq_avdata_mod.F90 mct_mod.mod seq_cdata_mod.mod seq_comm_mct.mod seq_infodata_mod.mod shr_kind_mod.mod 
+seq_diag_mct.o : seq_diag_mct.F90 mct_mod.mod seq_cdata_mod.mod shr_sys_mod.mod esmf.mod shr_mpi_mod.mod shr_const_mod.mod seq_infodata_mod.mod seq_comm_mct.mod seq_timemgr_mod.mod shr_kind_mod.mod 
+seq_domain_mct.o : seq_domain_mct.F90 seq_map_mod.o mct_mod.mod seq_cdata_mod.mod shr_sys_mod.mod shr_mpi_mod.mod seq_infodata_mod.mod seq_comm_mct.mod shr_kind_mod.mod 
+seq_flux_mct.o : seq_flux_mct.F90 mct_mod.mod seq_cdata_mod.mod shr_sys_mod.mod shr_flux_mod.mod shr_mct_mod.mod seq_flds_mod.mod seq_infodata_mod.mod seq_comm_mct.mod shr_orb_mod.mod shr_kind_mod.mod 
+seq_frac_mct.o : seq_frac_mct.F90 seq_map_mod.o mct_mod.mod seq_cdata_mod.mod shr_sys_mod.mod shr_const_mod.mod seq_comm_mct.mod shr_kind_mod.mod 
+seq_hist_mod.o : seq_hist_mod.F90 mct_mod.mod seq_cdata_mod.mod shr_sys_mod.mod esmf.mod seq_infodata_mod.mod seq_comm_mct.mod seq_avdata_mod.o seq_io_mod.mod seq_timemgr_mod.mod shr_cal_mod.mod shr_kind_mod.mod 
+seq_map_esmf.o : seq_map_esmf.F90 esmf.mod 
+seq_map_mod.o : seq_map_mod.F90 mct_mod.mod shr_sys_mod.mod esmf.mod shr_mct_mod.mod pio.mod shr_const_mod.mod seq_comm_mct.mod seq_mctext_mod.o seq_map_esmf.o shr_kind_mod.mod shr_pio_mod.mod 
+seq_mctext_mod.o : seq_mctext_mod.F90 mct_mod.mod shr_sys_mod.mod seq_diag_mct.o seq_flds_mod.mod seq_comm_mct.mod shr_kind_mod.mod 
+seq_rest_mod.o : seq_rest_mod.F90 shr_file_mod.mod mct_mod.mod seq_cdata_mod.mod shr_sys_mod.mod seq_diag_mct.o esmf.mod shr_mpi_mod.mod seq_infodata_mod.mod seq_comm_mct.mod seq_avdata_mod.o seq_io_mod.mod seq_timemgr_mod.mod shr_cal_mod.mod shr_kind_mod.mod 

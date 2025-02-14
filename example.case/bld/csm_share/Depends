@@ -1,0 +1,58 @@
+ESMF.o : ESMF.F90 ESMF_TimeIntervalMod.o ESMF_BaseTimeMod.o ESMF_FractionMod.o ESMF_TimeMod.o ESMF_ShrTimeMod.o MeatMod.o ESMF_AlarmClockMod.o ESMF_AlarmMod.o ESMF_BaseMod.o ESMF_ClockMod.o ESMF_CalendarMod.o ESMF_Stubs.o ESMF_Macros.inc ESMF_TimeMgr.inc
+ESMF_AlarmClockMod.o : ESMF_AlarmClockMod.F90 ESMF_TimeIntervalMod.o ESMF_TimeMod.o ESMF_AlarmMod.o ESMF_ClockMod.o ESMF_Macros.inc ESMF_TimeMgr.inc
+ESMF_AlarmMod.o : ESMF_AlarmMod.F90 ESMF_TimeIntervalMod.o ESMF_TimeMod.o ESMF_BaseMod.o ESMF_Macros.inc ESMF_TimeMgr.inc
+ESMF_BaseMod.o : ESMF_BaseMod.F90  
+ESMF_BaseTimeMod.o : ESMF_BaseTimeMod.F90 ESMF_BaseMod.o ESMF_Macros.inc ESMF_TimeMgr.inc
+ESMF_CalendarMod.o : ESMF_CalendarMod.F90 ESMF_BaseTimeMod.o ESMF_BaseMod.o ESMF_Macros.inc ESMF_TimeMgr.inc
+ESMF_ClockMod.o : ESMF_ClockMod.F90 ESMF_TimeIntervalMod.o ESMF_TimeMod.o ESMF_AlarmMod.o ESMF_BaseMod.o ESMF_Macros.inc ESMF_TimeMgr.inc
+ESMF_FractionMod.o : ESMF_FractionMod.F90  
+ESMF_ShrTimeMod.o : ESMF_ShrTimeMod.F90 ESMF_BaseTimeMod.o ESMF_BaseMod.o ESMF_CalendarMod.o 
+ESMF_Stubs.o : ESMF_Stubs.F90 ESMF_BaseMod.o ESMF_CalendarMod.o 
+ESMF_TimeIntervalMod.o : ESMF_TimeIntervalMod.F90 ESMF_BaseTimeMod.o ESMF_FractionMod.o ESMF_ShrTimeMod.o ESMF_BaseMod.o ESMF_CalendarMod.o ESMF_Macros.inc ESMF_TimeMgr.inc
+ESMF_TimeMod.o : ESMF_TimeMod.F90 ESMF_TimeIntervalMod.o ESMF_BaseTimeMod.o ESMF_ShrTimeMod.o ESMF_BaseMod.o ESMF_CalendarMod.o ESMF_Stubs.o ESMF_Macros.inc ESMF_TimeMgr.inc
+MeatMod.o : MeatMod.F90 ESMF_BaseMod.o ESMF_Macros.inc ESMF_TimeMgr.inc
+dead_data_mod.o : dead_data_mod.F90 shr_kind_mod.o 
+dead_mct_mod.o : dead_mct_mod.F90 shr_sys_mod.o shr_kind_mod.o shr_file_mod.o mct_mod.o dead_data_mod.o seq_flds_mod.o 
+dead_mod.o : dead_mod.F90 shr_sys_mod.o shr_kind_mod.o shr_file_mod.o dead_data_mod.o shr_const_mod.o 
+mct_mod.o : mct_mod.F90 m_globalsegmapcomms.mod shr_kind_mod.o m_attrvectcomms.mod m_permuter.mod m_globaltolocal.mod m_router.mod m_sparsematrixcomms.mod m_accumulator.mod m_mergesorts.mod m_die.mod m_matattrvectmul.mod m_stdio.mod m_sparsematrixplus.mod shr_const_mod.o m_attrvect.mod m_sparsematrix.mod shr_sys_mod.o m_inpak90.mod m_sparsematrixtomaps.mod shr_mpi_mod.o m_globalsegmap.mod m_mctworld.mod m_generalgrid.mod m_rearranger.mod m_string.mod m_generalgridcomms.mod m_transfer.mod m_list.mod shr_log_mod.o 
+seq_cdata_mod.o : seq_cdata_mod.F90 shr_kind_mod.o shr_sys_mod.o mct_mod.o seq_infodata_mod.o seq_comm_mct.o 
+seq_comm_mct.o : seq_comm_mct.F90 ESMF.o shr_sys_mod.o shr_mpi_mod.o shr_file_mod.o mct_mod.o 
+seq_drydep_mod.o : seq_drydep_mod.F90 shr_kind_mod.o shr_const_mod.o shr_sys_mod.o shr_file_mod.o shr_log_mod.o 
+seq_flds_mod.o : seq_flds_mod.F90 shr_megan_mod.o shr_kind_mod.o shr_string_mod.o shr_sys_mod.o shr_mpi_mod.o shr_file_mod.o seq_drydep_mod.o mct_mod.o seq_comm_mct.o shr_carma_mod.o 
+seq_infodata_mod.o : seq_infodata_mod.F90 shr_kind_mod.o shr_orb_mod.o shr_string_mod.o seq_io_mod.o shr_sys_mod.o shr_mpi_mod.o shr_file_mod.o seq_comm_mct.o 
+seq_io_mod.o : seq_io_mod.F90 shr_kind_mod.o shr_sys_mod.o mct_mod.o pio.mod seq_flds_mod.o shr_cal_mod.o seq_comm_mct.o shr_pio_mod.o 
+seq_timemgr_mod.o : seq_timemgr_mod.F90 shr_kind_mod.o shr_string_mod.o seq_io_mod.o shr_sys_mod.o ESMF.o shr_mpi_mod.o shr_file_mod.o shr_cal_mod.o seq_comm_mct.o 
+shr_cal_mod.o : shr_cal_mod.F90 shr_kind_mod.o shr_string_mod.o shr_const_mod.o ESMF.o shr_sys_mod.o shr_log_mod.o 
+shr_carma_mod.o : shr_carma_mod.F90 shr_kind_mod.o shr_sys_mod.o shr_file_mod.o shr_log_mod.o 
+shr_const_mod.o : shr_const_mod.F90 shr_kind_mod.o 
+shr_dmodel_mod.o : shr_dmodel_mod.F90 shr_kind_mod.o shr_map_mod.o shr_string_mod.o perf_mod.mod shr_const_mod.o shr_sys_mod.o shr_mpi_mod.o shr_file_mod.o mct_mod.o seq_flds_mod.o pio.mod shr_log_mod.o shr_stream_mod.o shr_ncread_mod.o 
+shr_file_mod.o : shr_file_mod.F90 shr_kind_mod.o shr_sys_mod.o shr_log_mod.o 
+shr_flux_mod.o : shr_flux_mod.F90 shr_kind_mod.o shr_const_mod.o shr_sys_mod.o shr_log_mod.o 
+shr_infnan_mod.o : shr_infnan_mod.F90 shr_kind_mod.o shr_isnan.h
+shr_isnan.o : shr_isnan.c  shr_isnan.h
+shr_jlcp.o : shr_jlcp.c  
+shr_kind_mod.o : shr_kind_mod.F90  
+shr_log_mod.o : shr_log_mod.F90 shr_kind_mod.o 
+shr_map_mod.o : shr_map_mod.F90 shr_kind_mod.o shr_const_mod.o shr_sys_mod.o shr_timer_mod.o shr_log_mod.o 
+shr_mct_mod.o : shr_mct_mod.F90 shr_kind_mod.o shr_pcdf_mod.o shr_const_mod.o shr_sys_mod.o shr_mpi_mod.o mct_mod.o pio.mod shr_log_mod.o 
+shr_megan_mod.o : shr_megan_mod.F90 shr_kind_mod.o shr_sys_mod.o shr_file_mod.o shr_log_mod.o 
+shr_mem_mod.o : shr_mem_mod.F90 shr_kind_mod.o shr_log_mod.o 
+shr_mpi_mod.o : shr_mpi_mod.F90 shr_kind_mod.o shr_log_mod.o 
+shr_msg_mod.o : shr_msg_mod.F90 shr_sys_mod.o shr_file_mod.o shr_log_mod.o 
+shr_ncread_mod.o : shr_ncread_mod.F90 shr_kind_mod.o shr_string_mod.o shr_sys_mod.o shr_file_mod.o shr_log_mod.o 
+shr_orb_mod.o : shr_orb_mod.F90 shr_kind_mod.o shr_const_mod.o shr_sys_mod.o shr_log_mod.o 
+shr_pcdf_mod.o : shr_pcdf_mod.F90 shr_kind_mod.o shr_const_mod.o shr_sys_mod.o mct_mod.o pio.mod shr_log_mod.o 
+shr_pio_mod.o : shr_pio_mod.F90 shr_kind_mod.o shr_string_mod.o shr_sys_mod.o shr_mpi_mod.o shr_file_mod.o pio.mod shr_log_mod.o 
+shr_reprosum_mod.o : shr_reprosum_mod.F90 shr_kind_mod.o perf_mod.mod shr_sys_mod.o shr_log_mod.o 
+shr_reprosumx86.o : shr_reprosumx86.c  
+shr_scam_mod.o : shr_scam_mod.F90 shr_kind_mod.o shr_strdata_mod.o shr_sys_mod.o shr_dmodel_mod.o shr_file_mod.o mct_mod.o pio.mod shr_log_mod.o shr_ncread_mod.o 
+shr_strdata_mod.o : shr_strdata_mod.F90 shr_kind_mod.o shr_orb_mod.o shr_map_mod.o shr_string_mod.o shr_tInterp_mod.o perf_mod.mod shr_const_mod.o shr_mct_mod.o ESMF.o shr_sys_mod.o shr_mpi_mod.o shr_dmodel_mod.o shr_file_mod.o mct_mod.o pio.mod shr_log_mod.o shr_cal_mod.o shr_stream_mod.o 
+shr_stream_mod.o : shr_stream_mod.F90 shr_kind_mod.o shr_string_mod.o perf_mod.mod shr_const_mod.o shr_sys_mod.o shr_mpi_mod.o shr_file_mod.o shr_log_mod.o shr_cal_mod.o 
+shr_string_mod.o : shr_string_mod.F90 shr_kind_mod.o shr_sys_mod.o shr_timer_mod.o shr_log_mod.o 
+shr_sys_mod.o : shr_sys_mod.F90 shr_kind_mod.o shr_mpi_mod.o shr_log_mod.o 
+shr_tInterp_mod.o : shr_tInterp_mod.F90 shr_kind_mod.o shr_orb_mod.o shr_const_mod.o ESMF.o shr_sys_mod.o shr_log_mod.o shr_cal_mod.o 
+shr_timer_mod.o : shr_timer_mod.F90 shr_kind_mod.o shr_sys_mod.o shr_log_mod.o 
+shr_vmath_fwrap.o : shr_vmath_fwrap.c  
+shr_vmath_mod.o : shr_vmath_mod.F90 shr_kind_mod.o shr_log_mod.o 
+wrf_error_fatal.o : wrf_error_fatal.F90 shr_sys_mod.o 
+wrf_message.o : wrf_message.F90  

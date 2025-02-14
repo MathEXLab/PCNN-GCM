@@ -1,0 +1,11 @@
+&modelio
+ diri = '/home/users/x-w19/TKDE/NeuroClim/NeuroGCM/../example.case/bld/ice'
+ diro = '/home/users/x-w19/TKDE/NeuroClim/NeuroGCM/../example.case/run'
+ logfile = 'ice.log.220513-191139'
+/
+&pio_inparm
+ pio_numiotasks = -99
+ pio_root = -99
+ pio_stride = -99
+ pio_typename = 'nothing'
+/

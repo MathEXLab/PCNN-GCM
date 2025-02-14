@@ -1,0 +1,1 @@
+glc_comp_mct.o : glc_comp_mct.F90 seq_cdata_mod.mod seq_infodata_mod.mod esmf.mod mct_mod.mod 

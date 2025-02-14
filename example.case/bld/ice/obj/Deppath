@@ -1,0 +1,6 @@
+/home/users/x-w19/TKDE/NeuroClim/NeuroGCM/scripts/example.case/SourceMods/src.cice
+/home/users/x-w19/TKDE/NeuroClim/NeuroGCM/models/ice/cice/src/drivers/cpl_mct
+/home/users/x-w19/TKDE/NeuroClim/NeuroGCM/models/ice/cice/src/drivers/cpl_share
+/home/users/x-w19/TKDE/NeuroClim/NeuroGCM/models/ice/cice/src/mpi
+/home/users/x-w19/TKDE/NeuroClim/NeuroGCM/models/ice/cice/src/source
+/home/users/x-w19/TKDE/NeuroClim/NeuroGCM/../example.case/bld/lib/include

@@ -1,0 +1,2 @@
+docn_comp_mod.o : docn_comp_mod.F90 shr_const_mod.mod seq_comm_mct.mod seq_infodata_mod.mod shr_strdata_mod.mod shr_file_mod.mod mct_mod.mod seq_cdata_mod.mod shr_sys_mod.mod perf_mod.mod shr_pcdf_mod.mod seq_timemgr_mod.mod shr_kind_mod.mod esmf.mod shr_pio_mod.mod shr_mpi_mod.mod seq_flds_mod.mod pio.mod shr_dmodel_mod.mod 
+ocn_comp_mct.o : ocn_comp_mct.F90 mct_mod.mod seq_cdata_mod.mod docn_comp_mod.o esmf.mod 

@@ -1,0 +1,46 @@
+五 5月 13 19:12:17 CST 2022 /home/users/x-w19/TKDE/NeuroClim/NeuroGCM/../example.case/bld/gptl/gptl.bldlog.220513-191139
+Copying source to CESM EXEROOT...
+mpiicc -c   -O2 -fp-model precise  -DFORTRANUNDERSCORE -DNO_R16 -DLINUX -DCPRINTEL  -DHAVE_MPI /home/users/x-w19/TKDE/NeuroClim/NeuroGCM/models/utils/timing/gptl.c
+/home/users/x-w19/TKDE/NeuroClim/NeuroGCM/models/utils/timing/gptl.c(2578): warning #167: argument of type "int (*)(const char **, const char **)" is incompatible with parameter of type "__compar_fn_t"
+      qsort( sort[t], count[t], sizeof (char *), cmp );
+                                                 ^
+
+/home/users/x-w19/TKDE/NeuroClim/NeuroGCM/models/utils/timing/gptl.c(2625): warning #167: argument of type "int (*)(const char **, const char **)" is incompatible with parameter of type "__compar_fn_t"
+        qsort( newtimers, num_newtimers, sizeof(char*), ncmp ); 
+                                                        ^
+
+/home/users/x-w19/TKDE/NeuroClim/NeuroGCM/models/utils/timing/gptl.c(2648): warning #167: argument of type "int (*)(const char **, const char **)" is incompatible with parameter of type "__compar_fn_t"
+        qsort( sort[0], count[0], sizeof (char *), cmp );
+                                                   ^
+
+/home/users/x-w19/TKDE/NeuroClim/NeuroGCM/models/utils/timing/gptl.c(2802): warning #167: argument of type "int (*)(const char **, const char **)" is incompatible with parameter of type "__compar_fn_t"
+            qsort(sort_master, *count, sizeof(char*), cmp);
+                                                      ^
+
+/home/users/x-w19/TKDE/NeuroClim/NeuroGCM/models/utils/timing/gptl.c(2803): warning #167: argument of type "int (*)(const char **, const char **)" is incompatible with parameter of type "__compar_fn_t"
+            qsort(sort_slave, count_slave, sizeof(char*), cmp);
+                                                          ^
+
+/home/users/x-w19/TKDE/NeuroClim/NeuroGCM/models/utils/timing/gptl.c(2845): warning #167: argument of type "int (*)(const char **, const char **)" is incompatible with parameter of type "__compar_fn_t"
+            qsort (newtimers, num_newtimers, sizeof(char*), ncmp); 
+                                                            ^
+
+mpiicc -c   -O2 -fp-model precise  -DFORTRANUNDERSCORE -DNO_R16 -DLINUX -DCPRINTEL  -DHAVE_MPI /home/users/x-w19/TKDE/NeuroClim/NeuroGCM/models/utils/timing/GPTLutil.c
+mpiicc -c   -O2 -fp-model precise  -DFORTRANUNDERSCORE -DNO_R16 -DLINUX -DCPRINTEL  -DHAVE_MPI /home/users/x-w19/TKDE/NeuroClim/NeuroGCM/models/utils/timing/GPTLget_memusage.c
+mpiicc -c   -O2 -fp-model precise  -DFORTRANUNDERSCORE -DNO_R16 -DLINUX -DCPRINTEL  -DHAVE_MPI /home/users/x-w19/TKDE/NeuroClim/NeuroGCM/models/utils/timing/GPTLprint_memusage.c
+mpiicc -c   -O2 -fp-model precise  -DFORTRANUNDERSCORE -DNO_R16 -DLINUX -DCPRINTEL  -DHAVE_MPI /home/users/x-w19/TKDE/NeuroClim/NeuroGCM/models/utils/timing/gptl_papi.c
+mpiicc -c   -O2 -fp-model precise  -DFORTRANUNDERSCORE -DNO_R16 -DLINUX -DCPRINTEL  -DHAVE_MPI /home/users/x-w19/TKDE/NeuroClim/NeuroGCM/models/utils/timing/f_wrappers.c
+mpiifort -c   -fp-model source -convert big_endian -assume byterecl -ftz -traceback -assume realloc_lhs  -O2  -DFORTRANUNDERSCORE -DNO_R16 -DLINUX -DCPRINTEL  -DHAVE_MPI -free   /home/users/x-w19/TKDE/NeuroClim/NeuroGCM/models/utils/timing/perf_utils.F90
+mpiifort -c   -fp-model source -convert big_endian -assume byterecl -ftz -traceback -assume realloc_lhs  -O2  -DFORTRANUNDERSCORE -DNO_R16 -DLINUX -DCPRINTEL  -DHAVE_MPI -free   /home/users/x-w19/TKDE/NeuroClim/NeuroGCM/models/utils/timing/perf_mod.F90
+ar ruv libgptl.a gptl.o GPTLutil.o GPTLget_memusage.o GPTLprint_memusage.o gptl_papi.o f_wrappers.o perf_mod.o perf_utils.o
+ar: creating libgptl.a
+a - gptl.o
+a - GPTLutil.o
+a - GPTLget_memusage.o
+a - GPTLprint_memusage.o
+a - gptl_papi.o
+a - f_wrappers.o
+a - perf_mod.o
+a - perf_utils.o
+cp -p perf_mod.mod /home/users/x-w19/TKDE/NeuroClim/NeuroGCM/../example.case/bld/lib/include 
+cp -p libgptl.a /home/users/x-w19/TKDE/NeuroClim/NeuroGCM/../example.case/bld/lib
