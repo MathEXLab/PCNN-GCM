@@ -1,0 +1,71 @@
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/config_files
+END
+horiz_grid.xml
+K 25
+svn:wc:ra_dav:version-url
+V 106
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/config_files/horiz_grid.xml
+END
+defaults_waccm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/config_files/defaults_waccm.xml
+END
+defaults_fv.xml
+K 25
+svn:wc:ra_dav:version-url
+V 107
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/config_files/defaults_fv.xml
+END
+sys_defaults.xml
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/config_files/sys_defaults.xml
+END
+defaults_waccm5.xml
+K 25
+svn:wc:ra_dav:version-url
+V 111
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/config_files/defaults_waccm5.xml
+END
+definition.xml
+K 25
+svn:wc:ra_dav:version-url
+V 106
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/config_files/definition.xml
+END
+defaults_sld.xml
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/config_files/defaults_sld.xml
+END
+defaults_waccmx.xml
+K 25
+svn:wc:ra_dav:version-url
+V 111
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/config_files/defaults_waccmx.xml
+END
+defaults_eul.xml
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/config_files/defaults_eul.xml
+END
+defaults_homme.xml
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/config_files/defaults_homme.xml
+END
+definition.xsl
+K 25
+svn:wc:ra_dav:version-url
+V 106
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/config_files/definition.xsl
+END

@@ -1,0 +1,6 @@
+fpftcon = /share2/CESM/cesm-input//lnd/clm2/pftdata/pft-physiology.c110425.nc
+fsnowaging = /share2/CESM/cesm-input//lnd/clm2/snicardata/snicar_drdt_bst_fit_60_c070416.nc
+fatmlndfrc = /share2/CESM/cesm-input//share/domains/domain.lnd.fv1.9x2.5_gx1v6.090206.nc
+fsnowoptics = /share2/CESM/cesm-input//lnd/clm2/snicardata/snicar_optics_5bnd_c090915.nc
+fsurdat = /share2/CESM/cesm-input//lnd/clm2/surfdata/surfdata_1.9x2.5_simyr2000_c091005.nc
+finidat = /share2/CESM/cesm-input//lnd/clm2/initdata/clmi.BCN.2000-01-01_1.9x2.5_gx1v6_simyr2000_c100309.nc

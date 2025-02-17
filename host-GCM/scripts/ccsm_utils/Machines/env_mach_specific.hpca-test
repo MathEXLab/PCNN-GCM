@@ -1,0 +1,25 @@
+#! /bin/csh -f
+
+# -------------------------------------------------------------------------
+# USERDEFINED
+# Edit this file to add module load or other paths needed for the build
+# and run on the system.  Can also include general env settings for machine.
+# Some samples are below
+# -------------------------------------------------------------------------
+
+# source /opt/modules/default/init/csh
+# if ( $COMPILER == "pgi" ) then
+#   module load pgi
+# endif
+# module load netcdf
+
+# limit coredumpsize unlimited
+
+set NETCDF_PATH=/software/netcdf4/intel-2019.5.281
+setenv INC_NETCDF /software/netcdf4/intel-2019.5.281/include
+setenv LIB_NETCDF /software/netcdf4/intel-2019.5.281/lib
+
+set MPI_PATH=/software/intel/2019/compilers_and_libraries_2019.5.281/linux/mpi/intel64/bin
+setenv INC_MPI /software/intel/2019/compilers_and_libraries_2019.5.281/linux/mpi/intel64/include
+setenv LIB_MPI /software/intel/2019/compilers_and_libraries_2019.5.281/linux/mpi/intel64/lib
+

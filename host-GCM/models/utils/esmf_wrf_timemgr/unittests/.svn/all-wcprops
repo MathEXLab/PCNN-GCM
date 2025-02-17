@@ -1,0 +1,35 @@
+K 25
+svn:wc:ra_dav:version-url
+V 99
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/utils/esmf_wrf_timemgr/unittests
+END
+go.csh
+K 25
+svn:wc:ra_dav:version-url
+V 106
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/utils/esmf_wrf_timemgr/unittests/go.csh
+END
+wrf_stuff.F90
+K 25
+svn:wc:ra_dav:version-url
+V 113
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/utils/esmf_wrf_timemgr/unittests/wrf_stuff.F90
+END
+test.F90
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/utils/esmf_wrf_timemgr/unittests/test.F90
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/utils/esmf_wrf_timemgr/unittests/Makefile
+END
+test.out.base
+K 25
+svn:wc:ra_dav:version-url
+V 113
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/utils/esmf_wrf_timemgr/unittests/test.out.base
+END

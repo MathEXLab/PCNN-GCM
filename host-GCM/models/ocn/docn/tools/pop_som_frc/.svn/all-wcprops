@@ -1,0 +1,59 @@
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/docn/tools/pop_som_frc
+END
+pop_frc_mlt.ncl
+K 25
+svn:wc:ra_dav:version-url
+V 109
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/docn/tools/pop_som_frc/pop_frc_mlt.ncl
+END
+read_from_mss_month.csh
+K 25
+svn:wc:ra_dav:version-url
+V 117
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/docn/tools/pop_som_frc/read_from_mss_month.csh
+END
+SOM.doc
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/docn/tools/pop_som_frc/SOM.doc
+END
+pop_frc.csh
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/docn/tools/pop_som_frc/pop_frc.csh
+END
+SOM.pdf
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/docn/tools/pop_som_frc/SOM.pdf
+END
+pop_frc_mlann.ncl
+K 25
+svn:wc:ra_dav:version-url
+V 111
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/docn/tools/pop_som_frc/pop_frc_mlann.ncl
+END
+pop_interp.ncl
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/docn/tools/pop_som_frc/pop_interp.ncl
+END
+read_from_mss.csh
+K 25
+svn:wc:ra_dav:version-url
+V 111
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/docn/tools/pop_som_frc/read_from_mss.csh
+END
+README
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/docn/tools/pop_som_frc/README
+END

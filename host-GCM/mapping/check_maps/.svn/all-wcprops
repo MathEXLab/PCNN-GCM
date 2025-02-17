@@ -1,0 +1,23 @@
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/mapping/check_maps
+END
+check_map.sh
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/mapping/check_maps/check_map.sh
+END
+INSTALL
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/mapping/check_maps/INSTALL
+END
+README
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/mapping/check_maps/README
+END

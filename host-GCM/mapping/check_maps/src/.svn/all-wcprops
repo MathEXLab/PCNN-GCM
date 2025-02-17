@@ -1,0 +1,17 @@
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/mapping/check_maps/src
+END
+ESMF_RegridWeightGenCheck.F90
+K 25
+svn:wc:ra_dav:version-url
+V 112
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/mapping/check_maps/src/ESMF_RegridWeightGenCheck.F90
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/mapping/check_maps/src/Makefile
+END

@@ -1,0 +1,71 @@
+K 25
+svn:wc:ra_dav:version-url
+V 98
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/cprnc/test_inputs
+END
+control.nc
+K 25
+svn:wc:ra_dav:version-url
+V 109
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/cprnc/test_inputs/control.nc
+END
+vals_differ_by_varying_amounts.nc
+K 25
+svn:wc:ra_dav:version-url
+V 132
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/cprnc/test_inputs/vals_differ_by_varying_amounts.nc
+END
+vals_differ_by_varying_amounts2.nc
+K 25
+svn:wc:ra_dav:version-url
+V 133
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/cprnc/test_inputs/vals_differ_by_varying_amounts2.nc
+END
+diffs_in_vals.nc
+K 25
+svn:wc:ra_dav:version-url
+V 115
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/cprnc/test_inputs/diffs_in_vals.nc
+END
+diffs_in_fill.nc
+K 25
+svn:wc:ra_dav:version-url
+V 115
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/cprnc/test_inputs/diffs_in_fill.nc
+END
+copy.nc
+K 25
+svn:wc:ra_dav:version-url
+V 106
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/cprnc/test_inputs/copy.nc
+END
+vals_differ_by_1.1_somewhere.nc
+K 25
+svn:wc:ra_dav:version-url
+V 130
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/cprnc/test_inputs/vals_differ_by_1.1_somewhere.nc
+END
+vals_differ_by_1.1.nc
+K 25
+svn:wc:ra_dav:version-url
+V 120
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/cprnc/test_inputs/vals_differ_by_1.1.nc
+END
+README
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/cprnc/test_inputs/README
+END
+diffs_in_vals_and_fill.nc
+K 25
+svn:wc:ra_dav:version-url
+V 124
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/cprnc/test_inputs/diffs_in_vals_and_fill.nc
+END
+diffs_in_vals_and_diffs_in_fill.nc
+K 25
+svn:wc:ra_dav:version-url
+V 133
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/cprnc/test_inputs/diffs_in_vals_and_diffs_in_fill.nc
+END

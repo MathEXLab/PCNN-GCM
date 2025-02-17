@@ -1,0 +1,41 @@
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/rof/rtm/bld
+END
+rtm.cpl7.template
+K 25
+svn:wc:ra_dav:version-url
+V 96
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/rof/rtm/bld/rtm.cpl7.template
+END
+rtm.buildnml.csh
+K 25
+svn:wc:ra_dav:version-url
+V 95
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/rof/rtm/bld/rtm.buildnml.csh
+END
+rof.cpl7.template
+K 25
+svn:wc:ra_dav:version-url
+V 96
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/rof/rtm/bld/rof.cpl7.template
+END
+build-namelist
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/rof/rtm/bld/build-namelist
+END
+user_nl_rtm
+K 25
+svn:wc:ra_dav:version-url
+V 90
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/rof/rtm/bld/user_nl_rtm
+END
+rtm.buildexe.csh
+K 25
+svn:wc:ra_dav:version-url
+V 95
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/rof/rtm/bld/rtm.buildexe.csh
+END

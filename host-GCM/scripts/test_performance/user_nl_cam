@@ -1,0 +1,15 @@
+! Users should add all user specific namelist changes below in the form of 
+! namelist_var = new_namelist_value
+! 'A' for average, 'I' for instantaneous 
+avgflag_pertape = 'A','A'
+! 0 for monthly mean, -1~-24 1h average to 24h average, 1~~ output n timestep 
+nhtfrq = 0, -6
+! 1 for float, 2 for double
+ndens = 2, 2
+! N step per ncfile
+mfilt = 1, 1460
+fincl1 = 'SOLS','SOLL','SOLSD','SOLLD','qv_nn_in','T_nn_in', 'solin_nn_in','ps_nn_in',
+         'stend_check', 'qtend_check', 'cp_check', 'flns_check', 'flnt_check', 'fsns_check', 'fsnt_check', 
+         'stend', 'qtend', 'cp', 'flns', 'flnt', 'fsns', 'fsnt',
+         'sols', 'soll', 'solsd', 'solld', 'fsds'
+fincl2 = 'FLUT','U200','OMEGA500','cp','ps_nn_in'

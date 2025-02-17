@@ -1,0 +1,58 @@
+Superparameterized CAM (SPCAM)
+
+For the most up-to-date information, please check:
+https://wiki.ucar.edu/display/ccsm/Superparameterized+CAM+%28SPCAM%29
+
+
+SPCAM implements a 2D cloud resolving model (the System for Atmospheric Modeling SAM, Version 6.8.2) in CAM5.2 to replace its
+conventional parameterization for moist convection and large-scale condensation. Two different sets are provided. SAM1MOM use one
+moment SAM microphysics, and is based on Khairoutdinov and Randall (2001). M2005 uses two moment microphysics from Morrison et al
+2005, and its implementation is based on Wang et al. (2011a; 2011b). In M2005, Explicit-Cloud-Parameterized-Pollutant (ECPP)
+approach is used to treat cloud processing of aerosols with statistics of cloud properties resolved by the cloud resolving model
+(Gustafson et al., 2008).
+
+Gustafson, W. I., L. K. Berg, R. C. Easter, and S. J. Ghan (2008), The Explicit-Cloud Parameterized-Pollutant hybrid approach for
+aerosol-cloud interactions in multiscale modeling framework models: tracer transport results, Environ Res Lett, 3(2), 025005.
+
+Khairoutdinov, M. F., and D. A. Randall (2001), A cloud resolving model as a cloud parameterization in the NCAR Community Climate
+System Model: Preliminary results, Geophys Res Lett, 28(18), 3617-3620.
+
+Wang, M., et al. (2011a), The multi-scale aerosol-climate model PNNL-MMF: model description and evaluation, Geosci. Model Dev.,
+4(1), 137-168, doi:10.5194/gmd-4-137-2011.
+
+Wang, M., S. Ghan, M. Ovchinnikov, X. Liu, R. Easter, E. Kassianov, Y. Qian, and H. Morrison (2011b), Aerosol indirect effects in a
+multi-scale aerosol-climate model PNNL-MMF, Atmos. Chem. Phys., 11(11), 5431-5455.
+
+Morrison, H., Curry, J. A., & Khvorostyanov, V. I. (2005). A new double-moment microphysics parameterization for application in
+cloud and climate models. Part I: Description. Journal of the atmospheric sciences, 62(6), 1665-1677.
+
+Two compsets:
+
+** F_2000_SPCAM_sam1mom
+  settings: -rad camrt -chem trop_bam -phys cam4 -use_SPCAM -crm_nx 32 -crm_ny 1 -crm_nz 24 -nlev 26 -crm_dx 4000 -crm_dt 20
+-SPCAM_microp_scheme sam1mom
+
+** F_2000_SPCAM_m2005
+  settings: -rad rrtmg -chem trop_mam3 -use_SPCAM -crm_nx 32 -crm_ny 1 -crm_nz 28 -crm_dx 4000 -crm_dt 20 -SPCAM_microp_scheme m2005
+-use_ECPP CAM_NAMELIST_OPTS="dust_emis_fact=0.5"
+(dust_emis_fact = 0.50 in this compset, as the default 4.2 produces too little dust)
+
+New configure parameters:
+
+-use_SPCAM Build superparameterized CAM
+-crm_nx <n> CRM's x-grid
+-crm_ny <n> CRM's y-grid
+-crm_nz <n> CRM's z-grid
+-crm_dx <n> CRM's horizontal grid spacing
+-crm_dt <n> CRM's timestep
+-SPCAM_microp_scheme <string> CRM microphysics package [sam1mom|m2005]
+-use_ECPP   use CRM clouds for vertical transport, aqueous chemistry and wet removal of aerosols
+-clubb_crm  CRM with CLUBB treatment (not supported yet)
+
+NOTES:
+- Only dycores supported in SPCAM are Semi-Lagrangian, Finite-Volume and CAM-SE(homme)
+
+- The code has been tested in several configurations. CAM5 m2005 30 level has been tested at 4x5 and 1.9x2.5 resolution (FV
+  dynamical core) and performs scientifically similar to Wang et al (2011a; 2011b). This is the recommended configuration for this release.
+sam1mom works only with CAM4 at this time: 26 level and 30 level 4x5  and 1.9x2.5 are working.
+

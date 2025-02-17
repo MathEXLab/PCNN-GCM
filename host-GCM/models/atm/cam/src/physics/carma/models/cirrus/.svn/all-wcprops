@@ -1,0 +1,29 @@
+K 25
+svn:wc:ra_dav:version-url
+V 106
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/carma/models/cirrus
+END
+carma_model_mod.F90
+K 25
+svn:wc:ra_dav:version-url
+V 126
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/carma/models/cirrus/carma_model_mod.F90
+END
+growevapl.F90
+K 25
+svn:wc:ra_dav:version-url
+V 120
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/carma/models/cirrus/growevapl.F90
+END
+carma_model_flags_mod.F90
+K 25
+svn:wc:ra_dav:version-url
+V 132
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/carma/models/cirrus/carma_model_flags_mod.F90
+END
+carma_cloudfraction.F90
+K 25
+svn:wc:ra_dav:version-url
+V 130
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/carma/models/cirrus/carma_cloudfraction.F90
+END

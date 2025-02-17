@@ -1,0 +1,23 @@
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/drv/bld/namelist_files
+END
+namelist_definition_modio.xml
+K 25
+svn:wc:ra_dav:version-url
+V 119
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/drv/bld/namelist_files/namelist_definition_modio.xml
+END
+namelist_defaults_drv.xml
+K 25
+svn:wc:ra_dav:version-url
+V 115
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/drv/bld/namelist_files/namelist_defaults_drv.xml
+END
+namelist_definition_drv.xml
+K 25
+svn:wc:ra_dav:version-url
+V 117
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/drv/bld/namelist_files/namelist_definition_drv.xml
+END

@@ -1,0 +1,41 @@
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/drivers/cpl_esmf
+END
+POP_FinalMod.F90
+K 25
+svn:wc:ra_dav:version-url
+V 109
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/drivers/cpl_esmf/POP_FinalMod.F90
+END
+ocn_comp_esmf.F90
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/drivers/cpl_esmf/ocn_comp_esmf.F90
+END
+POP_MCT_vars_mod.F90
+K 25
+svn:wc:ra_dav:version-url
+V 113
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/drivers/cpl_esmf/POP_MCT_vars_mod.F90
+END
+ocn_communicator.F90
+K 25
+svn:wc:ra_dav:version-url
+V 113
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/drivers/cpl_esmf/ocn_communicator.F90
+END
+ocn_comp_mct.F90
+K 25
+svn:wc:ra_dav:version-url
+V 109
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/drivers/cpl_esmf/ocn_comp_mct.F90
+END
+POP_InitMod.F90
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/drivers/cpl_esmf/POP_InitMod.F90
+END

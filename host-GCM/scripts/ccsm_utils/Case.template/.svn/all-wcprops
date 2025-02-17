@@ -1,0 +1,47 @@
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Case.template
+END
+config_grid.xsl
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Case.template/config_grid.xsl
+END
+config_compsets.xml
+K 25
+svn:wc:ra_dav:version-url
+V 112
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Case.template/config_compsets.xml
+END
+config_definition.xsl
+K 25
+svn:wc:ra_dav:version-url
+V 114
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Case.template/config_definition.xsl
+END
+config_compsets.xsl
+K 25
+svn:wc:ra_dav:version-url
+V 112
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Case.template/config_compsets.xsl
+END
+config_grid.xml
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Case.template/config_grid.xml
+END
+ConfigCase.pm
+K 25
+svn:wc:ra_dav:version-url
+V 106
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Case.template/ConfigCase.pm
+END
+config_definition.xml
+K 25
+svn:wc:ra_dav:version-url
+V 114
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Case.template/config_definition.xml
+END

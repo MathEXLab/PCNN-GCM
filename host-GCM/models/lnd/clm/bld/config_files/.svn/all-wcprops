@@ -1,0 +1,47 @@
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/bld/config_files
+END
+config_defaults_1x1_smallvilleIA.xml
+K 25
+svn:wc:ra_dav:version-url
+V 128
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/bld/config_files/config_defaults_1x1_smallvilleIA.xml
+END
+config_definition.xsl
+K 25
+svn:wc:ra_dav:version-url
+V 113
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/bld/config_files/config_definition.xsl
+END
+config_defaults.xml
+K 25
+svn:wc:ra_dav:version-url
+V 111
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/bld/config_files/config_defaults.xml
+END
+config_defaults_1x1_mexicocityMEX.xml
+K 25
+svn:wc:ra_dav:version-url
+V 129
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/bld/config_files/config_defaults_1x1_mexicocityMEX.xml
+END
+config_definition.xml
+K 25
+svn:wc:ra_dav:version-url
+V 113
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/bld/config_files/config_definition.xml
+END
+config_defaults_1x1_numaIA.xml
+K 25
+svn:wc:ra_dav:version-url
+V 122
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/bld/config_files/config_defaults_1x1_numaIA.xml
+END
+config_defaults_1x1_vancouverCAN.xml
+K 25
+svn:wc:ra_dav:version-url
+V 128
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/bld/config_files/config_defaults_1x1_vancouverCAN.xml
+END

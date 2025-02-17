@@ -1,0 +1,41 @@
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/drv/bld
+END
+cpl.buildnml.csh
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/drv/bld/cpl.buildnml.csh
+END
+cesm.buildexe.csh
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/drv/bld/cesm.buildexe.csh
+END
+user_nl_cpl
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/drv/bld/user_nl_cpl
+END
+cpl.template
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/drv/bld/cpl.template
+END
+build-namelist
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/drv/bld/build-namelist
+END
+cpl.buildexe.csh
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/drv/bld/cpl.buildexe.csh
+END

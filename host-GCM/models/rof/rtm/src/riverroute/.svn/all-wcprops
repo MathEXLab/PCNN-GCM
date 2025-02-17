@@ -1,0 +1,71 @@
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/rof/rtm/src/riverroute
+END
+RtmMod.F90
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/rof/rtm/src/riverroute/RtmMod.F90
+END
+RtmFileUtils.F90
+K 25
+svn:wc:ra_dav:version-url
+V 106
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/rof/rtm/src/riverroute/RtmFileUtils.F90
+END
+RtmHistFlds.F90
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/rof/rtm/src/riverroute/RtmHistFlds.F90
+END
+RtmSpmd.F90
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/rof/rtm/src/riverroute/RtmSpmd.F90
+END
+RtmHistFile.F90
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/rof/rtm/src/riverroute/RtmHistFile.F90
+END
+RtmIO.F90
+K 25
+svn:wc:ra_dav:version-url
+V 99
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/rof/rtm/src/riverroute/RtmIO.F90
+END
+RtmVar.F90
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/rof/rtm/src/riverroute/RtmVar.F90
+END
+RtmTimeManager.F90
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/rof/rtm/src/riverroute/RtmTimeManager.F90
+END
+RtmDateTime.F90
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/rof/rtm/src/riverroute/RtmDateTime.F90
+END
+RunoffMod.F90
+K 25
+svn:wc:ra_dav:version-url
+V 103
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/rof/rtm/src/riverroute/RunoffMod.F90
+END
+RtmRestFile.F90
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/rof/rtm/src/riverroute/RtmRestFile.F90
+END

@@ -1,0 +1,35 @@
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/tools
+END
+README.glc_tools
+K 25
+svn:wc:ra_dav:version-url
+V 98
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/tools/README.glc_tools
+END
+scrip2CLMoverlap.ncl
+K 25
+svn:wc:ra_dav:version-url
+V 102
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/tools/scrip2CLMoverlap.ncl
+END
+glc2scripConvert.ncl
+K 25
+svn:wc:ra_dav:version-url
+V 102
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/tools/glc2scripConvert.ncl
+END
+scrip_make_wgts_CCSM_to_GLC_bilin.csh
+K 25
+svn:wc:ra_dav:version-url
+V 119
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/tools/scrip_make_wgts_CCSM_to_GLC_bilin.csh
+END
+README.glc_overlap_tools
+K 25
+svn:wc:ra_dav:version-url
+V 106
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/tools/README.glc_overlap_tools
+END

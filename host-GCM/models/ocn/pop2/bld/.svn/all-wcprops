@@ -1,0 +1,77 @@
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/bld
+END
+check_decomp.csh
+K 25
+svn:wc:ra_dav:version-url
+V 96
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/bld/check_decomp.csh
+END
+pop2.buildnml.csh
+K 25
+svn:wc:ra_dav:version-url
+V 97
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/bld/pop2.buildnml.csh
+END
+moby_activate.csh
+K 25
+svn:wc:ra_dav:version-url
+V 97
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/bld/moby_activate.csh
+END
+pop_decomp.xml
+K 25
+svn:wc:ra_dav:version-url
+V 94
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/bld/pop_decomp.xml
+END
+README.build-namelist
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/bld/README.build-namelist
+END
+regen_list.csh
+K 25
+svn:wc:ra_dav:version-url
+V 94
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/bld/regen_list.csh
+END
+user_nl_pop2
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/bld/user_nl_pop2
+END
+build-namelist
+K 25
+svn:wc:ra_dav:version-url
+V 94
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/bld/build-namelist
+END
+generate_pop_decomp.pl
+K 25
+svn:wc:ra_dav:version-url
+V 102
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/bld/generate_pop_decomp.pl
+END
+moby_deactivate.csh
+K 25
+svn:wc:ra_dav:version-url
+V 99
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/bld/moby_deactivate.csh
+END
+pop2.buildexe.csh
+K 25
+svn:wc:ra_dav:version-url
+V 97
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/bld/pop2.buildexe.csh
+END
+pop2.cpl7.template
+K 25
+svn:wc:ra_dav:version-url
+V 98
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/bld/pop2.cpl7.template
+END

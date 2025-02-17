@@ -1,0 +1,35 @@
+K 25
+svn:wc:ra_dav:version-url
+V 96
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/carma/cam
+END
+carma_getT.F90
+K 25
+svn:wc:ra_dav:version-url
+V 111
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/carma/cam/carma_getT.F90
+END
+carma_precision_mod.F90
+K 25
+svn:wc:ra_dav:version-url
+V 120
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/carma/cam/carma_precision_mod.F90
+END
+carma_constants_mod.F90
+K 25
+svn:wc:ra_dav:version-url
+V 120
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/carma/cam/carma_constants_mod.F90
+END
+carma_cloudfraction.F90
+K 25
+svn:wc:ra_dav:version-url
+V 120
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/carma/cam/carma_cloudfraction.F90
+END
+carma_intr.F90
+K 25
+svn:wc:ra_dav:version-url
+V 111
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/carma/cam/carma_intr.F90
+END

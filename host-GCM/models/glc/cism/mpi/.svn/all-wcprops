@@ -1,0 +1,23 @@
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/mpi
+END
+glc_communicate.F90
+K 25
+svn:wc:ra_dav:version-url
+V 99
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/mpi/glc_communicate.F90
+END
+glc_communicate.F90.original
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/mpi/glc_communicate.F90.original
+END
+README
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/mpi/README
+END

@@ -1,0 +1,17 @@
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/rof/rtm/bld/namelist_files
+END
+namelist_defaults_rtm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 119
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/rof/rtm/bld/namelist_files/namelist_defaults_rtm.xml
+END
+namelist_definition_rtm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 121
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/rof/rtm/bld/namelist_files/namelist_definition_rtm.xml
+END

@@ -1,0 +1,59 @@
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/drv/shr
+END
+shr_megan_mod.F90
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/drv/shr/shr_megan_mod.F90
+END
+seq_cdata_mod.F90
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/drv/shr/seq_cdata_mod.F90
+END
+seq_comm_mct.F90
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/drv/shr/seq_comm_mct.F90
+END
+seq_timemgr_mod.F90
+K 25
+svn:wc:ra_dav:version-url
+V 94
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/drv/shr/seq_timemgr_mod.F90
+END
+seq_infodata_mod.F90
+K 25
+svn:wc:ra_dav:version-url
+V 95
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/drv/shr/seq_infodata_mod.F90
+END
+seq_drydep_mod.F90
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/drv/shr/seq_drydep_mod.F90
+END
+seq_io_mod.F90
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/drv/shr/seq_io_mod.F90
+END
+shr_carma_mod.F90
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/drv/shr/shr_carma_mod.F90
+END
+seq_flds_mod.F90
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/drv/shr/seq_flds_mod.F90
+END

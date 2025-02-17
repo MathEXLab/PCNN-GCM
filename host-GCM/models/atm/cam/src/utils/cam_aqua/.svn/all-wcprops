@@ -1,0 +1,23 @@
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/utils/cam_aqua
+END
+ocn_types.F90
+K 25
+svn:wc:ra_dav:version-url
+V 107
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/utils/cam_aqua/ocn_types.F90
+END
+shr_flux_mod.F90
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/utils/cam_aqua/shr_flux_mod.F90
+END
+ocn_comp.F90
+K 25
+svn:wc:ra_dav:version-url
+V 106
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/utils/cam_aqua/ocn_comp.F90
+END

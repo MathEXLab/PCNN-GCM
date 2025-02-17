@@ -1,0 +1,11 @@
+&modelio
+ diri = '/temp_share/nncam-cases/neuroGCM/test_performance/bld/cpl'
+ diro = '/temp_share/nncam-cases/neuroGCM/test_performance/run'
+ logfile = 'cpl.log.230518-223025'
+/
+&pio_inparm
+ pio_numiotasks = -99
+ pio_root = -99
+ pio_stride = -99
+ pio_typename = 'nothing'
+/

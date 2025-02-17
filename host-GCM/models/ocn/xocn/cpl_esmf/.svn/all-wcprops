@@ -1,0 +1,17 @@
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/xocn/cpl_esmf
+END
+ocn_comp_esmf.F90
+K 25
+svn:wc:ra_dav:version-url
+V 102
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/xocn/cpl_esmf/ocn_comp_esmf.F90
+END
+ocn_comp_mct.F90
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/xocn/cpl_esmf/ocn_comp_mct.F90
+END

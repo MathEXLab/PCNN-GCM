@@ -1,0 +1,53 @@
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/bld/cismIO
+END
+README.cismIO
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/bld/cismIO/README.cismIO
+END
+glide_lithot_vars.def
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/bld/cismIO/glide_lithot_vars.def
+END
+glint_mbal_vars.def
+K 25
+svn:wc:ra_dav:version-url
+V 106
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/bld/cismIO/glint_mbal_vars.def
+END
+glint_vars.def
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/bld/cismIO/glint_vars.def
+END
+cism.buildIO.template.csh
+K 25
+svn:wc:ra_dav:version-url
+V 112
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/bld/cismIO/cism.buildIO.template.csh
+END
+ncdf_template.F90.in
+K 25
+svn:wc:ra_dav:version-url
+V 107
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/bld/cismIO/ncdf_template.F90.in
+END
+glide_vars.def
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/bld/cismIO/glide_vars.def
+END
+generate_ncvars.py
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/bld/cismIO/generate_ncvars.py
+END

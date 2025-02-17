@@ -1,0 +1,17 @@
+K 25
+svn:wc:ra_dav:version-url
+V 116
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/test/unit/time_management/inputs/oneyear
+END
+time_management_test_in
+K 25
+svn:wc:ra_dav:version-url
+V 140
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/test/unit/time_management/inputs/oneyear/time_management_test_in
+END
+cism_in
+K 25
+svn:wc:ra_dav:version-url
+V 124
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/test/unit/time_management/inputs/oneyear/cism_in
+END

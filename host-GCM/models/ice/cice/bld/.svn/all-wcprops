@@ -1,0 +1,65 @@
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ice/cice/bld
+END
+cice.buildexe.csh
+K 25
+svn:wc:ra_dav:version-url
+V 97
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ice/cice/bld/cice.buildexe.csh
+END
+check_decomp.csh
+K 25
+svn:wc:ra_dav:version-url
+V 96
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ice/cice/bld/check_decomp.csh
+END
+cice.cpl7.template
+K 25
+svn:wc:ra_dav:version-url
+V 98
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ice/cice/bld/cice.cpl7.template
+END
+configure
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ice/cice/bld/configure
+END
+cice.buildnml.csh
+K 25
+svn:wc:ra_dav:version-url
+V 97
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ice/cice/bld/cice.buildnml.csh
+END
+build-namelist
+K 25
+svn:wc:ra_dav:version-url
+V 94
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ice/cice/bld/build-namelist
+END
+cice_decomp.xml
+K 25
+svn:wc:ra_dav:version-url
+V 95
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ice/cice/bld/cice_decomp.xml
+END
+check_decomp.out
+K 25
+svn:wc:ra_dav:version-url
+V 96
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ice/cice/bld/check_decomp.out
+END
+user_nl_cice
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ice/cice/bld/user_nl_cice
+END
+generate_cice_decomp.pl
+K 25
+svn:wc:ra_dav:version-url
+V 103
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ice/cice/bld/generate_cice_decomp.pl
+END

@@ -1,0 +1,29 @@
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/mkmapgrids
+END
+mkmapgrids.namelist
+K 25
+svn:wc:ra_dav:version-url
+V 111
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/mkmapgrids/mkmapgrids.namelist
+END
+mkscripgrid.ncl
+K 25
+svn:wc:ra_dav:version-url
+V 107
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/mkmapgrids/mkscripgrid.ncl
+END
+mkmapgrids.csh
+K 25
+svn:wc:ra_dav:version-url
+V 106
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/mkmapgrids/mkmapgrids.csh
+END
+README
+K 25
+svn:wc:ra_dav:version-url
+V 98
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/mkmapgrids/README
+END

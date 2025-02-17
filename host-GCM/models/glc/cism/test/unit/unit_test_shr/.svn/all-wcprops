@@ -1,0 +1,23 @@
+K 25
+svn:wc:ra_dav:version-url
+V 99
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/test/unit/unit_test_shr
+END
+writevar_mod.F90
+K 25
+svn:wc:ra_dav:version-url
+V 116
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/test/unit/unit_test_shr/writevar_mod.F90
+END
+Makefile.common
+K 25
+svn:wc:ra_dav:version-url
+V 115
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/test/unit/unit_test_shr/Makefile.common
+END
+README
+K 25
+svn:wc:ra_dav:version-url
+V 106
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/test/unit/unit_test_shr/README
+END

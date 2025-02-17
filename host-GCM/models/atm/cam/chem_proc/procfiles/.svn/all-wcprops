@@ -1,0 +1,17 @@
+K 25
+svn:wc:ra_dav:version-url
+V 94
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/chem_proc/procfiles
+END
+mo_chem.mod
+K 25
+svn:wc:ra_dav:version-url
+V 106
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/chem_proc/procfiles/mo_chem.mod
+END
+mo_grid.mod
+K 25
+svn:wc:ra_dav:version-url
+V 106
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/chem_proc/procfiles/mo_grid.mod
+END

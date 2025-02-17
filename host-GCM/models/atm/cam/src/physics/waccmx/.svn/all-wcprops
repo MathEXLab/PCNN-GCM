@@ -1,0 +1,17 @@
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/waccmx
+END
+ionosphere.F90
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/waccmx/ionosphere.F90
+END
+majorsp_diffusion.F90
+K 25
+svn:wc:ra_dav:version-url
+V 115
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/waccmx/majorsp_diffusion.F90
+END

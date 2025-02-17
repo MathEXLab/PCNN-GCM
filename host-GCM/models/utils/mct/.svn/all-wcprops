@@ -1,0 +1,71 @@
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/utils/mct
+END
+config.h.in
+K 25
+svn:wc:ra_dav:version-url
+V 88
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/utils/mct/config.h.in
+END
+mkinstalldirs
+K 25
+svn:wc:ra_dav:version-url
+V 90
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/utils/mct/mkinstalldirs
+END
+configure
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/utils/mct/configure
+END
+configure.ac
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/utils/mct/configure.ac
+END
+.gitignore
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/utils/mct/.gitignore
+END
+Makefile.conf.in
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/utils/mct/Makefile.conf.in
+END
+COPYRIGHT
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/utils/mct/COPYRIGHT
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/utils/mct/Makefile
+END
+README
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/utils/mct/README
+END
+aclocal.m4
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/utils/mct/aclocal.m4
+END
+install-sh
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/utils/mct/install-sh
+END

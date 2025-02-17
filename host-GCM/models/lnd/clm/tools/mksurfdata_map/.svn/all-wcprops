@@ -1,0 +1,29 @@
+K 25
+svn:wc:ra_dav:version-url
+V 95
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/mksurfdata_map
+END
+mksurfdata_map.namelist
+K 25
+svn:wc:ra_dav:version-url
+V 119
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/mksurfdata_map/mksurfdata_map.namelist
+END
+mksurfdata.pl
+K 25
+svn:wc:ra_dav:version-url
+V 109
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/mksurfdata_map/mksurfdata.pl
+END
+README
+K 25
+svn:wc:ra_dav:version-url
+V 102
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/mksurfdata_map/README
+END
+pftdyn_hist_simyr1850-2005.txt
+K 25
+svn:wc:ra_dav:version-url
+V 126
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/mksurfdata_map/pftdyn_hist_simyr1850-2005.txt
+END

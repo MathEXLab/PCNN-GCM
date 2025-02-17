@@ -1,0 +1,29 @@
+K 25
+svn:wc:ra_dav:version-url
+V 99
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Tools/perl5lib/Build
+END
+NamelistDefaults.pm
+K 25
+svn:wc:ra_dav:version-url
+V 119
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Tools/perl5lib/Build/NamelistDefaults.pm
+END
+Config.pm
+K 25
+svn:wc:ra_dav:version-url
+V 109
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Tools/perl5lib/Build/Config.pm
+END
+NamelistDefinition.pm
+K 25
+svn:wc:ra_dav:version-url
+V 121
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Tools/perl5lib/Build/NamelistDefinition.pm
+END
+Namelist.pm
+K 25
+svn:wc:ra_dav:version-url
+V 111
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Tools/perl5lib/Build/Namelist.pm
+END

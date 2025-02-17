@@ -1,0 +1,29 @@
+K 25
+svn:wc:ra_dav:version-url
+V 95
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/test/unit/reduction
+END
+reductionTestMPI
+K 25
+svn:wc:ra_dav:version-url
+V 112
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/test/unit/reduction/reductionTestMPI
+END
+POP.F90
+K 25
+svn:wc:ra_dav:version-url
+V 103
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/test/unit/reduction/POP.F90
+END
+reductionTestSerial
+K 25
+svn:wc:ra_dav:version-url
+V 115
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/test/unit/reduction/reductionTestSerial
+END
+POP_DomainSizeMod.F90
+K 25
+svn:wc:ra_dav:version-url
+V 117
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/test/unit/reduction/POP_DomainSizeMod.F90
+END

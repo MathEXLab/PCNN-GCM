@@ -1,0 +1,16 @@
+create_newcase -mach hpca-test -res f19_g16 -compset F_2000_SPCAM_m2005 -case test_performance
+case created 2023-05-09 11:26:10
+build complete 2023-05-09 11:38:22
+build complete 2023-05-09 17:11:12
+build complete 2023-05-09 17:22:57
+run submitted 2023-05-10 22:43:59
+run submitted 2023-05-11 10:47:14
+run started 2023-05-11 10:47:15
+run submitted 2023-05-16 20:35:28
+run started 2023-05-16 20:35:29
+build complete 2023-05-16 20:44:42
+build complete 2023-05-16 21:21:54
+run submitted 2023-05-16 21:24:18
+run started 2023-05-16 21:24:19
+run submitted 2023-05-18 22:30:24
+run started 2023-05-18 22:30:25

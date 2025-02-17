@@ -1,0 +1,293 @@
+K 25
+svn:wc:ra_dav:version-url
+V 103
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases
+END
+sd_waccm_geos5.xml
+K 25
+svn:wc:ra_dav:version-url
+V 122
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/sd_waccm_geos5.xml
+END
+cam3.xml
+K 25
+svn:wc:ra_dav:version-url
+V 112
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/cam3.xml
+END
+cam4_bam_radpsv_geos5.xml
+K 25
+svn:wc:ra_dav:version-url
+V 129
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/cam4_bam_radpsv_geos5.xml
+END
+1850_cam4_trop_bam.xml
+K 25
+svn:wc:ra_dav:version-url
+V 126
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/1850_cam4_trop_bam.xml
+END
+waccmx_2000_cam4.xml
+K 25
+svn:wc:ra_dav:version-url
+V 124
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/waccmx_2000_cam4.xml
+END
+sd_waccm_tslt_geos5.xml
+K 25
+svn:wc:ra_dav:version-url
+V 127
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/sd_waccm_tslt_geos5.xml
+END
+2005_cam4.xml
+K 25
+svn:wc:ra_dav:version-url
+V 117
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/2005_cam4.xml
+END
+aquaplanet_cam3.xml
+K 25
+svn:wc:ra_dav:version-url
+V 123
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/aquaplanet_cam3.xml
+END
+aquaplanet_cam4.xml
+K 25
+svn:wc:ra_dav:version-url
+V 123
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/aquaplanet_cam4.xml
+END
+aquaplanet_cam5.xml
+K 25
+svn:wc:ra_dav:version-url
+V 123
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/aquaplanet_cam5.xml
+END
+2005-2100_cam4_rcp85v2.xml
+K 25
+svn:wc:ra_dav:version-url
+V 130
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/2005-2100_cam4_rcp85v2.xml
+END
+waccm_refb1.xml
+K 25
+svn:wc:ra_dav:version-url
+V 119
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/waccm_refb1.xml
+END
+2005-2100_cam4_rcp60.xml
+K 25
+svn:wc:ra_dav:version-url
+V 128
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/2005-2100_cam4_rcp60.xml
+END
+waccm_sc_2000_cam4.xml
+K 25
+svn:wc:ra_dav:version-url
+V 126
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/waccm_sc_2000_cam4.xml
+END
+1850-2005_cam4.xml
+K 25
+svn:wc:ra_dav:version-url
+V 122
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/1850-2005_cam4.xml
+END
+2000_cam4_trop_chem.xml
+K 25
+svn:wc:ra_dav:version-url
+V 127
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/2000_cam4_trop_chem.xml
+END
+2006-2100_cam5_rcp60.xml
+K 25
+svn:wc:ra_dav:version-url
+V 128
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/2006-2100_cam5_rcp60.xml
+END
+1850-2005_cam5.xml
+K 25
+svn:wc:ra_dav:version-url
+V 122
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/1850-2005_cam5.xml
+END
+2005-2100_cam4_rcp26.xml
+K 25
+svn:wc:ra_dav:version-url
+V 128
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/2005-2100_cam4_rcp26.xml
+END
+2005-2100_cam4_rcp45.xml
+K 25
+svn:wc:ra_dav:version-url
+V 128
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/2005-2100_cam4_rcp45.xml
+END
+2006-2100_cam5_rcp26.xml
+K 25
+svn:wc:ra_dav:version-url
+V 128
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/2006-2100_cam5_rcp26.xml
+END
+2006-2100_cam5_rcp45.xml
+K 25
+svn:wc:ra_dav:version-url
+V 128
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/2006-2100_cam5_rcp45.xml
+END
+2005-2100_cam4_rcp85.xml
+K 25
+svn:wc:ra_dav:version-url
+V 128
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/2005-2100_cam4_rcp85.xml
+END
+2006-2100_cam5_rcp85.xml
+K 25
+svn:wc:ra_dav:version-url
+V 128
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/2006-2100_cam5_rcp85.xml
+END
+waccm_1850-2005_cam4.xml
+K 25
+svn:wc:ra_dav:version-url
+V 128
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/waccm_1850-2005_cam4.xml
+END
+waccm_2000_cam4.xml
+K 25
+svn:wc:ra_dav:version-url
+V 123
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/waccm_2000_cam4.xml
+END
+waccm_2000_cam5.xml
+K 25
+svn:wc:ra_dav:version-url
+V 123
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/waccm_2000_cam5.xml
+END
+mozart_megan_emis.xml
+K 25
+svn:wc:ra_dav:version-url
+V 125
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/mozart_megan_emis.xml
+END
+arm95_scam.xml
+K 25
+svn:wc:ra_dav:version-url
+V 118
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/arm95_scam.xml
+END
+waccm_2005-2100_cam4_rcp26.xml
+K 25
+svn:wc:ra_dav:version-url
+V 134
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/waccm_2005-2100_cam4_rcp26.xml
+END
+1850-2005_cam4_bgc.xml
+K 25
+svn:wc:ra_dav:version-url
+V 126
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/1850-2005_cam4_bgc.xml
+END
+2000_cam4_super_fast_llnl.xml
+K 25
+svn:wc:ra_dav:version-url
+V 133
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/2000_cam4_super_fast_llnl.xml
+END
+1850_cam4.xml
+K 25
+svn:wc:ra_dav:version-url
+V 117
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/1850_cam4.xml
+END
+cam4_trop_strat_chem.xml
+K 25
+svn:wc:ra_dav:version-url
+V 128
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/cam4_trop_strat_chem.xml
+END
+cam4_chem_radpsv_geos5.xml
+K 25
+svn:wc:ra_dav:version-url
+V 130
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/cam4_chem_radpsv_geos5.xml
+END
+1850-2005_cam4_super_fast_llnl.xml
+K 25
+svn:wc:ra_dav:version-url
+V 138
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/1850-2005_cam4_super_fast_llnl.xml
+END
+waccm_2005-2100_cam4_rcp45.xml
+K 25
+svn:wc:ra_dav:version-url
+V 134
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/waccm_2005-2100_cam4_rcp45.xml
+END
+1850_cam5.xml
+K 25
+svn:wc:ra_dav:version-url
+V 117
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/1850_cam5.xml
+END
+cam5_trop_strat_chem.xml
+K 25
+svn:wc:ra_dav:version-url
+V 128
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/cam5_trop_strat_chem.xml
+END
+waccm_1955-2005_cam4.xml
+K 25
+svn:wc:ra_dav:version-url
+V 128
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/waccm_1955-2005_cam4.xml
+END
+waccm_2005-2100_cam4_rcp85.xml
+K 25
+svn:wc:ra_dav:version-url
+V 134
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/waccm_2005-2100_cam4_rcp85.xml
+END
+waccm_1974-2005_cam4.xml
+K 25
+svn:wc:ra_dav:version-url
+V 128
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/waccm_1974-2005_cam4.xml
+END
+waccm_1850_cam4.xml
+K 25
+svn:wc:ra_dav:version-url
+V 123
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/waccm_1850_cam4.xml
+END
+waccm_1850_cam5.xml
+K 25
+svn:wc:ra_dav:version-url
+V 123
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/waccm_1850_cam5.xml
+END
+1850_cam4_super_fast_llnl.xml
+K 25
+svn:wc:ra_dav:version-url
+V 133
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/1850_cam4_super_fast_llnl.xml
+END
+waccmx_1996_cam4.xml
+K 25
+svn:wc:ra_dav:version-url
+V 124
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/waccmx_1996_cam4.xml
+END
+1850_cam4_2xco2.xml
+K 25
+svn:wc:ra_dav:version-url
+V 123
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/1850_cam4_2xco2.xml
+END
+1850_cam5_super_fast_llnl.xml
+K 25
+svn:wc:ra_dav:version-url
+V 133
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/use_cases/1850_cam5_super_fast_llnl.xml
+END

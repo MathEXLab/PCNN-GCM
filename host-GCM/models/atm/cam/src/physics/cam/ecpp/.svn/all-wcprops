@@ -1,0 +1,59 @@
+K 25
+svn:wc:ra_dav:version-url
+V 95
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/cam/ecpp
+END
+module_data_radm2.F90
+K 25
+svn:wc:ra_dav:version-url
+V 117
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/cam/ecpp/module_data_radm2.F90
+END
+ecpp_modal_cloudchem.F90
+K 25
+svn:wc:ra_dav:version-url
+V 120
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/cam/ecpp/ecpp_modal_cloudchem.F90
+END
+module_data_ecpp1.F90
+K 25
+svn:wc:ra_dav:version-url
+V 117
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/cam/ecpp/module_data_ecpp1.F90
+END
+module_data_mosaic_asect.F90
+K 25
+svn:wc:ra_dav:version-url
+V 124
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/cam/ecpp/module_data_mosaic_asect.F90
+END
+ecpp_modal_aero_activate.F90
+K 25
+svn:wc:ra_dav:version-url
+V 124
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/cam/ecpp/ecpp_modal_aero_activate.F90
+END
+module_ecpp_ppdriver2.F90
+K 25
+svn:wc:ra_dav:version-url
+V 121
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/cam/ecpp/module_ecpp_ppdriver2.F90
+END
+module_ecpp_util.F90
+K 25
+svn:wc:ra_dav:version-url
+V 116
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/cam/ecpp/module_ecpp_util.F90
+END
+ecpp_modal_wetscav.F90
+K 25
+svn:wc:ra_dav:version-url
+V 118
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/cam/ecpp/ecpp_modal_wetscav.F90
+END
+module_ecpp_td2clm.F90
+K 25
+svn:wc:ra_dav:version-url
+V 118
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/cam/ecpp/module_ecpp_td2clm.F90
+END

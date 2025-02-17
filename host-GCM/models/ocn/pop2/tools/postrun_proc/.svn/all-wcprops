@@ -1,0 +1,17 @@
+K 25
+svn:wc:ra_dav:version-url
+V 94
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/tools/postrun_proc
+END
+pop_hist_postprocess.csh
+K 25
+svn:wc:ra_dav:version-url
+V 119
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/tools/postrun_proc/pop_hist_postprocess.csh
+END
+README
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/tools/postrun_proc/README
+END

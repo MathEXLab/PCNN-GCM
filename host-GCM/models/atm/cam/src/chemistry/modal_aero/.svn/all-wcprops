@@ -1,0 +1,41 @@
+K 25
+svn:wc:ra_dav:version-url
+V 99
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/chemistry/modal_aero
+END
+modal_aero_rename.F90
+K 25
+svn:wc:ra_dav:version-url
+V 121
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/chemistry/modal_aero/modal_aero_rename.F90
+END
+modal_aero_coag.F90
+K 25
+svn:wc:ra_dav:version-url
+V 119
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/chemistry/modal_aero/modal_aero_coag.F90
+END
+modal_aero_data.F90
+K 25
+svn:wc:ra_dav:version-url
+V 119
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/chemistry/modal_aero/modal_aero_data.F90
+END
+modal_aero_gasaerexch.F90
+K 25
+svn:wc:ra_dav:version-url
+V 125
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/chemistry/modal_aero/modal_aero_gasaerexch.F90
+END
+modal_aero_initialize_data.F90
+K 25
+svn:wc:ra_dav:version-url
+V 130
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/chemistry/modal_aero/modal_aero_initialize_data.F90
+END
+modal_aero_newnuc.F90
+K 25
+svn:wc:ra_dav:version-url
+V 121
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/chemistry/modal_aero/modal_aero_newnuc.F90
+END

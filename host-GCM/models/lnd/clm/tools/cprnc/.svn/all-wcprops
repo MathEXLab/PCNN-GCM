@@ -1,0 +1,71 @@
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/cprnc
+END
+filestruct.F90
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/cprnc/filestruct.F90
+END
+Depends
+K 25
+svn:wc:ra_dav:version-url
+V 94
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/cprnc/Depends
+END
+compare_vars_mod.F90.in
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/cprnc/compare_vars_mod.F90.in
+END
+cprnc.F90
+K 25
+svn:wc:ra_dav:version-url
+V 96
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/cprnc/cprnc.F90
+END
+genf90.pl
+K 25
+svn:wc:ra_dav:version-url
+V 96
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/cprnc/genf90.pl
+END
+prec.F90
+K 25
+svn:wc:ra_dav:version-url
+V 95
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/cprnc/prec.F90
+END
+test.csh
+K 25
+svn:wc:ra_dav:version-url
+V 95
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/cprnc/test.csh
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 95
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/cprnc/Makefile
+END
+README
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/cprnc/README
+END
+utils.F90
+K 25
+svn:wc:ra_dav:version-url
+V 96
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/cprnc/utils.F90
+END
+dtypes.h
+K 25
+svn:wc:ra_dav:version-url
+V 95
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/cprnc/dtypes.h
+END

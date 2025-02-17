@@ -1,0 +1,47 @@
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/source_slap
+END
+dmset.F
+K 25
+svn:wc:ra_dav:version-url
+V 95
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/source_slap/dmset.F
+END
+dlaputil.F
+K 25
+svn:wc:ra_dav:version-url
+V 98
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/source_slap/dlaputil.F
+END
+xersla.F
+K 25
+svn:wc:ra_dav:version-url
+V 96
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/source_slap/xersla.F
+END
+dcgs.F
+K 25
+svn:wc:ra_dav:version-url
+V 94
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/source_slap/dcgs.F
+END
+blas.F
+K 25
+svn:wc:ra_dav:version-url
+V 94
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/source_slap/blas.F
+END
+dmvops.F
+K 25
+svn:wc:ra_dav:version-url
+V 96
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/source_slap/dmvops.F
+END
+mach.F
+K 25
+svn:wc:ra_dav:version-url
+V 94
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/source_slap/mach.F
+END

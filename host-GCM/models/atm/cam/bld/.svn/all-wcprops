@@ -1,0 +1,101 @@
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld
+END
+run-pc.csh
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/run-pc.csh
+END
+configure
+K 25
+svn:wc:ra_dav:version-url
+V 88
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/configure
+END
+cam.buildnml.csh
+K 25
+svn:wc:ra_dav:version-url
+V 95
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/cam.buildnml.csh
+END
+Makefile.in
+K 25
+svn:wc:ra_dav:version-url
+V 90
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/Makefile.in
+END
+run-ibm.csh
+K 25
+svn:wc:ra_dav:version-url
+V 90
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/run-ibm.csh
+END
+user_nl_cam
+K 25
+svn:wc:ra_dav:version-url
+V 90
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/user_nl_cam
+END
+run-scam.csh
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/run-scam.csh
+END
+run-darwin.csh
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/run-darwin.csh
+END
+mkSrcfiles
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/mkSrcfiles
+END
+run-yellowstone.csh
+K 25
+svn:wc:ra_dav:version-url
+V 98
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/run-yellowstone.csh
+END
+run-lynx.csh
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/run-lynx.csh
+END
+build-namelist
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/build-namelist
+END
+mkDepends
+K 25
+svn:wc:ra_dav:version-url
+V 88
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/mkDepends
+END
+cam.buildexe.csh
+K 25
+svn:wc:ra_dav:version-url
+V 95
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/cam.buildexe.csh
+END
+run-cray.csh
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/run-cray.csh
+END
+cam.cpl7.template
+K 25
+svn:wc:ra_dav:version-url
+V 96
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/cam.cpl7.template
+END

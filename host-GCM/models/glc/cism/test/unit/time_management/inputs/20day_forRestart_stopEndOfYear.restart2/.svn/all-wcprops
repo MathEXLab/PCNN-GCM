@@ -1,0 +1,17 @@
+K 25
+svn:wc:ra_dav:version-url
+V 148
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/test/unit/time_management/inputs/20day_forRestart_stopEndOfYear.restart2
+END
+time_management_test_in
+K 25
+svn:wc:ra_dav:version-url
+V 172
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/test/unit/time_management/inputs/20day_forRestart_stopEndOfYear.restart2/time_management_test_in
+END
+cism_in
+K 25
+svn:wc:ra_dav:version-url
+V 156
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/test/unit/time_management/inputs/20day_forRestart_stopEndOfYear.restart2/cism_in
+END

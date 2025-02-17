@@ -1,0 +1,359 @@
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines
+END
+mkbatch.olympus
+K 25
+svn:wc:ra_dav:version-url
+V 103
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/mkbatch.olympus
+END
+env_mach_specific.hopper
+K 25
+svn:wc:ra_dav:version-url
+V 112
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/env_mach_specific.hopper
+END
+config_compilers.xml
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/config_compilers.xml
+END
+env_mach_specific.bluefire
+K 25
+svn:wc:ra_dav:version-url
+V 114
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/env_mach_specific.bluefire
+END
+configure
+K 25
+svn:wc:ra_dav:version-url
+V 97
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/configure
+END
+mkbatch.hera
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/mkbatch.hera
+END
+mkbatch.titan
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/mkbatch.titan
+END
+mkbatch.janus
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/mkbatch.janus
+END
+mkbatch.pleiades-wes
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/mkbatch.pleiades-wes
+END
+mkbatch.evergreen
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/mkbatch.evergreen
+END
+mkbatch.brutus
+K 25
+svn:wc:ra_dav:version-url
+V 102
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/mkbatch.brutus
+END
+mkbatch.erebus
+K 25
+svn:wc:ra_dav:version-url
+V 102
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/mkbatch.erebus
+END
+mkbatch.ubgl
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/mkbatch.ubgl
+END
+env_mach_specific.bluewaters
+K 25
+svn:wc:ra_dav:version-url
+V 116
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/env_mach_specific.bluewaters
+END
+env_mach_specific.eastwind
+K 25
+svn:wc:ra_dav:version-url
+V 114
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/env_mach_specific.eastwind
+END
+env_mach_specific.intrepid
+K 25
+svn:wc:ra_dav:version-url
+V 114
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/env_mach_specific.intrepid
+END
+mkbatch.hopper
+K 25
+svn:wc:ra_dav:version-url
+V 102
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/mkbatch.hopper
+END
+mkbatch.bluefire
+K 25
+svn:wc:ra_dav:version-url
+V 104
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/mkbatch.bluefire
+END
+buildlib.mct
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/buildlib.mct
+END
+env_mach_specific.yellowstone
+K 25
+svn:wc:ra_dav:version-url
+V 117
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/env_mach_specific.yellowstone
+END
+env_mach_specific.sierra
+K 25
+svn:wc:ra_dav:version-url
+V 112
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/env_mach_specific.sierra
+END
+env_mach_specific.mira
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/env_mach_specific.mira
+END
+buildlib.pio
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/buildlib.pio
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 96
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/Makefile
+END
+env_mach_specific.lynx
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/env_mach_specific.lynx
+END
+env_mach_specific.gaea
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/env_mach_specific.gaea
+END
+env_mach_specific.userdefined
+K 25
+svn:wc:ra_dav:version-url
+V 117
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/env_mach_specific.userdefined
+END
+env_mach_specific.pleiades-har
+K 25
+svn:wc:ra_dav:version-url
+V 118
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/env_mach_specific.pleiades-har
+END
+mkbatch.bluewaters
+K 25
+svn:wc:ra_dav:version-url
+V 106
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/mkbatch.bluewaters
+END
+mkbatch.intrepid
+K 25
+svn:wc:ra_dav:version-url
+V 104
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/mkbatch.intrepid
+END
+mkbatch.eastwind
+K 25
+svn:wc:ra_dav:version-url
+V 104
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/mkbatch.eastwind
+END
+env_mach_specific.frankfurt
+K 25
+svn:wc:ra_dav:version-url
+V 115
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/env_mach_specific.frankfurt
+END
+buildlib.csm_share
+K 25
+svn:wc:ra_dav:version-url
+V 106
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/buildlib.csm_share
+END
+env_mach_specific.pleiades-san
+K 25
+svn:wc:ra_dav:version-url
+V 118
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/env_mach_specific.pleiades-san
+END
+buildlib.gptl
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/buildlib.gptl
+END
+env_mach_specific.olympus
+K 25
+svn:wc:ra_dav:version-url
+V 113
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/env_mach_specific.olympus
+END
+Depends.intel
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/Depends.intel
+END
+mkbatch.yellowstone
+K 25
+svn:wc:ra_dav:version-url
+V 107
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/mkbatch.yellowstone
+END
+mkbatch.sierra
+K 25
+svn:wc:ra_dav:version-url
+V 102
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/mkbatch.sierra
+END
+README
+K 25
+svn:wc:ra_dav:version-url
+V 94
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/README
+END
+mkbatch.mira
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/mkbatch.mira
+END
+mkSrcfiles
+K 25
+svn:wc:ra_dav:version-url
+V 98
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/mkSrcfiles
+END
+mkbatch.lynx
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/mkbatch.lynx
+END
+env_mach_specific.titan
+K 25
+svn:wc:ra_dav:version-url
+V 111
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/env_mach_specific.titan
+END
+env_mach_specific.hera
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/env_mach_specific.hera
+END
+env_mach_specific.janus
+K 25
+svn:wc:ra_dav:version-url
+V 111
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/env_mach_specific.janus
+END
+mkbatch.userdefined
+K 25
+svn:wc:ra_dav:version-url
+V 107
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/mkbatch.userdefined
+END
+mkbatch.gaea
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/mkbatch.gaea
+END
+env_mach_specific.evergreen
+K 25
+svn:wc:ra_dav:version-url
+V 115
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/env_mach_specific.evergreen
+END
+env_mach_specific.pleiades-wes
+K 25
+svn:wc:ra_dav:version-url
+V 118
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/env_mach_specific.pleiades-wes
+END
+mkbatch.pleiades-har
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/mkbatch.pleiades-har
+END
+env_mach_specific.brutus
+K 25
+svn:wc:ra_dav:version-url
+V 112
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/env_mach_specific.brutus
+END
+env_mach_specific.erebus
+K 25
+svn:wc:ra_dav:version-url
+V 112
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/env_mach_specific.erebus
+END
+Depends.gnu
+K 25
+svn:wc:ra_dav:version-url
+V 99
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/Depends.gnu
+END
+mkDepends
+K 25
+svn:wc:ra_dav:version-url
+V 97
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/mkDepends
+END
+mkbatch.frankfurt
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/mkbatch.frankfurt
+END
+config_pes.xml
+K 25
+svn:wc:ra_dav:version-url
+V 102
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/config_pes.xml
+END
+config_machines.xml
+K 25
+svn:wc:ra_dav:version-url
+V 107
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/config_machines.xml
+END
+mkbatch.pleiades-san
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Machines/mkbatch.pleiades-san
+END

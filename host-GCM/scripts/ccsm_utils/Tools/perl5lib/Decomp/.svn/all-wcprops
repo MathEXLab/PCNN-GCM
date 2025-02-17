@@ -1,0 +1,17 @@
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Tools/perl5lib/Decomp
+END
+Config.pm
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Tools/perl5lib/Decomp/Config.pm
+END
+OverallConfig.pm
+K 25
+svn:wc:ra_dav:version-url
+V 117
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Tools/perl5lib/Decomp/OverallConfig.pm
+END

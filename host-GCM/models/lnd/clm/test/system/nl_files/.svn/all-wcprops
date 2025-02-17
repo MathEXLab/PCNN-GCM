@@ -1,0 +1,77 @@
+K 25
+svn:wc:ra_dav:version-url
+V 95
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/nl_files
+END
+getregional
+K 25
+svn:wc:ra_dav:version-url
+V 107
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/nl_files/getregional
+END
+mksrfdt_10x15_irr_1850
+K 25
+svn:wc:ra_dav:version-url
+V 118
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/nl_files/mksrfdt_10x15_irr_1850
+END
+mksrfdt_1x1_brazil_1850-2000
+K 25
+svn:wc:ra_dav:version-url
+V 124
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/nl_files/mksrfdt_1x1_brazil_1850-2000
+END
+gen_domain.ne30.runoptions
+K 25
+svn:wc:ra_dav:version-url
+V 122
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/nl_files/gen_domain.ne30.runoptions
+END
+mksrfdt_1x1_brazil_1850
+K 25
+svn:wc:ra_dav:version-url
+V 119
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/nl_files/mksrfdt_1x1_brazil_1850
+END
+gen_domain.T31.runoptions
+K 25
+svn:wc:ra_dav:version-url
+V 121
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/nl_files/gen_domain.T31.runoptions
+END
+mkprocdata_ne30_to_f19_I2000
+K 25
+svn:wc:ra_dav:version-url
+V 124
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/nl_files/mkprocdata_ne30_to_f19_I2000
+END
+mkmapdata_ne30np4
+K 25
+svn:wc:ra_dav:version-url
+V 113
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/nl_files/mkmapdata_ne30np4
+END
+mksrfdt_T31_crpglc_2000
+K 25
+svn:wc:ra_dav:version-url
+V 119
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/nl_files/mksrfdt_T31_crpglc_2000
+END
+mkmapdata_if10
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/nl_files/mkmapdata_if10
+END
+mksrfdt_1x1_numaIA_mp20irrcr_2000
+K 25
+svn:wc:ra_dav:version-url
+V 129
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/nl_files/mksrfdt_1x1_numaIA_mp20irrcr_2000
+END
+mksrfdt_1x1_vancouverCAN_2000
+K 25
+svn:wc:ra_dav:version-url
+V 125
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/nl_files/mksrfdt_1x1_vancouverCAN_2000
+END

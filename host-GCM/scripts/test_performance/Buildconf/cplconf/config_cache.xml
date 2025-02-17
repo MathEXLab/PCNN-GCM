@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<config_definition>
+<entry id="grid"     value="1.9x2.5_gx1v6">
+<entry id="rof_grid" value="null">
+<entry id="atm_grid" value="1.9x2.5">
+<entry id="lnd_grid" value="1.9x2.5">
+<entry id="ocn_grid" value="gx1v6">
+</config_definition>

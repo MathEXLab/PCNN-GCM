@@ -1,0 +1,77 @@
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/build
+END
+ibm.gnu
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/build/ibm.gnu
+END
+sgialtix_mpi.gnu
+K 25
+svn:wc:ra_dav:version-url
+V 98
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/build/sgialtix_mpi.gnu
+END
+linuxabsoft_serial.gnu
+K 25
+svn:wc:ra_dav:version-url
+V 104
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/build/linuxabsoft_serial.gnu
+END
+GNUmakefile
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/build/GNUmakefile
+END
+depends.mk
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/build/depends.mk
+END
+mac_ppc_absoft.gnu
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/build/mac_ppc_absoft.gnu
+END
+fdepends.awk
+K 25
+svn:wc:ra_dav:version-url
+V 94
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/build/fdepends.awk
+END
+linuxg95_serial.gnu
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/build/linuxg95_serial.gnu
+END
+preprocess.mk
+K 25
+svn:wc:ra_dav:version-url
+V 95
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/build/preprocess.mk
+END
+sgialtix_serial.gnu
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/build/sgialtix_serial.gnu
+END
+README.mac
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/build/README.mac
+END
+compile.mk
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ocn/pop2/build/compile.mk
+END

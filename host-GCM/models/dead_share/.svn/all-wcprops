@@ -1,0 +1,23 @@
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/dead_share
+END
+dead_data_mod.F90
+K 25
+svn:wc:ra_dav:version-url
+V 95
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/dead_share/dead_data_mod.F90
+END
+dead_mod.F90
+K 25
+svn:wc:ra_dav:version-url
+V 90
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/dead_share/dead_mod.F90
+END
+dead_mct_mod.F90
+K 25
+svn:wc:ra_dav:version-url
+V 94
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/dead_share/dead_mct_mod.F90
+END

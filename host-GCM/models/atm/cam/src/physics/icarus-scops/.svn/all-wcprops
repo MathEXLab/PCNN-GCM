@@ -1,0 +1,101 @@
+K 25
+svn:wc:ra_dav:version-url
+V 99
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/icarus-scops
+END
+stdout.expected
+K 25
+svn:wc:ra_dav:version-url
+V 115
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/icarus-scops/stdout.expected
+END
+license
+K 25
+svn:wc:ra_dav:version-url
+V 107
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/icarus-scops/license
+END
+icarus.f90
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/icarus-scops/icarus.f90
+END
+scops.f90
+K 25
+svn:wc:ra_dav:version-url
+V 109
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/icarus-scops/scops.f90
+END
+congvec.expected
+K 25
+svn:wc:ra_dav:version-url
+V 116
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/icarus-scops/congvec.expected
+END
+README
+K 25
+svn:wc:ra_dav:version-url
+V 106
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/icarus-scops/README
+END
+test_isccp_cloud_types.ksh
+K 25
+svn:wc:ra_dav:version-url
+V 126
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/icarus-scops/test_isccp_cloud_types.ksh
+END
+test_isccp_cloud_types.f
+K 25
+svn:wc:ra_dav:version-url
+V 124
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/icarus-scops/test_isccp_cloud_types.f
+END
+isccp_cloud_types.f
+K 25
+svn:wc:ra_dav:version-url
+V 119
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/icarus-scops/isccp_cloud_types.f
+END
+rcsid
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/icarus-scops/rcsid
+END
+test_congvec.ksh
+K 25
+svn:wc:ra_dav:version-url
+V 116
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/icarus-scops/test_congvec.ksh
+END
+test_congvec.f
+K 25
+svn:wc:ra_dav:version-url
+V 114
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/icarus-scops/test_congvec.f
+END
+input.data
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/icarus-scops/input.data
+END
+congvec.f
+K 25
+svn:wc:ra_dav:version-url
+V 109
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/icarus-scops/congvec.f
+END
+input.data.halved
+K 25
+svn:wc:ra_dav:version-url
+V 117
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/icarus-scops/input.data.halved
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/icarus-scops/Makefile
+END

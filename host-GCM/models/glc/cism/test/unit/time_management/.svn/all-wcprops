@@ -1,0 +1,59 @@
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/test/unit/time_management
+END
+restart_testlist
+K 25
+svn:wc:ra_dav:version-url
+V 118
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/test/unit/time_management/restart_testlist
+END
+restart_test
+K 25
+svn:wc:ra_dav:version-url
+V 114
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/test/unit/time_management/restart_test
+END
+Srcfiles
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/test/unit/time_management/Srcfiles
+END
+glc_time_management_test_mod.F90
+K 25
+svn:wc:ra_dav:version-url
+V 134
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/test/unit/time_management/glc_time_management_test_mod.F90
+END
+glc_time_management_test.F90
+K 25
+svn:wc:ra_dav:version-url
+V 130
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/test/unit/time_management/glc_time_management_test.F90
+END
+testlist
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/test/unit/time_management/testlist
+END
+Filepath
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/test/unit/time_management/Filepath
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/test/unit/time_management/Makefile
+END
+README
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/cism/test/unit/time_management/README
+END

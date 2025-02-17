@@ -1,0 +1,83 @@
+10
+
+dir
+222
+https://svn-ccsm-release.cgd.ucar.edu/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/chem_proc
+https://svn-ccsm-release.cgd.ucar.edu
+
+
+
+2013-02-27T17:20:09.005085Z
+157
+jshollen
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+6ec7379f-1bbc-4938-b9b9-58fa9e6a5fe1
+
+output
+dir
+
+tmp
+dir
+
+inputs
+dir
+
+bkend
+dir
+
+procfiles
+dir
+
+src
+dir
+
+bin
+dir
+
+README
+file
+
+
+
+
+2016-09-14T02:03:13.166065Z
+dd5059bee47655cc262891c36478dd86
+2013-02-27T17:20:09.005085Z
+157
+jshollen
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1081
+

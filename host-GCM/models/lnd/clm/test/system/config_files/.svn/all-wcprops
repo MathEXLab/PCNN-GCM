@@ -1,0 +1,47 @@
+K 25
+svn:wc:ra_dav:version-url
+V 99
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/config_files
+END
+tools__do
+K 25
+svn:wc:ra_dav:version-url
+V 109
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/config_files/tools__do
+END
+tools__s
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/config_files/tools__s
+END
+CFGtools__ds
+K 25
+svn:wc:ra_dav:version-url
+V 112
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/config_files/CFGtools__ds
+END
+tools__ds
+K 25
+svn:wc:ra_dav:version-url
+V 109
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/config_files/tools__ds
+END
+README
+K 25
+svn:wc:ra_dav:version-url
+V 106
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/config_files/README
+END
+config_CLMtestCompsets.xml
+K 25
+svn:wc:ra_dav:version-url
+V 126
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/config_files/config_CLMtestCompsets.xml
+END
+tools__o
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/config_files/tools__o
+END

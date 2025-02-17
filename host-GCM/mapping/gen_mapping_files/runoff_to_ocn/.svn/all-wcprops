@@ -1,0 +1,47 @@
+K 25
+svn:wc:ra_dav:version-url
+V 99
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/mapping/gen_mapping_files/runoff_to_ocn
+END
+runoff_map_gx1.nml
+K 25
+svn:wc:ra_dav:version-url
+V 118
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/mapping/gen_mapping_files/runoff_to_ocn/runoff_map_gx1.nml
+END
+runoff_map.nml
+K 25
+svn:wc:ra_dav:version-url
+V 114
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/mapping/gen_mapping_files/runoff_to_ocn/runoff_map.nml
+END
+runoff_map_gx3.nml
+K 25
+svn:wc:ra_dav:version-url
+V 118
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/mapping/gen_mapping_files/runoff_to_ocn/runoff_map_gx3.nml
+END
+build.bluefire.csh
+K 25
+svn:wc:ra_dav:version-url
+V 118
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/mapping/gen_mapping_files/runoff_to_ocn/build.bluefire.csh
+END
+README
+K 25
+svn:wc:ra_dav:version-url
+V 106
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/mapping/gen_mapping_files/runoff_to_ocn/README
+END
+runoff_map_tx01.nml
+K 25
+svn:wc:ra_dav:version-url
+V 119
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/mapping/gen_mapping_files/runoff_to_ocn/runoff_map_tx01.nml
+END
+runoff.bluefire.run
+K 25
+svn:wc:ra_dav:version-url
+V 119
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/mapping/gen_mapping_files/runoff_to_ocn/runoff.bluefire.run
+END

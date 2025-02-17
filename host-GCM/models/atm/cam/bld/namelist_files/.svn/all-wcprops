@@ -1,0 +1,41 @@
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files
+END
+namelist_defaults_cam.xml
+K 25
+svn:wc:ra_dav:version-url
+V 119
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/namelist_defaults_cam.xml
+END
+namelist_definition.xml
+K 25
+svn:wc:ra_dav:version-url
+V 117
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/namelist_definition.xml
+END
+master_aer_wetdep_list.xml
+K 25
+svn:wc:ra_dav:version-url
+V 120
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/master_aer_wetdep_list.xml
+END
+master_gas_wetdep_list.xml
+K 25
+svn:wc:ra_dav:version-url
+V 120
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/master_gas_wetdep_list.xml
+END
+master_mam_dep_list.xml
+K 25
+svn:wc:ra_dav:version-url
+V 117
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/master_mam_dep_list.xml
+END
+master_drydep_list.xml
+K 25
+svn:wc:ra_dav:version-url
+V 116
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/bld/namelist_files/master_drydep_list.xml
+END

@@ -1,0 +1,53 @@
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/drv/doc
+END
+rundocbook.csh
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/drv/doc/rundocbook.csh
+END
+bookinfo.xml
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/drv/doc/bookinfo.xml
+END
+stylesheet.dsl
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/drv/doc/stylesheet.dsl
+END
+ug.xml
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/drv/doc/ug.xml
+END
+chap1.xml
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/drv/doc/chap1.xml
+END
+namelist.xml
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/drv/doc/namelist.xml
+END
+chap2.xml
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/drv/doc/chap2.xml
+END
+figx1.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/drv/doc/figx1.jpg
+END

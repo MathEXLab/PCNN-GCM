@@ -1,0 +1,71 @@
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/mksurfdata_map/unit_testers
+END
+test_lookup_2d_netcdf.nc
+K 25
+svn:wc:ra_dav:version-url
+V 133
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/mksurfdata_map/unit_testers/test_lookup_2d_netcdf.nc
+END
+test_mkncdio.F90
+K 25
+svn:wc:ra_dav:version-url
+V 125
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/mksurfdata_map/unit_testers/test_mkncdio.F90
+END
+test_mkutilsMod.F90
+K 25
+svn:wc:ra_dav:version-url
+V 128
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/mksurfdata_map/unit_testers/test_mkutilsMod.F90
+END
+test_mkindexmapMod.F90
+K 25
+svn:wc:ra_dav:version-url
+V 131
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/mksurfdata_map/unit_testers/test_mkindexmapMod.F90
+END
+Srcfiles
+K 25
+svn:wc:ra_dav:version-url
+V 117
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/mksurfdata_map/unit_testers/Srcfiles
+END
+test_mksurfdata_map.F90
+K 25
+svn:wc:ra_dav:version-url
+V 132
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/mksurfdata_map/unit_testers/test_mksurfdata_map.F90
+END
+test_mod.F90
+K 25
+svn:wc:ra_dav:version-url
+V 121
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/mksurfdata_map/unit_testers/test_mod.F90
+END
+Filepath
+K 25
+svn:wc:ra_dav:version-url
+V 117
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/mksurfdata_map/unit_testers/Filepath
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 117
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/mksurfdata_map/unit_testers/Makefile
+END
+README
+K 25
+svn:wc:ra_dav:version-url
+V 115
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/mksurfdata_map/unit_testers/README
+END
+test_mkurbanparDomMod.F90
+K 25
+svn:wc:ra_dav:version-url
+V 134
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/tools/mksurfdata_map/unit_testers/test_mkurbanparDomMod.F90
+END

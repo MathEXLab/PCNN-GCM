@@ -1,0 +1,10 @@
+ocn2atmfmapname = /share2/CESM/cesm-input//cpl/cpl6/map_gx1v6_to_fv1.9x2.5_aave_da_090206.nc
+atm2icesmapname = /share2/CESM/cesm-input//cpl/cpl6/map_fv1.9x2.5_to_gx1v6_patch_090209.nc
+atm2ocnfmapname = /share2/CESM/cesm-input//cpl/cpl6/map_fv1.9x2.5_to_gx1v6_aave_da_090206.nc
+atm2ocnsmapname = /share2/CESM/cesm-input//cpl/cpl6/map_fv1.9x2.5_to_gx1v6_patch_090209.nc
+ice2atmfmapname = /share2/CESM/cesm-input//cpl/cpl6/map_gx1v6_to_fv1.9x2.5_aave_da_090206.nc
+ocn2atmsmapname = /share2/CESM/cesm-input//cpl/cpl6/map_gx1v6_to_fv1.9x2.5_aave_da_090206.nc
+atm2icevmapname = /share2/CESM/cesm-input//cpl/cpl6/map_fv1.9x2.5_to_gx1v6_patch_090209.nc
+ice2atmsmapname = /share2/CESM/cesm-input//cpl/cpl6/map_gx1v6_to_fv1.9x2.5_aave_da_090206.nc
+atm2ocnvmapname = /share2/CESM/cesm-input//cpl/cpl6/map_fv1.9x2.5_to_gx1v6_patch_090209.nc
+atm2icefmapname = /share2/CESM/cesm-input//cpl/cpl6/map_fv1.9x2.5_to_gx1v6_aave_da_090206.nc

@@ -1,0 +1,143 @@
+K 25
+svn:wc:ra_dav:version-url
+V 95
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Tools/perl5lib/t
+END
+datm.streams.txt
+K 25
+svn:wc:ra_dav:version-url
+V 112
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Tools/perl5lib/t/datm.streams.txt
+END
+ConfigInfo.xml
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Tools/perl5lib/t/ConfigInfo.xml
+END
+01.t
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Tools/perl5lib/t/01.t
+END
+namelist_defaults_cam.xml
+K 25
+svn:wc:ra_dav:version-url
+V 121
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Tools/perl5lib/t/namelist_defaults_cam.xml
+END
+03.t
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Tools/perl5lib/t/03.t
+END
+04.t
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Tools/perl5lib/t/04.t
+END
+05.t
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Tools/perl5lib/t/05.t
+END
+06.t
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Tools/perl5lib/t/06.t
+END
+config_cache.xml
+K 25
+svn:wc:ra_dav:version-url
+V 112
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Tools/perl5lib/t/config_cache.xml
+END
+lnd_in.same
+K 25
+svn:wc:ra_dav:version-url
+V 107
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Tools/perl5lib/t/lnd_in.same
+END
+debug.t
+K 25
+svn:wc:ra_dav:version-url
+V 103
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Tools/perl5lib/t/debug.t
+END
+config_setup_eul.xml
+K 25
+svn:wc:ra_dav:version-url
+V 116
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Tools/perl5lib/t/config_setup_eul.xml
+END
+namelist_defaults_clm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 121
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Tools/perl5lib/t/namelist_defaults_clm.xml
+END
+namelist_definition_cam.xml
+K 25
+svn:wc:ra_dav:version-url
+V 123
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Tools/perl5lib/t/namelist_definition_cam.xml
+END
+output_test_namelist.nl
+K 25
+svn:wc:ra_dav:version-url
+V 119
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Tools/perl5lib/t/output_test_namelist.nl
+END
+namelist_defaults_datm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 122
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Tools/perl5lib/t/namelist_defaults_datm.xml
+END
+run.log.same
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Tools/perl5lib/t/run.log.same
+END
+datm.ymd.streams.txt
+K 25
+svn:wc:ra_dav:version-url
+V 116
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Tools/perl5lib/t/datm.ymd.streams.txt
+END
+lnd_in.different
+K 25
+svn:wc:ra_dav:version-url
+V 112
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Tools/perl5lib/t/lnd_in.different
+END
+datm.template.streams.xml
+K 25
+svn:wc:ra_dav:version-url
+V 121
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Tools/perl5lib/t/datm.template.streams.xml
+END
+config_definition.xml
+K 25
+svn:wc:ra_dav:version-url
+V 117
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Tools/perl5lib/t/config_definition.xml
+END
+namelist_defaults_usr_files.xml
+K 25
+svn:wc:ra_dav:version-url
+V 127
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Tools/perl5lib/t/namelist_defaults_usr_files.xml
+END
+namelist_definition_clm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 123
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/ccsm_utils/Tools/perl5lib/t/namelist_definition_clm.xml
+END

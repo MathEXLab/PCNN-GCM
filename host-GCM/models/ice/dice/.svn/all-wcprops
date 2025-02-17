@@ -1,0 +1,11 @@
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ice/dice
+END
+dice_comp_mod.F90
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/ice/dice/dice_comp_mod.F90
+END

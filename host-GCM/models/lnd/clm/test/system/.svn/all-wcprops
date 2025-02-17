@@ -1,0 +1,215 @@
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system
+END
+tests_posttag_lynx_nompi
+K 25
+svn:wc:ra_dav:version-url
+V 111
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/tests_posttag_lynx_nompi
+END
+mirage.interactive
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/mirage.interactive
+END
+TCBCFGtools.sh
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/TCBCFGtools.sh
+END
+tests_pretag_bluefire_nompi
+K 25
+svn:wc:ra_dav:version-url
+V 114
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/tests_pretag_bluefire_nompi
+END
+test_system
+K 25
+svn:wc:ra_dav:version-url
+V 98
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/test_system
+END
+get_cprnc_diffs.sh
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/get_cprnc_diffs.sh
+END
+TSMncl_tools.sh
+K 25
+svn:wc:ra_dav:version-url
+V 102
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/TSMncl_tools.sh
+END
+CLM_compare.sh
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/CLM_compare.sh
+END
+TBLCFGtools.sh
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/TBLCFGtools.sh
+END
+README.testnames
+K 25
+svn:wc:ra_dav:version-url
+V 103
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/README.testnames
+END
+tests_posttag_yong
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/tests_posttag_yong
+END
+yellowstone.interactive
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/yellowstone.interactive
+END
+TCBtools.sh
+K 25
+svn:wc:ra_dav:version-url
+V 98
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/TCBtools.sh
+END
+test_driver.sh
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/test_driver.sh
+END
+lynx.interactive
+K 25
+svn:wc:ra_dav:version-url
+V 103
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/lynx.interactive
+END
+shortlist.interactive
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/shortlist.interactive
+END
+tests_pretag_yellowstone_nompi
+K 25
+svn:wc:ra_dav:version-url
+V 117
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/tests_pretag_yellowstone_nompi
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 95
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/Makefile
+END
+bluefire.batch
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/bluefire.batch
+END
+TSMscript_tools.sh
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/TSMscript_tools.sh
+END
+tests_posttag_mirage
+K 25
+svn:wc:ra_dav:version-url
+V 107
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/tests_posttag_mirage
+END
+gen_test_table.sh
+K 25
+svn:wc:ra_dav:version-url
+V 104
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/gen_test_table.sh
+END
+input_tests_master
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/input_tests_master
+END
+TOPtools.sh
+K 25
+svn:wc:ra_dav:version-url
+V 98
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/TOPtools.sh
+END
+TSMtools.sh
+K 25
+svn:wc:ra_dav:version-url
+V 98
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/TSMtools.sh
+END
+README
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/README
+END
+TBLscript_tools.sh
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/TBLscript_tools.sh
+END
+yellowstone.batch
+K 25
+svn:wc:ra_dav:version-url
+V 104
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/yellowstone.batch
+END
+tests_posttag_nompi_regression
+K 25
+svn:wc:ra_dav:version-url
+V 117
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/tests_posttag_nompi_regression
+END
+bluefire.interactive
+K 25
+svn:wc:ra_dav:version-url
+V 107
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/bluefire.interactive
+END
+lynx.batch
+K 25
+svn:wc:ra_dav:version-url
+V 97
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/lynx.batch
+END
+TBLtools.sh
+K 25
+svn:wc:ra_dav:version-url
+V 98
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/TBLtools.sh
+END
+shortlist.batch
+K 25
+svn:wc:ra_dav:version-url
+V 102
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/shortlist.batch
+END
+show_var_diffs.sh
+K 25
+svn:wc:ra_dav:version-url
+V 104
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/show_var_diffs.sh
+END
+TSMCFGtools.sh
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/TSMCFGtools.sh
+END

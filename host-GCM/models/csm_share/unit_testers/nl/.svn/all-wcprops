@@ -1,0 +1,35 @@
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/csm_share/unit_testers/nl
+END
+ocn.stdin
+K 25
+svn:wc:ra_dav:version-url
+V 102
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/csm_share/unit_testers/nl/ocn.stdin
+END
+ice.stdin
+K 25
+svn:wc:ra_dav:version-url
+V 102
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/csm_share/unit_testers/nl/ice.stdin
+END
+atm.stdin
+K 25
+svn:wc:ra_dav:version-url
+V 102
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/csm_share/unit_testers/nl/atm.stdin
+END
+lnd.stdin
+K 25
+svn:wc:ra_dav:version-url
+V 102
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/csm_share/unit_testers/nl/lnd.stdin
+END
+cpl.stdin
+K 25
+svn:wc:ra_dav:version-url
+V 102
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/csm_share/unit_testers/nl/cpl.stdin
+END

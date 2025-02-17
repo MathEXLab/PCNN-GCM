@@ -1,0 +1,17 @@
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/sglc/bld
+END
+sglc.buildexe.csh
+K 25
+svn:wc:ra_dav:version-url
+V 97
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/sglc/bld/sglc.buildexe.csh
+END
+sglc.buildnml.csh
+K 25
+svn:wc:ra_dav:version-url
+V 97
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/glc/sglc/bld/sglc.buildnml.csh
+END

@@ -1,0 +1,47 @@
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/datm/doc
+END
+rundocbook.csh
+K 25
+svn:wc:ra_dav:version-url
+V 94
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/datm/doc/rundocbook.csh
+END
+bookinfo.xml
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/datm/doc/bookinfo.xml
+END
+SOM.pdf
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/datm/doc/SOM.pdf
+END
+datacomps.xml
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/datm/doc/datacomps.xml
+END
+intro.xml
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/datm/doc/intro.xml
+END
+ug.xml
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/datm/doc/ug.xml
+END
+streams.xml
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/datm/doc/streams.xml
+END

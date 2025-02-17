@@ -1,0 +1,3 @@
+domain1 = /share2/CESM/cesm-input//ocn/docn7/domain.ocn.1x1.111007.nc
+file1 = /share2/CESM/cesm-input//atm/cam/sst/sst_HadOIBl_bc_1x1_clim_c101029.nc
+domainfile = /share2/CESM/cesm-input//share/domains/domain.ocn.gx1v6.090206.nc

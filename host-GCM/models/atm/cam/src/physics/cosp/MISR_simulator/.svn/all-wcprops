@@ -1,0 +1,11 @@
+K 25
+svn:wc:ra_dav:version-url
+V 106
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/cosp/MISR_simulator
+END
+MISR_simulator.f90
+K 25
+svn:wc:ra_dav:version-url
+V 125
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/cosp/MISR_simulator/MISR_simulator.f90
+END

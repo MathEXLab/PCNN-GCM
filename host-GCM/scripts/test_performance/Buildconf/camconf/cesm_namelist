@@ -1,0 +1,17 @@
+&cam_inparm
+ dtime = 1800
+ 
+ 
+ co2vmr=367.0e-6
+ start_ymd = 00010101 
+ 
+avgflag_pertape = 'A','A'
+nhtfrq = 0, -6
+ndens = 2, 2
+mfilt = 1, 1460
+fincl1 = 'SOLS','SOLL','SOLSD','SOLLD','qv_nn_in','T_nn_in', 'solin_nn_in','ps_nn_in',
+         'stend_check', 'qtend_check', 'cp_check', 'flns_check', 'flnt_check', 'fsns_check', 'fsnt_check', 
+         'stend', 'qtend', 'cp', 'flns', 'flnt', 'fsns', 'fsnt',
+         'sols', 'soll', 'solsd', 'solld', 'fsds'
+fincl2 = 'FLUT','U200','OMEGA500','cp','ps_nn_in'
+/

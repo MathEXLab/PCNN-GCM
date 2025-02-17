@@ -1,0 +1,32 @@
+Use of qw(...) as parentheses is deprecated at /temp_share/nncam-perf/scripts/test_performance/Tools/ConfigCase.pm line 440.
+Use of qw(...) as parentheses is deprecated at /temp_share/nncam-perf/scripts/test_performance/Tools/ConfigCase.pm line 440.
+-------------------------------------------------------------------------
+ CESM BUILDNML SCRIPT STARTING
+ - To prestage restarts, untar a restart.tar file into /temp_share/nncam-cases/neuroGCM/test_performance/run
+Use of qw(...) as parentheses is deprecated at /temp_share/nncam-perf/scripts/test_performance/Tools/ConfigCase.pm line 440.
+Use of qw(...) as parentheses is deprecated at /temp_share/nncam-perf/scripts/test_performance/Tools/ConfigCase.pm line 440.
+Use of qw(...) as parentheses is deprecated at /temp_share/nncam-perf/models/drv/bld/build-namelist line 790.
+CAM writing dry deposition namelist to drv_flds_in 
+Writing ocean component namelist to ./docn_in 
+CAM writing namelist to atm_in 
+CLM configure done.
+CLM adding use_case 2000_control defaults for var sim_year with val 2000 
+CLM adding use_case 2000_control defaults for var sim_year_range with val constant 
+CLM adding use_case 2000_control defaults for var use_case_desc with val Conditions to simulate 2000 land-use 
+CICE configure done.
+Use of qw(...) as parentheses is deprecated at /temp_share/nncam-perf/scripts/test_performance/Tools/ConfigCase.pm line 440.
+Use of qw(...) as parentheses is deprecated at /temp_share/nncam-perf/scripts/test_performance/Tools/ConfigCase.pm line 440.
+Use of qw(...) as parentheses is deprecated at /temp_share/nncam-perf/scripts/test_performance/Tools/ConfigCase.pm line 440.
+Use of qw(...) as parentheses is deprecated at /temp_share/nncam-perf/scripts/test_performance/Tools/ConfigCase.pm line 440.
+Use of qw(...) as parentheses is deprecated at /temp_share/nncam-perf/scripts/test_performance/Tools/ConfigCase.pm line 440.
+Use of qw(...) as parentheses is deprecated at /temp_share/nncam-perf/scripts/test_performance/Tools/ConfigCase.pm line 440.
+ CESM BUILDNML SCRIPT HAS FINISHED SUCCESSFULLY
+-------------------------------------------------------------------------
+-------------------------------------------------------------------------
+ CESM PRESTAGE SCRIPT STARTING
+ - Case input data directory, DIN_LOC_ROOT, is /share2/CESM/cesm-input/
+ - Checking the existence of input datasets in DIN_LOC_ROOT
+ CESM PRESTAGE SCRIPT HAS FINISHED SUCCESSFULLY
+-------------------------------------------------------------------------
+四 5月 18 22:30:53 CST 2023 -- CSM EXECUTION BEGINS HERE
+slurmstepd: error: *** JOB 1360432 ON ai002 CANCELLED AT 2023-05-18T22:31:57 ***

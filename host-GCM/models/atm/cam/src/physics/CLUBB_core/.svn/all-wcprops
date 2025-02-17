@@ -1,0 +1,389 @@
+K 25
+svn:wc:ra_dav:version-url
+V 97
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core
+END
+constants_clubb.F90
+K 25
+svn:wc:ra_dav:version-url
+V 117
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/constants_clubb.F90
+END
+variables_prognostic_module.F90
+K 25
+svn:wc:ra_dav:version-url
+V 129
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/variables_prognostic_module.F90
+END
+interpolation.F90
+K 25
+svn:wc:ra_dav:version-url
+V 115
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/interpolation.F90
+END
+clip_explicit.F90
+K 25
+svn:wc:ra_dav:version-url
+V 115
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/clip_explicit.F90
+END
+saturation.F90
+K 25
+svn:wc:ra_dav:version-url
+V 112
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/saturation.F90
+END
+mono_flux_limiter.F90
+K 25
+svn:wc:ra_dav:version-url
+V 119
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/mono_flux_limiter.F90
+END
+mixing_length.F90
+K 25
+svn:wc:ra_dav:version-url
+V 115
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/mixing_length.F90
+END
+stats_zm.F90
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/stats_zm.F90
+END
+file_functions.F90
+K 25
+svn:wc:ra_dav:version-url
+V 116
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/file_functions.F90
+END
+mean_adv.F90
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/mean_adv.F90
+END
+pdf_closure_module.F90
+K 25
+svn:wc:ra_dav:version-url
+V 120
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/pdf_closure_module.F90
+END
+grid_class.F90
+K 25
+svn:wc:ra_dav:version-url
+V 112
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/grid_class.F90
+END
+stats_zt.F90
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/stats_zt.F90
+END
+parameter_indices.F90
+K 25
+svn:wc:ra_dav:version-url
+V 119
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/parameter_indices.F90
+END
+hyper_diffusion_4th_ord.F90
+K 25
+svn:wc:ra_dav:version-url
+V 125
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/hyper_diffusion_4th_ord.F90
+END
+csr_matrix_class_3array.F90
+K 25
+svn:wc:ra_dav:version-url
+V 125
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/csr_matrix_class_3array.F90
+END
+input_reader.F90
+K 25
+svn:wc:ra_dav:version-url
+V 114
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/input_reader.F90
+END
+error_code.F90
+K 25
+svn:wc:ra_dav:version-url
+V 112
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/error_code.F90
+END
+parameters_model.F90
+K 25
+svn:wc:ra_dav:version-url
+V 118
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/parameters_model.F90
+END
+lapack_wrap.F90
+K 25
+svn:wc:ra_dav:version-url
+V 113
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/lapack_wrap.F90
+END
+stats_rad_zm.F90
+K 25
+svn:wc:ra_dav:version-url
+V 114
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/stats_rad_zm.F90
+END
+parameters_radiation.F90
+K 25
+svn:wc:ra_dav:version-url
+V 122
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/parameters_radiation.F90
+END
+endian.F90
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/endian.F90
+END
+mt95.f90
+K 25
+svn:wc:ra_dav:version-url
+V 106
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/mt95.f90
+END
+gmres_cache.F90
+K 25
+svn:wc:ra_dav:version-url
+V 113
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/gmres_cache.F90
+END
+recl.inc
+K 25
+svn:wc:ra_dav:version-url
+V 106
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/recl.inc
+END
+parameters_microphys.F90
+K 25
+svn:wc:ra_dav:version-url
+V 122
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/parameters_microphys.F90
+END
+stats_rad_zt.F90
+K 25
+svn:wc:ra_dav:version-url
+V 114
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/stats_rad_zt.F90
+END
+sigma_sqd_w_module.F90
+K 25
+svn:wc:ra_dav:version-url
+V 120
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/sigma_sqd_w_module.F90
+END
+hydrostatic_module.F90
+K 25
+svn:wc:ra_dav:version-url
+V 120
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/hydrostatic_module.F90
+END
+array_index.F90
+K 25
+svn:wc:ra_dav:version-url
+V 113
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/array_index.F90
+END
+anl_erf.F90
+K 25
+svn:wc:ra_dav:version-url
+V 109
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/anl_erf.F90
+END
+T_in_K_module.F90
+K 25
+svn:wc:ra_dav:version-url
+V 115
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/T_in_K_module.F90
+END
+calendar.F90
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/calendar.F90
+END
+model_flags.F90
+K 25
+svn:wc:ra_dav:version-url
+V 113
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/model_flags.F90
+END
+pos_definite_module.F90
+K 25
+svn:wc:ra_dav:version-url
+V 121
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/pos_definite_module.F90
+END
+advance_windm_edsclrm_module.F90
+K 25
+svn:wc:ra_dav:version-url
+V 130
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/advance_windm_edsclrm_module.F90
+END
+pdf_parameter_module.F90
+K 25
+svn:wc:ra_dav:version-url
+V 122
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/pdf_parameter_module.F90
+END
+fill_holes.F90
+K 25
+svn:wc:ra_dav:version-url
+V 112
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/fill_holes.F90
+END
+stats_variables.F90
+K 25
+svn:wc:ra_dav:version-url
+V 117
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/stats_variables.F90
+END
+sponge_layer_damping.F90
+K 25
+svn:wc:ra_dav:version-url
+V 122
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/sponge_layer_damping.F90
+END
+stats_subs.F90
+K 25
+svn:wc:ra_dav:version-url
+V 112
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/stats_subs.F90
+END
+variables_radiation_module.F90
+K 25
+svn:wc:ra_dav:version-url
+V 128
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/variables_radiation_module.F90
+END
+numerical_check.F90
+K 25
+svn:wc:ra_dav:version-url
+V 117
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/numerical_check.F90
+END
+stat_file_module.F90
+K 25
+svn:wc:ra_dav:version-url
+V 118
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/stat_file_module.F90
+END
+input_names.F90
+K 25
+svn:wc:ra_dav:version-url
+V 113
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/input_names.F90
+END
+output_netcdf.F90
+K 25
+svn:wc:ra_dav:version-url
+V 115
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/output_netcdf.F90
+END
+diffusion.F90
+K 25
+svn:wc:ra_dav:version-url
+V 111
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/diffusion.F90
+END
+advance_wp2_wp3_module.F90
+K 25
+svn:wc:ra_dav:version-url
+V 124
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/advance_wp2_wp3_module.F90
+END
+advance_xm_wpxp_module.F90
+K 25
+svn:wc:ra_dav:version-url
+V 124
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/advance_xm_wpxp_module.F90
+END
+extrapolation.F90
+K 25
+svn:wc:ra_dav:version-url
+V 115
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/extrapolation.F90
+END
+stats_sfc.F90
+K 25
+svn:wc:ra_dav:version-url
+V 111
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/stats_sfc.F90
+END
+surface_varnce_module.F90
+K 25
+svn:wc:ra_dav:version-url
+V 123
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/surface_varnce_module.F90
+END
+clip_semi_implicit.F90
+K 25
+svn:wc:ra_dav:version-url
+V 120
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/clip_semi_implicit.F90
+END
+stats_type.F90
+K 25
+svn:wc:ra_dav:version-url
+V 112
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/stats_type.F90
+END
+clubb_core.F90
+K 25
+svn:wc:ra_dav:version-url
+V 112
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/clubb_core.F90
+END
+clubb_precision.F90
+K 25
+svn:wc:ra_dav:version-url
+V 117
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/clubb_precision.F90
+END
+advance_helper_module.F90
+K 25
+svn:wc:ra_dav:version-url
+V 123
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/advance_helper_module.F90
+END
+gmres_wrap.F90
+K 25
+svn:wc:ra_dav:version-url
+V 112
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/gmres_wrap.F90
+END
+Skw_module.F90
+K 25
+svn:wc:ra_dav:version-url
+V 112
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/Skw_module.F90
+END
+parameters_tunable.F90
+K 25
+svn:wc:ra_dav:version-url
+V 120
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/parameters_tunable.F90
+END
+advance_xp2_xpyp_module.F90
+K 25
+svn:wc:ra_dav:version-url
+V 125
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/advance_xp2_xpyp_module.F90
+END
+output_grads.F90
+K 25
+svn:wc:ra_dav:version-url
+V 114
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/output_grads.F90
+END
+variables_diagnostic_module.F90
+K 25
+svn:wc:ra_dav:version-url
+V 129
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/atm/cam/src/physics/CLUBB_core/variables_diagnostic_module.F90
+END

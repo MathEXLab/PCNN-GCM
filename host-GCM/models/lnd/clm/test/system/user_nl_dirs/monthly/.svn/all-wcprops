@@ -1,0 +1,17 @@
+K 25
+svn:wc:ra_dav:version-url
+V 107
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/user_nl_dirs/monthly
+END
+user_nl_clm
+K 25
+svn:wc:ra_dav:version-url
+V 119
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/user_nl_dirs/monthly/user_nl_clm
+END
+user_nl_cpl
+K 25
+svn:wc:ra_dav:version-url
+V 119
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/lnd/clm/test/system/user_nl_dirs/monthly/user_nl_cpl
+END

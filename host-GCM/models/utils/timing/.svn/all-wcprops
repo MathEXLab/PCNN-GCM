@@ -1,0 +1,89 @@
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/utils/timing
+END
+gptl_papi.c
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/utils/timing/gptl_papi.c
+END
+private.h
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/utils/timing/private.h
+END
+GPTLutil.c
+K 25
+svn:wc:ra_dav:version-url
+V 90
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/utils/timing/GPTLutil.c
+END
+GPTLprint_memusage.c
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/utils/timing/GPTLprint_memusage.c
+END
+gptl.c
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/utils/timing/gptl.c
+END
+COPYING
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/utils/timing/COPYING
+END
+perf_mod.F90
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/utils/timing/perf_mod.F90
+END
+f_wrappers.c
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/utils/timing/f_wrappers.c
+END
+perf_utils.F90
+K 25
+svn:wc:ra_dav:version-url
+V 94
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/utils/timing/perf_utils.F90
+END
+GPTLget_memusage.c
+K 25
+svn:wc:ra_dav:version-url
+V 98
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/utils/timing/GPTLget_memusage.c
+END
+gptl.h
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/utils/timing/gptl.h
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 88
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/utils/timing/Makefile
+END
+README
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/utils/timing/README
+END
+gptl.inc
+K 25
+svn:wc:ra_dav:version-url
+V 88
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/models/utils/timing/gptl.inc
+END

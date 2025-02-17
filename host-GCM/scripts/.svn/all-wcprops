@@ -1,0 +1,59 @@
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts
+END
+create_test
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/create_test
+END
+create_clone
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/create_clone
+END
+sample_grid_file.xml
+K 25
+svn:wc:ra_dav:version-url
+V 88
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/sample_grid_file.xml
+END
+sample_pes_file.xml
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/sample_pes_file.xml
+END
+create_newcase
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/create_newcase
+END
+sample_compset_file.xml
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/sample_compset_file.xml
+END
+create_test_suite
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/create_test_suite
+END
+link_dirtree
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/link_dirtree
+END
+README
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/!svn/ver/157/model_development_releases/spcam2_0-cesm1_1_1/scripts/README
+END

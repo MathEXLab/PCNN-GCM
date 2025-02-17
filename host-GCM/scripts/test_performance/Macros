@@ -1,0 +1,64 @@
+#
+# Makefile Macros generated from /home/users/x-w19/test/cesm-1_2_2/scripts/ccsm_utils/Machines/config_compilers.xml using
+# COMPILER=intel
+# OS=LINUX
+# MACH=hpca-test
+#
+CPPDEFS+= -DFORTRANUNDERSCORE -DNO_R16 -DLINUX -DCPRINTEL 
+
+SLIBS+=-L$(HDF5_PATH)/lib -lhdf5 -lhdf5_hl -L$(NETCDF_PATH)/lib -lnetcdf -lnetcdff
+
+CFLAGS:= -O2 -fp-model precise 
+
+CXX_LDFLAGS:= -cxxlib 
+
+CXX_LINKER:=FORTRAN
+
+FC_AUTO_R8:= -r8 
+
+FFLAGS:= -fp-model source -convert big_endian -assume byterecl -ftz -traceback -assume realloc_lhs 
+
+FFLAGS_NOOPT:= -O0 
+
+FIXEDFLAGS:= -fixed -132 
+
+FREEFLAGS:= -free 
+
+HDF5_PATH:=/usr
+
+MPICC:=mpiicc
+
+MPICXX:=mpicpc
+
+MPIFC:=mpiifort
+
+MPI_PATH:=/software/intel/2019/compilers_and_libraries_2019.5.281/linux/mpi/intel64/bin
+
+NETCDF_PATH:=/software/netcdf4/intel-2019.5.281
+
+SCC:=icc
+
+SCXX:=icpc
+
+SFC:=ifort
+
+SUPPORTS_CXX:=TRUE
+
+ifeq ($(DEBUG), TRUE) 
+   FFLAGS += -O0 -g -check uninit -check bounds -check pointers -fpe0 
+endif
+
+ifeq ($(DEBUG), FALSE) 
+   FFLAGS += -O2 
+endif
+
+ifeq ($(compile_threaded), true) 
+   LDFLAGS += -openmp 
+   CFLAGS += -openmp 
+   FFLAGS += -openmp 
+endif
+
+ifeq ($(MODEL), pop2) 
+   CPPDEFS += -D_USE_FLOW_CONTROL 
+endif
+

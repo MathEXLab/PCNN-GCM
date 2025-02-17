@@ -1,0 +1,32 @@
+create_newcase -mach hpca-test -res f19_g16 -compset F_2000_SPCAM_m2005 -case test_performance
+
+
+(COMPSET)  F_2000_SPCAM_m2005 
+(default)  CAM_CONFIG_OPTS: -phys cam4 
+(default)  CCSM_BGC: CO2A 
+(default)  CCSM_CCOST: 0 
+(default)  CICE_MODE: prescribed 
+(default)  CLM_CO2_TYPE: diagnostic 
+(default)  COMP_ATM: cam 
+(default)  COMP_GLC: sglc 
+(default)  COMP_ICE: cice 
+(default)  COMP_LND: clm 
+(default)  COMP_OCN: docn 
+(default)  COMP_ROF: rtm 
+(default)  DOCN_MODE: prescribed 
+(default)  OCN_NCPL: $ATM_NCPL 
+(default)  OCN_TIGHT_COUPLING: TRUE 
+(default)  ROF_GRID: null 
+(default)  ROF_NCPL: 8 
+(default)  CCSM_CO2_PPMV: 367.0 
+(default)  CLM_NML_USE_CASE: 2000_control 
+(default)  SSTICE_DATA_FILENAME: $DIN_LOC_ROOT/atm/cam/sst/sst_HadOIBl_bc_1x1_clim_c101029.nc 
+(default)  SSTICE_GRID_FILENAME: $DIN_LOC_ROOT/ocn/docn7/domain.ocn.1x1.111007.nc 
+(default)  SSTICE_STREAM: CAMDATA 
+(default)  SSTICE_YEAR_ALIGN: 1 
+(default)  SSTICE_YEAR_END: 0 
+(default)  SSTICE_YEAR_START: 0 
+(name   )  CAM_CONFIG_OPTS: -rad rrtmg -chem trop_mam3 -use_SPCAM -crm_nx 32 -crm_ny 1 -crm_nz 28 -crm_dx 4000 -crm_dt 20 -SPCAM_microp_scheme m2005 -use_ECPP 
+(name   )  CAM_NAMELIST_OPTS: dust_emis_fact=0.50 
+Component set     : F_2000_SPCAM_m2005 (FSPCAMm) 
+Desc              : SPCAM for m2005 case 
