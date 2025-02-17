@@ -26,3 +26,34 @@ This repository contains two main modules:
 - **host-GCM/**:  
   A GCM framework based on NCAR CESM 1.1.1 that supports both deep learning parameterization (as implemented by CondensNet) and traditional super-parameterization approaches, forming the host component of the PCNN-GCM framework.
 
+
+## Content
+
+This repository is organized into the following main directories:
+
+- **CondensNet/**  
+  Contains the complete implementation of our novel CondensNet architecture, including:
+  - **Neural Network Design:**  
+    The design of BasicNet for learning cloud representations and ConCorrNet for adaptive condensation correction.
+  - **Training Scripts:**  
+    All scripts and configuration files needed to train CondensNet using high-resolution simulation data.
+  - **Inference Pipeline:**  
+    Modules for deploying the trained network for model inference within a climate simulation framework.
+  - **Utilities and Documentation:**  
+    Additional tools and documentation to help reproduce experiments and facilitate further research.
+
+- **host-GCM/**  
+  Houses the experimental GCM framework based on NCAR CESM 1.1.1. This component is designed to support:
+  - **DL Parameterization Component:**  
+    Supports calling CondensNet to solve the subgrid Parameterization process.
+  - **Super-Parameterization:**  
+    An implementation inspired by the Superparameterized CAM (SPCAM) as detailed on the [UCAR Wiki](https://wiki.ucar.edu/display/ccsm/Superparameterized+CAM+%28SPCAM%29).
+  - **Coupling Mechanism:**  
+    Seamless integration between the host GCM and CondensNet, enabling stable and efficient hybrid climate simulations.
+
+- **example.case/** 
+
+The `example.case` directory adheres to the NCAR CESM standard directory structure, ensuring that all configuration, build, and run files are organized according to NCAR’s guidelines. For more details on the standard CESM case organization, please refer to the official CESM User Guide and NCAR CESM website:
+
+- [NCAR CESM User Guide](https://www2.cesm.ucar.edu/models/cesm1.1/cesm/doc/usersguide/)
+- [NCAR CESM Official Website](https://www.cesm.ucar.edu/)
