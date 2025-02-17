@@ -1,4 +1,4 @@
-# PCNN-GCM
+# PCNN-GCM: Physics Constrained-Neural Network GCM
 
 ## Introduction
 
