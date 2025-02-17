@@ -18,9 +18,11 @@ To address this, we introduce **CondensNet**—a novel neural network architectu
 
 By integrating CondensNet with the Community Atmosphere Model (CAM), we construct the **PCNN-GCM (Physics Constrained-Neural Network GCM)** framework. This hybrid DL-GCM framework operates under real-world conditions (using prescribed sea surface temperatures, sea ice concentrations, and coupling with a land model), offering a significant step forward in achieving long-term, stable climate simulations with improved computational efficiency.
 
-This repository contains:
-- The implementation of CondensNet and its components.
-- Scripts for training and integration with CAM.
-- Data processing pipelines and evaluation tools.
+This repository contains two main modules:
 
-We invite researchers and practitioners to explore, reproduce, and build upon our work to further advance hybrid climate modeling and the reliable simulation of Earth's climate system.
+- **CondensNet/**:  
+  The implementation of our novel CondensNet architecture, including its submodules (BasicNet for cloud representation and ConCorrNet for condensation correction) along with training scripts and configuration files.
+
+- **host-GCM/**:  
+  A GCM framework based on NCAR CESM 1.1.1 that supports both deep learning parameterization (as implemented by CondensNet) and traditional super-parameterization approaches, forming the host component of the PCNN-GCM framework.
+
