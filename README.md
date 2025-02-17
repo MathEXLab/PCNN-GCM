@@ -51,7 +51,10 @@ This repository is organized into the following main directories:
   - **Coupling Mechanism:**  
     Seamless integration between the host GCM and CondensNet, enabling stable and efficient hybrid climate simulations.
 
-- **example.case/** 
+- **example.case/**
+
+## Data
+
 
   The `example.case` directory adheres to the NCAR CESM standard directory structure, ensuring that all configuration, build, and run files are organized according to NCAR’s guidelines. For more details on the standard CESM case organization, please refer to the official CESM User Guide and NCAR CESM website:
 
