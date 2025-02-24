@@ -58,3 +58,10 @@ This repository is organized into the following main directories:
   - [NCAR CESM Official Website](https://www.cesm.ucar.edu/)
 
 ## Data
+
+The dataset currently comprises training and test sets. Each file is stored in npz format and is named using the `YYYY-MM-DD.npz` convention. Within each file, two keys are provided:
+
+- **data_x:** Neural network input data.
+- **data_y:** Neural network output data.
+
+Each npz file contains 48 SPCAM simulation time steps (with each time step representing 30 minutes), covering a full day of simulation. The dataset is accessible via [CondensNet](https://huggingface.co/datasets/xin-w24/CondensNet).
