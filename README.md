@@ -1,3 +1,10 @@
+<a href="https://www.mathexlab.com/software/#pcnn-gcm">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
+    <img src="assets/logo.svg" alt="PCNN-GCM, a MathEXLab package" height="72">
+  </picture>
+</a>
+
 # PCNN-GCM: Physics Constrained-Neural Network GCM
 
 ## Introduction
