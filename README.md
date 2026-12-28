@@ -6,6 +6,10 @@
 </a>
 
 # PCNN-GCM: Physics Constrained-Neural Network GCM
+[![Paper](https://img.shields.io/badge/paper-npj%20Clim%20Atmos%20Sci%202026-blue)](https://doi.org/10.1038/s41612-025-01269-5)
+[![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-green)](https://github.com/MathEXLab/PCNN-GCM/blob/main/LICENSE)
+
+*A hybrid climate model that couples the Community Atmosphere Model with CondensNet, a neural network for clouds and convection that prevents water vapor oversaturation and so keeps long simulations stable.*
 
 ## Introduction
 
