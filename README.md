@@ -11,6 +11,8 @@
 
 *A hybrid climate model that couples the Community Atmosphere Model with CondensNet, a neural network for clouds and convection that prevents water vapor oversaturation and so keeps long simulations stable.*
 
+---
+
 ## Introduction
 
 Climate change is driving more frequent and intense extreme weather events, which have significant impacts on ecosystems and communities worldwide. General Circulation Models (GCMs) are essential tools for understanding and projecting climate change over various time scales. However, a major challenge for modern GCMs is accurately representing small-scale atmospheric processes—particularly cloud dynamics and convection—due to their relatively coarse spatial resolution (~50 km).
